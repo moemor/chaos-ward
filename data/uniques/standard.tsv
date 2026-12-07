@@ -35,25 +35,25 @@ E	32	+(30-40) to maximum Life	enchant.stat_3299347043
 E	33	(40-50)% increased Thorns damage	enchant.stat_1315743832
 E	34	+(13-19)% to Chaos Resistance	enchant.stat_2923486259
 E	35	(10-15)% chance to cause Bleeding on Hit	enchant.stat_1519615863
-E	36	(15-25)% increased Armour	enchant.stat_2866361420
-E	37	(15-25)% increased Evasion Rating	enchant.stat_2106365538
-E	38	(15-25)% increased maximum Energy Shield	enchant.stat_2482852589
-E	39	+(20-25)% to Fire Resistance	enchant.stat_3372524247
-E	40	+(20-25)% to Cold Resistance	enchant.stat_4220027924
-E	41	+(20-25)% to Lightning Resistance	enchant.stat_1671376347
-E	42	+(1-3)% to Maximum Fire Resistance	enchant.stat_4095671657
-E	43	+1 to Maximum Endurance Charges	enchant.stat_1515657623
+E	36	+(20-25) to maximum Mana	enchant.stat_1050105434
+E	37	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
+E	38	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
+E	39	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
+E	40	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
+E	41	(20-30)% increased Damage	enchant.stat_2154246560
+E	42	(4-6)% increased Skill Speed	enchant.stat_970213192
+E	43	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
 E	44	+(10-15) to Strength	enchant.stat_4080418644
 E	45	+(10-15) to Dexterity	enchant.stat_3261801346
 E	46	+(10-15) to Intelligence	enchant.stat_328541901
-E	47	+(20-25) to maximum Mana	enchant.stat_1050105434
-E	48	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
-E	49	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
-E	50	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
-E	51	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
-E	52	(20-30)% increased Damage	enchant.stat_2154246560
-E	53	(4-6)% increased Skill Speed	enchant.stat_970213192
-E	54	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
+E	47	(15-25)% increased Armour	enchant.stat_2866361420
+E	48	(15-25)% increased Evasion Rating	enchant.stat_2106365538
+E	49	(15-25)% increased maximum Energy Shield	enchant.stat_2482852589
+E	50	+(20-25)% to Fire Resistance	enchant.stat_3372524247
+E	51	+(20-25)% to Cold Resistance	enchant.stat_4220027924
+E	52	+(20-25)% to Lightning Resistance	enchant.stat_1671376347
+E	53	+(1-3)% to Maximum Fire Resistance	enchant.stat_4095671657
+E	54	+1 to Maximum Endurance Charges	enchant.stat_1515657623
 E	55	(15-25)% increased Armour and Evasion	enchant.stat_2451402625
 E	56	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
 E	57	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
@@ -91,13 +91,13 @@ E	88	Allies in your Presence deal (20-30)% increased Damage	enchant.stat_1798257
 E	89	Allies in your Presence have (5-10)% increased Attack Speed	enchant.stat_1998951374
 E	90	Allies in your Presence have (5-10)% increased Cast Speed	enchant.stat_289128254
 E	91	Allies in your Presence have (10-15)% increased Critical Damage Bonus	enchant.stat_3057012405
-E	92	Bow Attacks fire an additional Arrow	
-E	93	(20-30)% chance to Pierce an Enemy	enchant.stat_2321178454
-E	94	Projectiles have (10-20)% chance to Chain an additional time from terrain	enchant.stat_4081947835
-E	95	Leech 3% of Physical Attack Damage as Life	enchant.stat_2557965901
-E	96	Leech 2% of Physical Attack Damage as Mana	enchant.stat_707457662
-E	97	+1 to Level of all Skills	enchant.stat_4283407333
-E	98	Life Flasks gain (0.08-0.17) charges per Second	enchant.stat_1102738251
-E	99	Mana Flasks gain (0.08-0.17) charges per Second	enchant.stat_2200293569
-E	100	Charms gain (0.08-0.17) charges per Second	
+E	92	(20-30)% chance to Pierce an Enemy	enchant.stat_2321178454
+E	93	Projectiles have (10-20)% chance to Chain an additional time from terrain	enchant.stat_4081947835
+E	94	Leech 3% of Physical Attack Damage as Life	enchant.stat_2557965901
+E	95	Leech 2% of Physical Attack Damage as Mana	enchant.stat_707457662
+E	96	+1 to Level of all Skills	enchant.stat_4283407333
+E	97	Life Flasks gain (0.08-0.17) charges per Second	enchant.stat_1102738251
+E	98	Mana Flasks gain (0.08-0.17) charges per Second	enchant.stat_2200293569
+E	99	Charms gain (0.08-0.17) charges per Second	
+E	100	Bow Attacks fire an additional Arrow	
 E	101	(40-60)% increased Spell Damage	enchant.stat_2974417149
