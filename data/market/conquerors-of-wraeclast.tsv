@@ -1,77 +1,167 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Conquerors of Wraeclast	2026-12-12T00:41Z	exalted	0	0.5242
-I	Currency	alch	Orb of Alchemy	0.6	16.5	0	,,,,,,0	
-I	Currency	exalted	Exalted Orb	1	252.7	0	,,,,,,0	
-I	Currency	artificers	Artificer's Orb	0.3971	4.5	0	,,,,,,0	
-I	Currency	chaos	Chaos Orb	1.91	151.3	0	,,,,,,0	
-I	Currency	aug	Orb of Augmentation	0.04	0.3333	0	,,,,,,0	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.8154	49.33	0	,,,,,,0	
-I	Currency	regal	Regal Orb	0.4466	18.83	0	,,,,,,0	
-I	Currency	scrap	Armourer's Scrap	0.1752	8	0	,,,,,,0	
-I	Currency	divine	Divine Orb	23.69	252.7	0	,,,,,,0	
-I	Currency	chance	Orb of Chance	2	2.33	0	,,,,,,0	
-I	Currency	gcp	Gemcutter's Prism	1.2	24.5	0	,,,,,,0	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	7.16	22.67	0	,,,,,,0	
-I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	3	1	0	,,,,,,0	
-I	Currency	transmute	Orb of Transmutation	0.09091	0.1667	0	,,,,,,0	
-I	Currency	vaal	Vaal Orb	0.3333	0.3333	0	,,,,,,0	
-I	Currency	whetstone	Blacksmith's Whetstone	0.2359	15.33	0	,,,,,,0	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	1	0.5	0	,,,,,,0	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	2.88	24	0	,,,,,,0	
-I	Abyss	gnawed-rib	Gnawed Rib	1.18	2.17	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	1.17	1.17	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-9	Uncut Skill Gem (Level 9)	0.8	0.6667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-4	Uncut Spirit Gem (Level 4)	2	1	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-5	Uncut Spirit Gem (Level 5)	1	1.17	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-6	Uncut Spirit Gem (Level 6)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-10	Uncut Skill Gem (Level 10)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-11	Uncut Skill Gem (Level 11)	0.5	0.5	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-2	Uncut Skill Gem (Level 2)	2	0.3333	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-3	Uncut Skill Gem (Level 3)	0.5	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-5	Uncut Skill Gem (Level 5)	1	0.6667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-6	Uncut Skill Gem (Level 6)	0.6667	0.3333	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-10	Uncut Spirit Gem (Level 10)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-11	Uncut Spirit Gem (Level 11)	1.5	0.5	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-7	Uncut Spirit Gem (Level 7)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	2	0.6667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-9	Uncut Spirit Gem (Level 9)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.4286	2.5	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.9167	1.83	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	1.16	11.17	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	1.4	11.67	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	8	1.33	0	,,,,,,0	
-I	Essences	essence-of-abrasion	Essence of Abrasion	7.65	25.5	0	,,,,,,0	
-I	Essences	essence-of-alacrity	Essence of Alacrity	1	0.1667	0	,,,,,,0	
-I	Essences	essence-of-flames	Essence of Flames	2.67	4	0	,,,,,,0	
-I	Essences	essence-of-haste	Essence of Haste	1	0.3333	0	,,,,,,0	
-I	Essences	essence-of-ice	Essence of Ice	4	4.67	0	,,,,,,0	
-I	Essences	essence-of-insulation	Essence of Insulation	2	0.3333	0	,,,,,,0	
-I	Essences	essence-of-opulence	Essence of Opulence	2	0.6667	0	,,,,,,0	
-I	Essences	essence-of-sorcery	Essence of Sorcery	3.6	6	0	,,,,,,0	
-I	Essences	essence-of-the-infinite	Essence of the Infinite	1	0.1667	0	,,,,,,0	
-I	Essences	essence-of-electricity	Essence of Electricity	3.67	3.67	0	,,,,,,0	
-I	Essences	essence-of-enhancement	Essence of Enhancement	5.17	5.17	0	,,,,,,0	
-I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	5	0.8333	0	,,,,,,0	
-I	Essences	greater-essence-of-thawing	Greater Essence of Thawing	5	0.8333	0	,,,,,,0	
-I	Essences	lesser-essence-of-abrasion	Lesser Essence of Abrasion	2.6	2.17	0	,,,,,,0	
-I	Essences	lesser-essence-of-command	Lesser Essence of Command	1	0.1667	0	,,,,,,0	
-I	Essences	lesser-essence-of-electricity	Lesser Essence of Electricity	1	0.3333	0	,,,,,,0	
-I	Essences	lesser-essence-of-enhancement	Lesser Essence of Enhancement	1.08	2.17	0	,,,,,,0	
-I	Essences	lesser-essence-of-haste	Lesser Essence of Haste	1	0.1667	0	,,,,,,0	
-I	Essences	lesser-essence-of-ice	Lesser Essence of Ice	1	0.3333	0	,,,,,,0	
-I	Essences	lesser-essence-of-sorcery	Lesser Essence of Sorcery	2.33	1.17	0	,,,,,,0	
-I	Essences	lesser-essence-of-thawing	Lesser Essence of Thawing	1	0.1667	0	,,,,,,0	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1	0.3333	0	,,,,,,0	
-I	Idols	primate-idol	Primate Idol	5	0.8333	0	,,,,,,0	
-I	Runes	glacial-rune	Glacial Rune	2	1	0	,,,,,,0	
-I	Runes	greater-desert-rune	Greater Desert Rune	1	0.1667	0	,,,,,,0	
-I	Runes	iron-rune	Iron Rune	1.64	3.83	0	,,,,,,0	
-I	Runes	lesser-desert-rune	Lesser Desert Rune	1	0.1667	0	,,,,,,0	
-I	Runes	storm-rune	Storm Rune	1.6	2.67	0	,,,,,,0	
-I	Runes	greater-glacial-rune	Greater Glacial Rune	2	0.3333	0	,,,,,,0	
-I	Runes	greater-iron-rune	Greater Iron Rune	2.45	4.5	0	,,,,,,0	
-I	Runes	greater-storm-rune	Greater Storm Rune	2	0.3333	0	,,,,,,0	
-I	Runes	lesser-adept-rune	Lesser Adept Rune	1	0.1667	0	,,,,,,0	
+H	Conquerors of Wraeclast	2026-12-12T03:50Z	exalted	0	0.4958
+I	Currency	alch	Orb of Alchemy	0.4247	212	0	,,,,,,0	
+I	Currency	exalted	Exalted Orb	1	7447	0	,,,,,,0	
+I	Currency	annul	Orb of Annulment	4.96	80.17	0	,,,,,,0	
+I	Currency	artificers	Artificer's Orb	0.299	95.17	0	,,,,,,0	
+I	Currency	chaos	Chaos Orb	2.02	3716	0	,,,,,,0	
+I	Currency	aug	Orb of Augmentation	0.02772	8.67	0	,,,,,,0	
+I	Currency	bauble	Glassblower's Bauble	0.2278	3	0	,,,,,,0	
+I	Currency	chance	Orb of Chance	1.58	59.67	0	,,,,,,0	
+I	Currency	divine	Divine Orb	34.06	7447	0	,,,,,,0	
+I	Currency	etcher	Arcanist's Etcher	0.1707	2.33	0	,,,,,,0	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.7068	571	0	,,,,,,0	
+I	Currency	regal	Regal Orb	0.4036	350.7	0	,,,,,,0	
+I	Currency	scrap	Armourer's Scrap	0.1289	118.3	0	,,,,,,0	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	45.41	45.41	0	,,,,,,0	
+I	Currency	chance-shard	Chance Shard	0.625	1.67	0	,,,,,,0	
+I	Currency	greater-regal-orb	Greater Regal Orb	2	1.33	0	,,,,,,0	
+I	Currency	gcp	Gemcutter's Prism	1.04	434.7	0	,,,,,,0	
+I	Currency	greater-exalted-orb	Greater Exalted Orb	8.67	4.33	0	,,,,,,0	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	6.26	1193	0	,,,,,,0	
+I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.9493	21.83	0	,,,,,,0	
+I	Currency	greater-orb-of-transmutation	Greater Orb of Transmutation	0.8462	1.83	0	,,,,,,0	
+I	Currency	transmute	Orb of Transmutation	0.04848	9.83	0	,,,,,,0	
+I	Currency	vaal	Vaal Orb	0.3239	9.5	0	,,,,,,0	
+I	Currency	whetstone	Blacksmith's Whetstone	0.2947	473.7	0	,,,,,,0	
+I	Currency	wisdom	Scroll of Wisdom	0.006974	6.5	0	,,,,,,0	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	3.66	761.2	0	,,,,,,0	
+I	Abyss	preserved-cranium	Preserved Cranium	34.06	5.68	0	,,,,,,0	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	1.2	39.83	0	,,,,,,0	
+I	Abyss	gnawed-rib	Gnawed Rib	0.9286	58.5	0	,,,,,,0	
+I	Abyss	preserved-jawbone	Preserved Jawbone	8.83	8.83	0	,,,,,,0	
+I	Abyss	preserved-rib	Preserved Rib	6.4	5.33	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-6	Uncut Skill Gem (Level 6)	0.5556	1.67	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	1.49	13.17	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-9	Uncut Skill Gem (Level 9)	0.7024	9.83	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-4	Uncut Spirit Gem (Level 4)	2	6.33	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-5	Uncut Spirit Gem (Level 5)	1.3	5	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-6	Uncut Spirit Gem (Level 6)	1	3	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	2.5	1.67	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-8	Uncut Skill Gem (Level 8)	1.25	3.33	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-10	Uncut Skill Gem (Level 10)	0.7671	9.33	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-11	Uncut Skill Gem (Level 11)	0.8323	22.33	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-12	Uncut Skill Gem (Level 12)	0.6866	7.67	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.9429	5.5	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	2.5	0.8333	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	1	0.1667	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-1	Uncut Skill Gem (Level 1)	1	1.17	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-2	Uncut Skill Gem (Level 2)	0.6667	0.6667	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-3	Uncut Skill Gem (Level 3)	0.4	1	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-4	Uncut Skill Gem (Level 4)	0.875	1.17	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-5	Uncut Skill Gem (Level 5)	0.9474	3	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-10	Uncut Spirit Gem (Level 10)	0.9091	8.33	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-11	Uncut Spirit Gem (Level 11)	1.06	6.17	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	0.5714	1.33	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	1	0.8333	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	2.8	4.67	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-7	Uncut Spirit Gem (Level 7)	1.56	4.17	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	1.89	6	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-9	Uncut Spirit Gem (Level 9)	2.25	6	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.5846	19	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.763	34.33	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.9286	141	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	0.9642	229.2	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	4.19	449.2	0	,,,,,,0	
+I	LineageSupportGems	rathas-assault	Ratha's Assault	7.33	7.33	0	,,,,,,0	
+I	LineageSupportGems	dominus-grasp	Dominus' Grasp	10.5	3.5	0	,,,,,,0	
+I	LineageSupportGems	kurgals-leash	Kurgal's Leash	7.2	6	0	,,,,,,0	
+I	LineageSupportGems	morganas-tempest	Morgana's Tempest	3	0.5	0	,,,,,,0	
+I	LineageSupportGems	vilentas-propulsion	Vilenta's Propulsion	5	0.8333	0	,,,,,,0	
+I	Essences	essence-of-enhancement	Essence of Enhancement	3.58	127	0	,,,,,,0	
+I	Essences	essence-of-sorcery	Essence of Sorcery	2.45	80.33	0	,,,,,,0	
+I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	5.95	55.5	0	,,,,,,0	
+I	Essences	essence-of-abrasion	Essence of Abrasion	11.61	511	0	,,,,,,0	
+I	Essences	essence-of-alacrity	Essence of Alacrity	1	3	0	,,,,,,0	
+I	Essences	essence-of-command	Essence of Command	1.61	24.17	0	,,,,,,0	
+I	Essences	essence-of-flames	Essence of Flames	1.75	23	0	,,,,,,0	
+I	Essences	essence-of-grounding	Essence of Grounding	1.89	29.33	0	,,,,,,0	
+I	Essences	essence-of-haste	Essence of Haste	1.72	25.83	0	,,,,,,0	
+I	Essences	essence-of-ice	Essence of Ice	3.05	74.67	0	,,,,,,0	
+I	Essences	essence-of-insulation	Essence of Insulation	1.68	31.67	0	,,,,,,0	
+I	Essences	essence-of-opulence	Essence of Opulence	1.68	10.67	0	,,,,,,0	
+I	Essences	essence-of-seeking	Essence of Seeking	1.08	2.33	0	,,,,,,0	
+I	Essences	essence-of-thawing	Essence of Thawing	1.99	24.83	0	,,,,,,0	
+I	Essences	essence-of-the-body	Essence of the Body	1.47	17.17	0	,,,,,,0	
+I	Essences	essence-of-the-infinite	Essence of the Infinite	1.08	2.17	0	,,,,,,0	
+I	Essences	essence-of-the-mind	Essence of the Mind	0.6667	0.3333	0	,,,,,,0	
+I	Essences	essence-of-battle	Essence of Battle	1	0.3333	0	,,,,,,0	
+I	Essences	essence-of-electricity	Essence of Electricity	2.52	68.17	0	,,,,,,0	
+I	Essences	essence-of-ruin	Essence of Ruin	1	1.33	0	,,,,,,0	
+I	Essences	greater-essence-of-alacrity	Greater Essence of Alacrity	4	2.67	0	,,,,,,0	
+I	Essences	greater-essence-of-command	Greater Essence of Command	2.13	5.33	0	,,,,,,0	
+I	Essences	greater-essence-of-flames	Greater Essence of Flames	2.53	6.33	0	,,,,,,0	
+I	Essences	greater-essence-of-ice	Greater Essence of Ice	4.32	13.67	0	,,,,,,0	
+I	Essences	greater-essence-of-opulence	Greater Essence of Opulence	4.33	4.33	0	,,,,,,0	
+I	Essences	lesser-essence-of-alacrity	Lesser Essence of Alacrity	4	0.6667	0	,,,,,,0	
+I	Essences	lesser-essence-of-opulence	Lesser Essence of Opulence	1	0.3333	0	,,,,,,0	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	13.75	284.2	0	,,,,,,0	
+I	Essences	greater-essence-of-electricity	Greater Essence of Electricity	5.67	25.5	0	,,,,,,0	
+I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	8.24	45.33	0	,,,,,,0	
+I	Essences	greater-essence-of-grounding	Greater Essence of Grounding	3.38	11.83	0	,,,,,,0	
+I	Essences	greater-essence-of-haste	Greater Essence of Haste	3.38	7.33	0	,,,,,,0	
+I	Essences	greater-essence-of-insulation	Greater Essence of Insulation	4.11	13	0	,,,,,,0	
+I	Essences	greater-essence-of-seeking	Greater Essence of Seeking	7.5	2.5	0	,,,,,,0	
+I	Essences	greater-essence-of-thawing	Greater Essence of Thawing	3.88	10.33	0	,,,,,,0	
+I	Essences	greater-essence-of-the-body	Greater Essence of the Body	2.21	5.17	0	,,,,,,0	
+I	Essences	greater-essence-of-the-mind	Greater Essence of the Mind	1	0.1667	0	,,,,,,0	
+I	Essences	lesser-essence-of-abrasion	Lesser Essence of Abrasion	5.51	113	0	,,,,,,0	
+I	Essences	lesser-essence-of-battle	Lesser Essence of Battle	1	0.3333	0	,,,,,,0	
+I	Essences	lesser-essence-of-command	Lesser Essence of Command	1	3.33	0	,,,,,,0	
+I	Essences	lesser-essence-of-electricity	Lesser Essence of Electricity	1.37	6.17	0	,,,,,,0	
+I	Essences	lesser-essence-of-enhancement	Lesser Essence of Enhancement	0.9766	20.83	0	,,,,,,0	
+I	Essences	lesser-essence-of-flames	Lesser Essence of Flames	1	0.3333	0	,,,,,,0	
+I	Essences	lesser-essence-of-grounding	Lesser Essence of Grounding	0.8889	1.33	0	,,,,,,0	
+I	Essences	lesser-essence-of-haste	Lesser Essence of Haste	2.23	4.83	0	,,,,,,0	
+I	Essences	lesser-essence-of-ice	Lesser Essence of Ice	1	4.83	0	,,,,,,0	
+I	Essences	lesser-essence-of-insulation	Lesser Essence of Insulation	1	1.67	0	,,,,,,0	
+I	Essences	lesser-essence-of-seeking	Lesser Essence of Seeking	1	0.6667	0	,,,,,,0	
+I	Essences	lesser-essence-of-sorcery	Lesser Essence of Sorcery	1.46	10	0	,,,,,,0	
+I	Essences	lesser-essence-of-thawing	Lesser Essence of Thawing	1	2.83	0	,,,,,,0	
+I	Essences	lesser-essence-of-the-body	Lesser Essence of the Body	0.6667	0.3333	0	,,,,,,0	
+I	Essences	lesser-essence-of-the-infinite	Lesser Essence of the Infinite	1	0.5	0	,,,,,,0	
+I	SoulCores	soul-core-of-citaqualotl	Soul Core of Citaqualotl	1.36	5	0	,,,,,,0	
+I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.75	1	0	,,,,,,0	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1.02	16.83	0	,,,,,,0	
+I	SoulCores	soul-core-of-topotante	Soul Core of Topotante	0.8	2.67	0	,,,,,,0	
+I	Idols	bear-idol	Bear Idol	2	0.3333	0	,,,,,,0	
+I	Idols	idol-of-sirrius	Idol of Sirrius	1	0.1667	0	,,,,,,0	
+I	Idols	primate-idol	Primate Idol	4.12	11.67	0	,,,,,,0	
+I	Idols	snake-idol	Snake Idol	2	0.6667	0	,,,,,,0	
+I	Runes	adept-rune	Adept Rune	1.56	4.67	0	,,,,,,0	
+I	Runes	body-rune	Body Rune	0.8571	2	0	,,,,,,0	
+I	Runes	iron-rune	Iron Rune	1.84	169.3	0	,,,,,,0	
+I	Runes	storm-rune	Storm Rune	1.25	46	0	,,,,,,0	
+I	Runes	desert-rune	Desert Rune	0.9417	16.17	0	,,,,,,0	
+I	Runes	glacial-rune	Glacial Rune	1.12	20.5	0	,,,,,,0	
+I	Runes	greater-adept-rune	Greater Adept Rune	2.5	3.33	0	,,,,,,0	
+I	Runes	greater-desert-rune	Greater Desert Rune	1.78	16	0	,,,,,,0	
+I	Runes	greater-robust-rune	Greater Robust Rune	1.25	0.8333	0	,,,,,,0	
+I	Runes	lesser-desert-rune	Lesser Desert Rune	0.5	2	0	,,,,,,0	
+I	Runes	lesser-rebirth-rune	Lesser Rebirth Rune	1	0.8333	0	,,,,,,0	
+I	Runes	resolve-rune	Resolve Rune	1.52	5.83	0	,,,,,,0	
+I	Runes	rune-of-acrobatics	Rune of Liberation	2.5	0.8333	0	,,,,,,0	
+I	Runes	rune-of-consistency	Rune of Consistency	2	0.3333	0	,,,,,,0	
+I	Runes	rune-of-the-blossom	Rune of the Blossom	1.6	1.33	0	,,,,,,0	
+I	Runes	greater-body-rune	Greater Body Rune	1.86	2.17	0	,,,,,,0	
+I	Runes	greater-glacial-rune	Greater Glacial Rune	2.62	46.33	0	,,,,,,0	
+I	Runes	greater-iron-rune	Greater Iron Rune	3.11	338.2	0	,,,,,,0	
+I	Runes	greater-mind-rune	Greater Mind Rune	1	0.5	0	,,,,,,0	
+I	Runes	greater-resolve-rune	Greater Resolve Rune	3	2.5	0	,,,,,,0	
+I	Runes	greater-storm-rune	Greater Storm Rune	2.86	69	0	,,,,,,0	
+I	Runes	lesser-adept-rune	Lesser Adept Rune	0.9333	2.33	0	,,,,,,0	
 I	Runes	lesser-body-rune	Lesser Body Rune	1	0.3333	0	,,,,,,0	
-I	Runes	lesser-iron-rune	Lesser Iron Rune	1.1	7.5	0	,,,,,,0	
+I	Runes	lesser-glacial-rune	Lesser Glacial Rune	0.4906	4.33	0	,,,,,,0	
+I	Runes	lesser-iron-rune	Lesser Iron Rune	0.9784	90.67	0	,,,,,,0	
+I	Runes	lesser-mind-rune	Lesser Mind Rune	0.6	0.5	0	,,,,,,0	
+I	Runes	lesser-resolve-rune	Lesser Resolve Rune	1	2.5	0	,,,,,,0	
+I	Runes	lesser-robust-rune	Lesser Robust Rune	1	0.5	0	,,,,,,0	
+I	Runes	lesser-storm-rune	Lesser Storm Rune	0.6912	7.83	0	,,,,,,0	
+I	Runes	mind-rune	Mind Rune	1	0.3333	0	,,,,,,0	
+I	Runes	rebirth-rune	Rebirth Rune	1.5	0.5	0	,,,,,,0	
+I	Runes	robust-rune	Robust Rune	1.25	2.5	0	,,,,,,0	
+I	Runes	rune-of-the-prism	Rune of the Prism	3	4.5	0	,,,,,,0	
+I	Runes	stone-rune	Stone Rune	1	0.1667	0	,,,,,,0	
+I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	9.45	34.67	0	,,,,,,0	
+I	Verisium	verisium	Verisium	0.00941	6.67	0	,,,,,,0	
+I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	6.33	6.33	0	,,,,,,0	
