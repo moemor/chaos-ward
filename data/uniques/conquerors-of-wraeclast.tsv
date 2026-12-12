@@ -1,21 +1,780 @@
 # Chaos Ward Uniques: Preise von poe.ninja (Economy-API), Enchants aus den Spieldaten
 H	Conquerors of Wraeclast	2026-12-12	divine	932.9
-E	1	(20-10)% reduced Attribute Requirements	
-E	2	(15-25)% increased Physical Damage	enchant.stat_1509134228
-E	3	Adds (9-14) to (15-22) Fire Damage	enchant.stat_709508406
-E	4	Adds (8-12) to (13-19) Cold Damage	enchant.stat_1037193709
-E	5	Adds (1-2) to (29-43) Lightning Damage	enchant.stat_3336890334
-E	6	Adds (7-11) to (12-18) Chaos damage	enchant.stat_2223678961
-E	7	(6-8)% increased Attack Speed	enchant.stat_210067635
-E	8	+(5-10)% to Critical Damage Bonus	enchant.stat_2694482655
-E	9	Causes (20-30)% increased Stun Buildup	enchant.stat_791928121
-E	10	(10-20)% increased Melee Strike Range with this weapon	enchant.stat_548198834
-E	11	Grants 1 Rage on Hit	enchant.stat_1725749947
-E	12	(20-30)% increased Elemental Damage with Attacks	enchant.stat_387439868
-E	13	Adds (13-20) to (21-31) Fire Damage	enchant.stat_709508406
-E	14	Adds (11-17) to (18-26) Cold Damage	enchant.stat_1037193709
-E	15	Adds (1-3) to (41-61) Lightning Damage	enchant.stat_3336890334
-E	16	Adds (10-16) to (17-25) Chaos damage	enchant.stat_2223678961
-E	17	(40-50)% increased Elemental Damage with Attacks	enchant.stat_387439868
-U	Skysliver	Winged Spear	Spear	30	1	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvU2t5c2xpdmVyIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b495502d39/Skysliver.png
-U	The Blood Thorn	Wrapped Quarterstaff	Quarterstaff	15	1	1,2,7,8,9,10,11,13,14,15,16,17	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9UaGVCbG9vZFRob3JuIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f36189922c/TheBloodThorn.png
+E	1	+(30-40) to maximum Life	enchant.stat_3299347043
+E	2	(15-25)% increased Armour	enchant.stat_2866361420
+E	3	(15-25)% increased Evasion Rating	enchant.stat_2106365538
+E	4	(15-25)% increased maximum Energy Shield	enchant.stat_2482852589
+E	5	+(20-25)% to Fire Resistance	enchant.stat_3372524247
+E	6	+(20-25)% to Cold Resistance	enchant.stat_4220027924
+E	7	+(20-25)% to Lightning Resistance	enchant.stat_1671376347
+E	8	+(1-3)% to Maximum Fire Resistance	enchant.stat_4095671657
+E	9	+1 to Maximum Endurance Charges	enchant.stat_1515657623
+E	10	+(10-15) to Strength	enchant.stat_4080418644
+E	11	+(10-15) to Dexterity	enchant.stat_3261801346
+E	12	+(10-15) to Intelligence	enchant.stat_328541901
+E	13	(20-10)% reduced Attribute Requirements	
+E	14	(15-25)% increased Physical Damage	enchant.stat_1509134228
+E	15	Adds (13-20) to (21-31) Fire Damage	enchant.stat_709508406
+E	16	Adds (11-17) to (18-26) Cold Damage	enchant.stat_1037193709
+E	17	Adds (1-3) to (41-61) Lightning Damage	enchant.stat_3336890334
+E	18	Adds (10-16) to (17-25) Chaos damage	enchant.stat_2223678961
+E	19	(6-8)% increased Attack Speed	enchant.stat_210067635
+E	20	+(5-10)% to Critical Damage Bonus	enchant.stat_2694482655
+E	21	Causes (20-30)% increased Stun Buildup	enchant.stat_791928121
+E	22	(10-20)% increased Melee Strike Range with this weapon	enchant.stat_548198834
+E	23	Grants 1 Rage on Hit	enchant.stat_1725749947
+E	24	(40-50)% increased Elemental Damage with Attacks	enchant.stat_387439868
+E	25	(15-25)% increased Armour and Evasion	enchant.stat_2451402625
+E	26	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
+E	27	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
+E	28	Damage Penetrates (10-15)% Lightning Resistance	enchant.stat_818778753
+E	29	Break (10-15)% increased Armour	enchant.stat_1776411443
+E	30	(5-10)% increased Quantity of Gold Dropped by Slain Enemies	enchant.stat_3175163625
+E	31	+1 to Maximum Frenzy Charges	enchant.stat_4078695
+E	32	+1 to Level of all Melee Skills	enchant.stat_9187492
+E	33	+(20-25) to maximum Mana	enchant.stat_1050105434
+E	34	+(50-100) to Accuracy Rating	enchant.stat_803737631
+E	35	(20-30)% increased Damage	enchant.stat_2154246560
+E	36	(4-6)% increased Skill Speed	enchant.stat_970213192
+E	37	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
+E	38	Gain (20-25) Life per enemy killed	enchant.stat_3695891184
+E	39	Gain (10-15) Mana per enemy killed	enchant.stat_1368271171
+E	40	+(20-30)% Surpassing chance to Pierce a target	enchant.stat_2321178454
+E	41	Projectiles have (10-20)% chance to Chain an additional time from terrain	enchant.stat_4081947835
+E	42	Adds (9-14) to (15-22) Fire Damage	enchant.stat_709508406
+E	43	Adds (8-12) to (13-19) Cold Damage	enchant.stat_1037193709
+E	44	Adds (1-2) to (29-43) Lightning Damage	enchant.stat_3336890334
+E	45	Adds (7-11) to (12-18) Chaos damage	enchant.stat_2223678961
+E	46	(10-15)% chance to Maim on Hit	enchant.stat_2763429652
+E	47	(20-30)% increased Elemental Damage with Attacks	enchant.stat_387439868
+E	48	Bow Attacks fire an additional Arrow	
+E	49	(15-25)% increased Evasion and Energy Shield	enchant.stat_1999113824
+E	50	(3-5)% additional Physical Damage Reduction	enchant.stat_3771516363
+E	51	(10-20)% of Damage taken Recouped as Life	enchant.stat_1444556985
+E	52	(10-20)% of Damage taken Recouped as Mana	enchant.stat_472520716
+E	53	+1% to all Maximum Elemental Resistances	enchant.stat_1978899297
+E	54	(40-50)% increased Thorns damage	enchant.stat_1315743832
+E	55	+(13-19)% to Chaos Resistance	enchant.stat_2923486259
+E	56	Leech 3% of Physical Attack Damage as Life	enchant.stat_2557965901
+E	57	Leech 2% of Physical Attack Damage as Mana	enchant.stat_707457662
+E	58	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
+E	59	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
+E	60	+1 to Level of all Skills	enchant.stat_4283407333
+E	61	Life Flasks gain (0.08-0.17) charges per Second	enchant.stat_1102738251
+E	62	Mana Flasks gain (0.08-0.17) charges per Second	enchant.stat_2200293569
+E	63	Charms gain (0.08-0.17) charges per Second	
+E	64	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
+E	65	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
+E	66	+(1-3)% to Maximum Cold Resistance	enchant.stat_3676141501
+E	67	+(20-30) to Spirit	enchant.stat_3981240776
+E	68	+1 to Maximum Power Charges	enchant.stat_227523295
+E	69	+1 to Level of all Minion Skills	enchant.stat_2162097452
+E	70	(15-25)% increased Energy Shield	enchant.stat_4015621042
+E	71	(15-25)% increased Armour and Energy Shield	enchant.stat_3321629045
+E	72	(10-15)% increased Block chance	enchant.stat_2481353198
+E	73	+3% to maximum Block chance	enchant.stat_480796730
+E	74	(20-25) Life gained when you Block	enchant.stat_762600725
+E	75	(10-15) Mana gained when you Block	enchant.stat_2122183138
+E	76	(15-25)% increased Spirit	enchant.stat_3984865854
+E	77	Allies in your Presence deal (20-30)% increased Damage	enchant.stat_1798257884
+E	78	Allies in your Presence have (5-10)% increased Attack Speed	enchant.stat_1998951374
+E	79	Allies in your Presence have (5-10)% increased Cast Speed	enchant.stat_289128254
+E	80	Allies in your Presence have (10-15)% increased Critical Damage Bonus	enchant.stat_3057012405
+E	81	+(1-3)% to Maximum Lightning Resistance	enchant.stat_1011760251
+E	82	(3-5)% increased Movement Speed	enchant.stat_2250533757
+E	83	(20-30)% increased Stun Threshold	enchant.stat_680068163
+E	84	(20-30)% increased Freeze Threshold	enchant.stat_3780644166
+E	85	(30-20)% reduced Slowing Potency of Debuffs on You	
+E	86	Loads an additional bolt	enchant.stat_1967051901
+E	87	+1 to Level of all Fire Spell Skills	enchant.stat_591105508
+E	88	+1 to Level of all Cold Spell Skills	enchant.stat_2254480358
+E	89	+1 to Level of all Lightning Spell Skills	enchant.stat_1545858329
+E	90	+1 to Level of all Chaos Spell Skills	enchant.stat_4226189338
+E	91	+1 to Level of all Physical Spell Skills	enchant.stat_1600707273
+E	92	(40-60)% increased Spell Damage	enchant.stat_2974417149
+E	93	(20-30)% increased Flammability Magnitude	enchant.stat_2968503605
+E	94	(20-30)% increased Freeze Buildup	enchant.stat_473429811
+E	95	(20-30)% increased chance to Shock	enchant.stat_293638271
+E	96	(20-30)% increased Critical Hit Chance for Spells	enchant.stat_737908626
+E	97	(10-15)% increased Cast Speed	enchant.stat_2891184298
+E	98	(20-30)% increased Spell Damage	enchant.stat_2974417149
+U	Headhunter	Heavy Belt	Belt	3957	2	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9IZWFkaHVudGVyIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/24accb4eec/Headhunter.png
+U	Mageblood	Utility Belt	Belt	3545	5	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9NYWdlYmxvb2QiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/79ac3ce7d3/Mageblood.png
+U	Marohi Erqi	Totemic Greatclub	Two Hand Mace	1897	2	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9NYXJvaGlFcnFpIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1b899273b7/MarohiErqi.png
+U	Death Articulated	Ornate Gauntlets	Gloves	1449	4	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9EZWF0aEFydGljdWxhdGVkIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/98e9511278/DeathArticulated.png
+U	Cadiro's Gambit	Primed Quiver	Quiver	624.8	6	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL1BlcmFuZHVzVHVybnN0aWxlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/49f9f76fa9/PerandusTurnstile.png
+U	Lioneye's Glare	Heavy Bow	Bow	560.4	1	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvTGlvbmV5ZXNHbGFyZSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4c11ee6f9c/LioneyesGlare.png
+U	Forgotten Warden	Primal Markings	Body Armour	444.3	2	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZUFuY2llbnRPcmRlciIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5b296b11b7/TheAncientOrder.png
+U	Yoke of Suffering	Bloodstone Amulet	Amulet	439.7	16	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1lva2VPZlN1ZmZlcmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/89e7948e7c/YokeOfSuffering.png
+U	Rite of Passage	Golden Charm	Charm	324	13		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvR29sZGVuVW5pcXVlQ2hhcm0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f76038bf1c/GoldenUniqueCharm.png
+U	Kalandra's Touch	Ring	Ring	310.1	8	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvTWlycm9yUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIiLCJkdXBsaWNhdGVkIjp0cnVlfV0/ec1c789fca/MirrorRing.png
+U	Alpha's Howl	Plumed Cap	Helmet	277.7	9	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQWxwaGFzSG93bCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/172ece8af4/AlphasHowl.png
+U	The Hammer of Faith	Giant Maul	Two Hand Mace	232.8	3	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9IYW1tZXJPZlRoZUNodXJjaCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3c7594aa6a/HammerOfTheChurch.png
+U	Defiance of Destiny	Jade Amulet	Amulet	231.4	11	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0RlZmlhbmNlT2ZEZXN0aW55IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/713775c874/DefianceOfDestiny.png
+U	Leopold's Applause	Embroidered Gloves	Gloves	217.5	18	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9MZW9wb2xkc0FwcGxhdXNlIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5011a98cd5/LeopoldsApplause.png
+U	Hoghunt	Runemastered Felled Greatclub	Two Hand Mace	215.6	1	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9Ib2dodW50IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f2611ee9b4/Hoghunt.png
+U	Prism Guardian	Intricate Crest Shield	Crest Shield	199	4	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvUHJpc21HdWFyZGlhbiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/285ec94b35/PrismGuardian.png
+U	Sunsplinter	Array Buckler	Buckler	142.1	1	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvU3Vuc3BsaW50ZXIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/40019131cb/Sunsplinter.png
+U	The Unleashed	Revered Vestments	Body Armour	138.8	1	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZHVyZmFlZHlyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b03dc32cda/Endurfaedyr.png
+U	Cospri's Will	Assassin Garb	Body Armour	92.56	5	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0Nvc3ByaXNXaWxsIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5b67ecd539/CosprisWill.png
+U	The Mutable Star	Cleric Vestments	Body Armour	92.56	34	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL011dGFibGVTdGFyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/bacbdfc8de/MutableStar.png
+U	Maligaro's Virtuosity	Fine Bracers	Gloves	92.56	32	3,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9NYWxpZ2Fyb3NWaXJ0dW9zaXR5IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/08f6808733/MaligarosVirtuosity.png
+U	Decree of Acuity	Ancient Visor	Helmet	92.56	13	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvU2lnaHRsZXNzQ29udmljdGlvbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/eee08a50e0/SightlessConviction.png
+U	Blackflame	Amethyst Ring	Ring	92.56	19	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CbGFja2ZsYW1lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8d695fb7b5/Blackflame.png
+U	Original Sin	Amethyst Ring	Ring	92.56	45	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9PcmlnaW5hbFNpbiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b911400c32/OriginalSin.png
+U	Berek's Pass	Two-Stone Ring	Ring	92.56	25	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NQYXNzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a1ff602207/BereksPass.png
+U	Uhtred's Chalice	Transcendent Mana Flask	Flask	92.56	20		WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVW5pcXVlcy9VaHRyZWRzTGVnYWN5IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/870f4285f3/UhtredsLegacy.png
+U	Guiding Palm of the Mind	Shrine Sceptre	Sceptre	88.98	17	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0d1aWRpbmdQYWxtTGlnaHRuaW5nIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4a37445a92/GuidingPalmLightning.png
+U	Coward's Legacy	Mail Belt	Belt	86.97	28	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9Db3dhcmRzTGVnYWN5IiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8fbdb591b3/CowardsLegacy.png
+U	Brutus' Lead Sprinkler	Morning Star	One Hand Mace	86.22	17	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9CcnV0dXNMZWFkU3ByaW5rbGVyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ed0bbac0eb/BrutusLeadSprinkler.png
+U	Tyranny's Grip	Runemastered Ironhead Spear	Spear	86.22	4	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvQXJtc0xlbmd0aCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8e44f1d1ac/ArmsLength.png
+U	The Brass Dome	Champion Cuirass	Body Armour	83.54	27	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYXNzRG9tZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e2c74f60ea/BrassDome.png
+U	Splinterheart	Runeforged Recurve Bow	Bow	81.91	10	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvU3BsaW50ZXJoZWFydCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b52c3b7e08/Splinterheart.png
+U	Agnar	Vampiric Longsword	Two Hand Sword	77.18	31	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1VuaXF1ZS9BZ25hciIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3fc3ec385a/Agnar.png
+U	Berek's Respite	Two-Stone Ring	Ring	76.16	26	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NSZXNwaXRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5a88600dfb/BereksRespite.png
+U	Treefingers	Riveted Mitts	Gloves	72	37	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9UcmVlZmluZ2VycyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/37d281ee36/Treefingers.png
+U	Keeper of the Arc	Spiritbone Crown	Helmet	71.07	1	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvS2VlcGVyT2ZUaGVBcmMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8325686753/KeeperOfTheArc.png
+U	Heatshiver	Velvet Cap	Helmet	71.07	4	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvSGVhdHNoaXZlciIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/75bbaee946/Heatshiver.png
+U	Reverie	Shaman Mantle	Body Armour	71.07	7	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0h1c2tPZkRyZWFtcyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/62b9636e39/HuskOfDreams.png
+U	The Coming Calamity	Heroic Armour	Body Armour	70.78	47	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZUNvbWluZ0NhbGFtaXR5IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f446bcebea/TheComingCalamity.png
+U	Lavianga's Spirits	Gargantuan Mana Flask	Flask	70.51	23		WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVW5pcXVlcy9MYXZpYW5nYXNTcGlyaXQiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIiwibGV2ZWwiOjF9XQ/ef79cd6b0d/LaviangasSpirit.png
+U	Bones of Ullr	Lattice Sandals	Boots	70	37	5,6,7,13,70,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0JvbmVzT2ZVbGxyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cae692c545/BonesOfUllr.png
+U	Guiding Palm of the Heart	Shrine Sceptre	Sceptre	64.28	16	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0d1aWRpbmdQYWxtRmlyZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b0f8b93adf/GuidingPalmFire.png
+U	The Bringer of Rain	Decorated Helm	Helmet	61.49	24	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQnJpbmdlck9mUmFpbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/df94a85045/BringerOfRain.png
+U	Asphyxia's Wrath	Broadhead Quiver	Quiver	60.48	37	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL0FzcGh5eGlhc1dyYXRoIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e2de62ad69/AsphyxiasWrath.png
+U	Heart of the Well	Diamond	Jewel	60.16	14		WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZXMvQXBvc3RhdGVzSGVhcnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cc73484d32/ApostatesHeart.png
+U	Berek's Grip	Two-Stone Ring	Ring	53.54	40	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NHcmlwIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/696e998ff9/BereksGrip.png
+U	Decree of Flight	Ancient Leggings	Boots	48.38	5	5,6,7,13,71,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0JvdW5kbGVzc0F1dGhvcml0eSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e7a5b69683/BoundlessAuthority.png
+U	Queen of the Forest	Smuggler Coat	Body Armour	47.38	12	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1F1ZWVuT2ZUaGVGb3Jlc3QiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b55d425217/QueenOfTheForest.png
+U	Tabula Rasa	Garment	Body Armour	46.28	10	1,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RhYnVsYVJhc2EiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8b21a046ec/TabulaRasa.png
+U	Mahuxotl's Machination	Omen Crest Shield	Crest Shield	46.28	4	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvTWFodXhvdGxzTWFjaGluYXRpb24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d32df0ae5/MahuxotlsMachination.png
+U	Drillneck	Penetrating Quiver	Quiver	46.28	2	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL0RyaWxsbmVjayIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d4a4a0617/Drillneck.png
+U	Astramentis	Stellar Amulet	Amulet	46.28	49	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0FzdHJhbWVudGlzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/541d1c98f9/Astramentis.png
+U	Silks of Veneration	Arcane Raiment	Body Armour	46.02	9	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1NpbGtzT2ZWZW5lcmF0aW9uIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3c2151ad54/SilksOfVeneration.png
+U	Guiding Palm of the Eye	Shrine Sceptre	Sceptre	43.11	21	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0d1aWRpbmdQYWxtQ29sZCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3fa1d19d68/GuidingPalmCold.png
+U	Chober Chaber	Runeforged Leaden Greathammer	Two Hand Mace	43.11	3	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9DaG9iZXJDaGFiZXIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3de5003fa3/ChoberChaber.png
+U	Double Vision	Runemastered Dyad Crossbow	Crossbow	43.11	1	13,14,15,16,17,18,19,20,24,46,86	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9Eb3VibGVWaXNpb24iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7522fc1dfa/DoubleVision.png
+U	Winter's Bite	Glass Shank	Dagger	43.11	32	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL1VuaXF1ZXMvTmV2ZXJtZWx0IiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a5a4d70a8e/Nevermelt.png
+U	The Fall of the Axe	Silver Charm	Charm	40.32	30		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvU2lsdmVyVW5pcXVlQ2hhcm0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b1ede8589d/SilverUniqueCharm.png
+U	Fireflower	Solar Amulet	Amulet	39.8	40	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0ZpcmVmbG93ZXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9430446301/Fireflower.png
+U	Hinekora's Sight	Stellar Amulet	Amulet	39.5	83	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0hpbmVrb3Jhc1NpZ2h0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6fc968aceb/HinekorasSight.png
+U	Blood Price	Fierce Greathelm	Helmet	36.5	46	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQmxvb2RQcmljZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3bd93f440f/BloodPrice.png
+U	Tyranny's Grip	Runeforged Ironhead Spear	Spear	35.86	3	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvQXJtc0xlbmd0aCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8e44f1d1ac/ArmsLength.png
+U	Ryslatha's Coil	Ornate Belt	Belt	33.6	73	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9SeXNsYXRoYXNDb2lsIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09d92223e5/RyslathasCoil.png
+U	Kaom's Heart	Conqueror Plate	Body Armour	30	13	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0thb21zSGVhcnQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d8f621abcf/KaomsHeart.png
+U	Chernobog's Pillar	Blacksteel Tower Shield	Tower Shield	29.12	16	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQ2hlcm5vYm9nc1BpbGxhciIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c63ec06c7d/ChernobogsPillar.png
+U	Thunderfist	Utility Wraps	Gloves	28.43	2	13,26,27,28,29,30,31,32,49	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9UaHVuZGVyZmlzdCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/fd7ad7616f/Thunderfist.png
+U	Thrillsteel	Spired Greathelm	Helmet	23.69	19	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhyaWxsc3RlZWwiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5356ecced3/Thrillsteel.png
+U	Crown of Eyes	Vermeil Circlet	Helmet	23.69	13	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZkV5ZXMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/27fa23fd11/CrownOfEyes.png
+U	Constricting Command	Viper Cap	Helmet	23.69	30	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ29uc3RyaWN0aW5nQ29tbWFuZCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2950de57ef/ConstrictingCommand.png
+U	Nazir's Judgement	Runeforged Steelpoint Quarterstaff	Quarterstaff	22.7	1	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9OYXppcnNKdWRnZW1lbnQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d993287a1d/NazirsJudgement.png
+U	Greentusk	Sanctuary Sword	One Hand Sword	22.47	167	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL1VuaXF1ZXMvR3JlZW50dXNrIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/05c75a3f37/Greentusk.png
+U	Shavronne's Satchel	Fine Belt	Belt	20.83	44	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9TaGF2cm9ubmVzU2F0Y2hlbCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/03b20ba6b9/ShavronnesSatchel.png
+U	Doryani's Prototype	Scale Mail	Body Armour	20.82	63	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0RvcnlhbmlzUHJvdG90eXBlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3aa91dec0b/DoryanisPrototype.png
+U	Plaguefinger	Gauze Wraps	Gloves	20.16	57	13,26,27,28,29,30,31,32,49	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9QbGFndWVmaW5nZXIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f88ef1cca5/Plaguefinger.png
+U	Dream Fragments	Sapphire Ring	Ring	20.16	34	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9EcmVhbUZyYWdtZW50cyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9cec05becb/DreamFragments.png
+U	Molten Tenet	Plate Belt	Belt	19.4	48	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9JbmZlcm5vY2xhc3AiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8b588f973c/Infernoclasp.png
+U	Tidebreaker	Pointed Maul	Two Hand Mace	17.93	52	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9UaWRlYnJlYWtlciIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d3f1c52b5b/Tidebreaker.png
+U	Sacrosanctum	Corvus Mantle	Body Armour	17.25	18	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1NhY3Jvc2FuY3R1bSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/33fa9ba94c/Sacrosanctum.png
+U	Trenchtimbre	Spiked Club	One Hand Mace	16.9	77	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9UcmVuY2h0aW1icmUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b07d6d6d58/Trenchtimbre.png
+U	Cloak of Defiance	Havoc Raiment	Body Armour	16.4	38	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0Nsb2FrT2ZEZWZpYW5jZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a7be13f435/CloakOfDefiance.png
+U	Snakepit	Pearl Ring	Ring	15.68	81	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9TbmFrZXBpdCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b272f3e194/Snakepit.png
+U	Wake of Destruction	Secured Leggings	Boots	15.28	66	5,6,7,13,71,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1dha2VPZkRlc3RydWN0aW9uIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cca716f5a6/WakeOfDestruction.png
+U	Yriel's Fostering	Strider Vest	Body Armour	15	11	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1lyaWVsc0Zvc3RlcmluZyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e50b16617a/YrielsFostering.png
+U	Corpsewade	Runemastered Iron Greaves	Boots	15	1	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0NvcnBzZXdhZGUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8a11e9b486/Corpsewade.png
+U	Trampletoe	Trimmed Greaves	Boots	14.6	19	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1RyYW1wbGV0b2UiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/eed7a02130/Trampletoe.png
+U	Hrimnor's Hymn	Oak Greathammer	Two Hand Mace	13.62	9	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9Icmltbm9yc0h5bW4iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d37a6c8bd3/HrimnorsHymn.png
+U	Svalinn	Crucible Tower Shield	Tower Shield	13.5	26	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvU3ZhbGlubiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9725b3d511/Svalinn.png
+U	Birth of Fury	Stone Greaves	Boots	13.37	54	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0JpcnRoT2ZGdXJ5IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/11cb01dff1/BirthOfFury.png
+U	Snakebite	Spined Bracers	Gloves	13	13	3,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9TbmFrZWJpdGUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/363ad81979/Snakebite.png
+U	Prized Pain	Iron Ring	Ring	12.5	26	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9Qcml6ZWRQYWluIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c6e64a607b/PrizedPain.png
+U	Vis Mortis	Scholar's Raiment	Body Armour	12.3	2	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1Zpc01vcnRpcyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c1e940857f/VisMortis.png
+U	Cloak of Flame	Silk Robe	Body Armour	12.28	6	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0Nsb2FrT2ZGbGFtZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c3f662adf6/CloakOfFlame.png
+U	Hiltless	Arced Blade	Two Hand Sword	11.35	171	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1VuaXF1ZS9IaWx0bGVzcyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c4564730ca/Hiltless.png
+U	Goldrim	Felt Cap	Helmet	11.2	40	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvR29sZHJpbSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0e0b09916b/Goldrim.png
+U	Pledge of Absolution	Burnished Gauntlets	Gloves	11.2	11	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9BZXJpc3ZhbmVzV2luZ3MiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5faa0c7ee9/AerisvanesWings.png
+U	Levinstone	Topaz Ring	Ring	11.2	58	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9TdG9uZU9mT25kYXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/c79d385052/StoneOfOndar.png
+U	Nascent Hope	Thawing Charm	Charm	10.98	30		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvVGhhd2luZ1VuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/310b095659/ThawingUniqueCharm.png
+U	Double Vision	Runeforged Dyad Crossbow	Crossbow	10	1	13,14,15,16,17,18,19,20,24,46,86	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9Eb3VibGVWaXNpb24iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7522fc1dfa/DoubleVision.png
+U	Atziri's Step	Cinched Boots	Boots	10	1	3,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0F0emlyaXNTdGVwIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8aa2a21e43/AtzirisStep.png
+U	Essentia Sanguis	Furtive Wraps	Gloves	10	23	13,26,27,28,29,30,31,32,49	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9Fc3NlbnRpYVNhbmd1aXMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b52adc9de8/EssentiaSanguis.png
+U	The Vertex	Tribal Mask	Helmet	10	25	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhlVmVydGV4IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/baf0218c37/TheVertex.png
+U	Myris Uxor	Covert Hood	Helmet	9.9	40	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvTXlyaXNVeG9yIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d727c4469a/MyrisUxor.png
+U	Mind of the Council	Death Mask	Helmet	9.2	17	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvTWluZE9mVGhlQ291bmNpbCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/81afd61b67/MindOfTheCouncil.png
+U	Doomfletch	Composite Bow	Bow	6.81	31	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvRG9vbWZsZXRjaCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2f284498c5/Doomfletch.png
+U	Saitha's Spear	Barbed Spear	Spear	6.81	46	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvU2FpdGhhc1NwZWFyIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6f2b36d0bc/SaithasSpear.png
+U	Viper's Pledge	Bloodletting Dagger	Dagger	6.81	67	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL1VuaXF1ZXMvVGhlUml2ZXIiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/817a177f39/TheRiver.png
+U	Redblade Banner	Heraldric Tower Shield	Tower Shield	6.72	86	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvUmVkYmxhZGVCYW5uZXIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0be03f17e1/RedbladeBanner.png
+U	Beira's Anguish	Dousing Charm	Charm	6.72	66		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvRG91c2luZ1VuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7bac529607/DousingUniqueCharm.png
+U	Prism of Belief	Diamond	Jewel	6.72	299		WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhY3JlZEZsYW1lSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/04600d71f9/SacredFlameJewel.png
+U	Candlemaker	Sombre Gloves	Gloves	5.73	25	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9DYW5kbGVtYWtlciIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c4ecb2c1cc/Candlemaker.png
+U	Ghostwrithe	Tattered Robe	Body Armour	5.73	22	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0dob3N0d3JpdGhlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b30945f896/Ghostwrithe.png
+U	Waveshaper	Tideseer Mantle	Body Armour	5.73	44	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1dhdmVzaGFwZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/73f7dcf704/Waveshaper.png
+U	Murkshaft	Toxic Quiver	Quiver	5.3	14	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL011cmtzaGFmdCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5ce208bdcf/Murkshaft.png
+U	Carnage Heart	Amber Amulet	Amulet	5.1	42	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0Nhcm5hZ2VIZWFydCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/fa1b9d80b8/CarnageHeart.png
+U	Serpent's Egg	Gold Amulet	Amulet	4.95	67	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1RoZVNlcnBlbnRzRWdnIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fe60331911/TheSerpentsEgg.png
+U	Splinterheart	Recurve Bow	Bow	4.54	304	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvU3BsaW50ZXJoZWFydCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b52c3b7e08/Splinterheart.png
+U	Slivertongue	Zealot Bow	Bow	4.54	261	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvU2xpdmVydG9uZ3VlIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d3e0a63593/Slivertongue.png
+U	The Covenant	Altar Robe	Body Armour	4.48	71	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZUNvdmVuYW50IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/90335a8685/TheCovenant.png
+U	Windscream	Feathered Sandals	Boots	4.48	52	5,6,7,13,70,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1dpbmRzY3JlYW0iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/12efc65e3f/Windscream.png
+U	Leer Cast	Hooded Mask	Helmet	4.48	116	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvTGVlcmNhc3QiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7bddf9699d/Leercast.png
+U	Powertread	Hunting Shoes	Boots	4.48	97	5,6,7,13,49,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1Bvd2VydHJlYWQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5f6db9c27d/Powertread.png
+U	Bloodbarrier	Iron Buckler	Buckler	4.48	24	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQmxvb2RCYXJyaWVyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fec2501808/BloodBarrier.png
+U	Crown of the Victor	Iron Crown	Helmet	4.48	38	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZlRoZVZpY3RvciIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8397c94ec0/CrownOfTheVictor.png
+U	Veil of the Night	Martyr Crown	Helmet	4.48	35	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVmVpbE9mVGhlTmlnaHQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8a2266e6be/VeilOfTheNight.png
+U	Atziri's Acuity	Moulded Mitts	Gloves	4.48	87	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9BdHppcmlzQWN1aXR5IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/190d063426/AtzirisAcuity.png
+U	Enfolding Dawn	Pilgrim Vestments	Body Armour	4.48	595	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZm9sZGluZ0Rhd24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/161d56efb4/EnfoldingDawn.png
+U	Thief's Torment	Emerald Ring	Ring	4.48	56	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9UaGllZnNUb3JtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/77112d5a83/ThiefsTorment.png
+U	Andvarius	Gold Ring	Ring	4.48	104	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9BbmR2YXJpdXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/62ed73e3a0/Andvarius.png
+U	Byrnabas	Wide Belt	Belt	4.48	39	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9CeXJuYWJhcyIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f4ee3256e9/Byrnabas.png
+U	For Utopia	Stone Charm	Charm	4.48	37		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvU3RvbmVVbmlxdWVDaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6624d23611/StoneUniqueCharm.png
+U	Fixation of Yix	Stellar Amulet	Amulet	4.26	61	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0ZpeGF0aW9uT2ZZaXgiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9ecf97e35/FixationOfYix.png
+U	Couture of Crimson	Gilded Vestments	Body Armour	4	36	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0NvdXR1cmVPZkNyaW1zb24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0d5b007f91/CoutureOfCrimson.png
+U	Cornathaum	Heavy Crown	Helmet	4	33	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ29ybmF0aGF1bSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f4b843aeb6/Cornathaum.png
+U	Ghostmarch	Threaded Shoes	Boots	4	7	5,6,7,13,49,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0dob3N0bWFyY2giLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f006ab6d79/Ghostmarch.png
+U	Painter's Servant	Torn Gloves	Gloves	4	134	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9QYWludGVyc1NlcnZhbnQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b0ab8bb2b3/PaintersServant.png
+U	Decree of Loyalty	Ancient Mail	Body Armour	4	17	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1VuZmFsdGVyaW5nRmFpdGgiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/80d270d3c3/UnfalteringFaith.png
+U	Facebreaker	Stocky Mitts	Gloves	3.82	52	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9GYWNlYnJlYWtlciIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d705179147/Facebreaker.png
+U	Beetlebite	Threaded Shoes	Boots	3.82	87	5,6,7,13,49,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0NoYWluc09mRGVzaHJldCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e698c477b2/ChainsOfDeshret.png
+U	Greed's Embrace	Vaal Cuirass	Body Armour	3.6	24	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0dyZWVkc0VtYnJhY2UiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/05ecc071b0/GreedsEmbrace.png
+U	Nebuloch	Execratus Hammer	One Hand Mace	3	48	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9OZWJ1bG9jaCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/7ca484b375/Nebuloch.png
+U	Deathblow	Doubled Gauntlets	Gloves	3	49	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9EZWF0aGJsb3ciLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dff2783525/Deathblow.png
+U	Belly of the Beast	Explorer Armour	Body Armour	3	43	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JlbGx5T2ZUaGVCZWFzdCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1db9bc2971/BellyOfTheBeast.png
+U	Sands of Silk	Shrouded Vest	Body Armour	3	21	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1NhbmRzT2ZTaWxrIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/eff6f483c9/SandsOfSilk.png
+U	Tetzlapokal's Desire	Votive Raiment	Body Armour	2.46	6	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RldHpsYXBva2Fsc0Rlc2lyZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a100163884/TetzlapokalsDesire.png
+U	Widowhail	Crude Bow	Bow	2.27	1296	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvV2lkb3doYWlsIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2003f478c3/Widowhail.png
+U	Skysliver	Winged Spear	Spear	2.27	94	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvU2t5c2xpdmVyIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b495502d39/Skysliver.png
+U	Fairgraves' Curse	Artillery Bow	Bow	2.27	439	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvRGVhbGVyc0hhbmQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cfe4041e8c/DealersHand.png
+U	Dusk Vigil	Ashen Staff	Staff	2.27	611	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9EdXNrVmlnaWwiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b954b60c30/DuskVigil.png
+U	Lifesprig	Attuned Wand	Wand	2.27	639	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL0xpZmVzcHJpZyIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/cbe8c8c6dd/Lifesprig.png
+U	Amor Mandragora	Changeling Talisman	Talisman	2.27	526	13,14,15,16,17,18,19,20,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVW5pcXVlcy9BbW9yTWFuZHJhZ29yYSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/98113cdc0a/AmorMandragora.png
+U	Sire of Shards	Chiming Staff	Staff	2.27	438	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9TaXJlT2ZTaGFyZHMiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/4d78611003/SireOfShards.png
+U	Matsya	Crescent Quarterstaff	Quarterstaff	2.27	62	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9NYXRzeWEiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8bdeb43831/Matsya.png
+U	The Empty Roar	Cultist Greathammer	Two Hand Mace	2.27	207	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9UaGVFbXB0eVJvYXIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9e06f9572b/TheEmptyRoar.png
+U	Death's Harp	Dualstring Bow	Bow	2.27	61	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvRGVhdGhzSGFycCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2205f4c8b2/DeathsHarp.png
+U	Double Vision	Dyad Crossbow	Crossbow	2.27	489	13,14,15,16,17,18,19,20,24,46,86	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9Eb3VibGVWaXNpb24iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7522fc1dfa/DoubleVision.png
+U	Hysseg's Claw	Familial Talisman	Talisman	2.27	381	13,14,15,16,17,18,19,20,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVW5pcXVlcy9IYW5kT2ZUaGVDbGFuIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5ff4ad8d36/HandOfTheClan.png
+U	Tangletongue	Forked Spear	Spear	2.27	603	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvVGFuZ2xldG9uZ3VlIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a55bc05abe/Tangletongue.png
+U	The Sentry	Gothic Quarterstaff	Quarterstaff	2.27	437	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9UaGVTZW50cnkiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a21add4399/TheSentry.png
+U	Splinter of Lorrata	Hardwood Spear	Spear	2.27	25	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvU3BsaW50ZXJPZkxvcnJhdGEiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a7d5da386c/SplinterOfLorrata.png
+U	Chainsting	Hunting Spear	Spear	2.27	340	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvQ2hhaW5zdGluZyIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b8126e6cd8/Chainsting.png
+U	Tyranny's Grip	Ironhead Spear	Spear	2.27	689	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvQXJtc0xlbmd0aCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8e44f1d1ac/ArmsLength.png
+U	Chober Chaber	Leaden Greathammer	Two Hand Mace	2.27	512	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9DaG9iZXJDaGFiZXIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3de5003fa3/ChoberChaber.png
+U	Pillar of the Caged God	Long Quarterstaff	Quarterstaff	2.27	441	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9QaWxsYXJPZlRoZUNhZ2VkR29kIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b79c320a48/PillarOfTheCagedGod.png
+U	Font of Power	Omen Sceptre	Sceptre	2.27	404	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0ZvbnRPZlBvd2VyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b2eb2bdf05/FontOfPower.png
+U	The Searing Touch	Pyrophyte Staff	Staff	2.27	34	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9TZWFyaW5nVG91Y2giLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5cbbb578a8/SearingTouch.png
+U	Quill Rain	Shortbow	Bow	2.27	98	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvUXVpbGxSYWluIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a9660e5743/QuillRain.png
+U	Frostbreath	Slim Mace	One Hand Mace	2.27	299	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9Gcm9zdGJyZWF0aCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/876b9638d1/Frostbreath.png
+U	Nazir's Judgement	Steelpoint Quarterstaff	Quarterstaff	2.27	286	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9OYXppcnNKdWRnZW1lbnQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d993287a1d/NazirsJudgement.png
+U	Brain Rattler	Studded Greatclub	Two Hand Mace	2.27	65	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9CcmFpbnJhdHRsZXIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/68b834f0c5/Brainrattler.png
+U	Shyaba	Temple Maul	Two Hand Mace	2.27	309	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9TaHlhYmEiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1404d3a5d3/Shyaba.png
+U	Rampart Raptor	Tense Crossbow	Crossbow	2.27	408	13,14,15,16,17,18,19,20,24,46,86	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9SYW1wYXJ0UmFwdG9yIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/72f2d2f130/RampartRaptor.png
+U	Earthbound	Voltaic Staff	Staff	2.27	373	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9FYXJ0aGJvdW5kIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6262196371/Earthbound.png
+U	Daevata's Wind	War Spear	Spear	2.27	336	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzL1VuaXF1ZXMvRGFldmF0YXNXaW5kIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a81d8d0cb9/DaevatasWind.png
+U	Sculpted Suffering	Warpick	One Hand Mace	2.27	221	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9TY3VscHRlZFN1ZmZlcmluZyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9b747a9951/SculptedSuffering.png
+U	Surge of the Tide	Lumbering Talisman	Talisman	2.27	177	13,14,15,16,17,18,19,20,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVW5pcXVlcy9UYXdob2FzRG9taW5pb24iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/777eda7924/TawhoasDominion.png
+U	Spiteful Floret	Nettle Talisman	Talisman	2.27	372	13,14,15,16,17,18,19,20,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVW5pcXVlcy9Dcmltc29uQ2hyeXNhbGlzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/afd2b9aad6/CrimsonChrysalis.png
+U	Ironbound	Warden Bow	Bow	2.27	55	13,14,19,20,42,43,44,45,46,47,48	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1VuaXF1ZXMvSXJvbmJvdW5kIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09f0e9dce9/Ironbound.png
+U	Redbeak	Shortsword	One Hand Sword	2.27	1077	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL1VuaXF1ZXMvUmVkYmVhayIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/33c430b8b4/Redbeak.png
+U	Seske's Spoon	Crone Knife	Dagger	2.27	374	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL1VuaXF1ZXMvSGVhZHNjcmFtYmxlciIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6535366ba2/Headscrambler.png
+U	Shiversting	Bastard Sword	Two Hand Sword	2.27	695	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1VuaXF1ZS9TaGl2ZXJzdGluZyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/45e601d0c2/Shiversting.png
+U	Elysium	Sickle Sword	One Hand Sword	2.27	305	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL1VuaXF1ZXMvV2FycGVkSG9yaXpvbiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3bf7dc9582/WarpedHorizon.png
+U	Edge of Confluence	Arced Blade	Two Hand Sword	2.27	389	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1VuaXF1ZS9FZGdlT2ZDb25mbHVlbmNlIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/935435aee8/EdgeOfConfluence.png
+U	Screamcatcher	Roaring Staff	Staff	2.27	276	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9TY3JlYW1jYXRjaGVyIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/905cdd0c2f/Screamcatcher.png
+U	Grasp of Undeath	Galvanic Wand	Wand	2.27	684	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL1JvZE9mRW5lcnZhdGlvbiIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/acc33166ec/RodOfEnervation.png
+U	Death's Hand	Clasped Sceptre	Sceptre	2.27	469	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0RlYXRoc0hhbmQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/94aa43c2ea/DeathsHand.png
+U	Ervig's Cane	Druidic Staff	Staff	2.27	69	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9FcnZpZ3NSdWluIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/9b34fdd864/ErvigsRuin.png
+U	Lightning Coil	Ancestral Mail	Body Armour	2.24	22	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0xpZ2h0bmluZ0NvaWwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/c265ed86cd/LightningCoil.png
+U	Redflare Conduit	Anchorite Garb	Body Armour	2.24	369	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1JlZGZsYXJlQ29uZHVpdCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6b4425ca6d/RedflareConduit.png
+U	Window to Paradise	Barricade Tower Shield	Tower Shield	2.24	261	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvV2luZG93VG9QYXJhZGlzZSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5c55bb9f48/WindowToParadise.png
+U	Rearguard	Blunt Quiver	Quiver	2.24	310	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL1JlYXJndWFyZCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/06e6721fe8/Rearguard.png
+U	Dreadfist	Bolstered Mitts	Gloves	2.24	364	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9EcmVhZGZpc3QiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8544405e4c/Dreadfist.png
+U	Darkray Vectors	Braced Sabatons	Boots	2.24	55	5,6,7,13,25,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0RhcmtyYXlWZWN0b3JzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1d850eef22/DarkrayVectors.png
+U	Doomgate	Braced Tower Shield	Tower Shield	2.24	418	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvRG9vbWdhdGUiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d38a404d2f/Doomgate.png
+U	Greymake	Brimmed Helm	Helmet	2.24	90	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvR3JleW1ha2UiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ad331cc55d/Greymake.png
+U	The Infinite Pursuit	Bronze Greaves	Boots	2.24	408	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1RoZUluZmluaXRlUHVyc3VpdCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4fdafe7cbb/TheInfinitePursuit.png
+U	Pariah's Embrace	Cloaked Mail	Body Armour	2.24	537	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1BhcmlhaHNFbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b0f9e05617/PariahsEmbrace.png
+U	The Smiling Knight	Cowled Helm	Helmet	2.24	340	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhlU21pbGluZ0tuaWdodCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f3cc309ae7/TheSmilingKnight.png
+U	Feathered Fortress	Crescent Targe	Targe	2.24	410	13,25,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvRmVhdGhlcmVkRm9ydHJlc3MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/335bc3d0c6/FeatheredFortress.png
+U	The Eternal Spark	Crystal Focus	Focus	2.24	263	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvRXRlcm5hbFNwYXJrIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/97e8b781ae/EternalSpark.png
+U	Crown of the Pale King	Cultist Crown	Helmet	2.24	274	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZlRoZVBhbGVLaW5nIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4f2d8b7dc4/CrownOfThePaleKing.png
+U	Gloamgown	Elementalist Robe	Body Armour	2.24	308	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0dsb2FtZ293biIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/343e19601f/Gloamgown.png
+U	Deidbell	Elite Greathelm	Helmet	2.24	347	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRGVpZGJlbGwiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bbe18732ac/Deidbell.png
+U	Saffell's Frame	Emblem Crest Shield	Crest Shield	2.24	67	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvU2FmZmVsc0ZyYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b030222d54/SaffelsFrame.png
+U	Gamblesprint	Embossed Boots	Boots	2.24	410	3,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0dhbWJsZXNwcmludCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/cec4f3257a/Gamblesprint.png
+U	Carrion Call	Engraved Focus	Focus	2.24	228	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvQ2FycmlvbkNhbGwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cb9d0e127c/CarrionCall.png
+U	Mask of the Sanguimancer	Face Mask	Helmet	2.24	52	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvUGhhbnRvbUJsb29kIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/913957c654/PhantomBlood.png
+U	Mask of the Stitched Demon	Feathered Tiara	Helmet	2.24	41	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvTWFza09mVGhlU3RpdGNoZWREZW1vbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6848b807d5/MaskOfTheStitchedDemon.png
+U	Blackgleam	Fire Quiver	Quiver	2.24	481	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL0JsYWNrZ2xlYW0iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2ccaff8cab/Blackgleam.png
+U	Grip of Winter	Firm Bracers	Gloves	2.24	469	3,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9HcmlwT2ZXaW50ZXIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7a9121352d/GripOfWinter.png
+U	Blackbraid	Fur Plate	Body Armour	2.24	48	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JsYWNrYnJhaWQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1195c80b8d/Blackbraid.png
+U	Atziri's Disdain	Gold Circlet	Helmet	2.24	491	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQXR6aXJpc0Rpc2RhaW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIiwicmVsaWMiOjB9XQ/270dfa424d/AtzirisDisdain.png
+U	Blueflame Bracers	Goldcast Cuffs	Gloves	2.24	297	13,26,27,28,29,30,31,32,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9TdW5Db25zdHJpY3RvciIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9278d6c051/SunConstrictor.png
+U	Erian's Cobble	Guarded Helm	Helmet	2.24	570	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvR3JpbXJvdENvaWYiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dd7ef9bbea/GrimrotCoif.png
+U	Apron of Emiran	Hermit Garb	Body Armour	2.24	385	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0Fwcm9uT2ZFbWlyYW4iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/493c3a232d/ApronOfEmiran.png
+U	The Hollow Mask	Hewn Mask	Helmet	2.24	333	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvTWFza09mVGhlSG9sbG93IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/9da92fc685/MaskOfTheHollow.png
+U	The Black Doubt	Hexer's Robe	Body Armour	2.24	395	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZUJsYWNrRG91YnQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/023ca4d7af/TheBlackDoubt.png
+U	Elevore	Hunter Hood	Helmet	2.24	42	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRWxldm9yZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1444032605/Elevore.png
+U	Demon Stitcher	Intricate Gloves	Gloves	2.24	354	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9EZW1vblN0aXRjaGVyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/85db93f065/DemonStitcher.png
+U	Edyrn's Tusks	Iron Cuirass	Body Armour	2.24	467	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VkeXJuc1R1c2tzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/9a332a0d2e/EdyrnsTusks.png
+U	Corpsewade	Iron Greaves	Boots	2.24	382	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0NvcnBzZXdhZGUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8a11e9b486/Corpsewade.png
+U	Kitoko's Current	Jewelled Gloves	Gloves	2.24	512	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9HYXJ1a3NDdXJyZW50IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/37ca4af501/GaruksCurrent.png
+U	Crest of Ardura	Jingling Crest Shield	Crest Shield	2.24	289	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQ3Jlc3RPZkFyZHVyYSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/00dd22db9d/CrestOfArdura.png
+U	Prayers for Rain	Keth Raiment	Body Armour	2.24	333	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1ByYXllcnNGb3JSYWluIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/695847a00b/PrayersForRain.png
+U	Widow's Reign	Knight Armour	Body Armour	2.24	49	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1dpZG93c1JlaWduIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b052df9b19/WidowsReign.png
+U	Radiant Grief	Lace Hood	Helmet	2.24	417	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvUmFkaWFudEdyaWVmIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6966d29a8e/RadiantGrief.png
+U	Briarpatch	Laced Boots	Boots	2.24	273	3,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0JyaWFycGF0Y2giLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5729410c81/Briarpatch.png
+U	Aurseize	Layered Gauntlets	Gloves	2.24	58	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9BdXJzZWl6ZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3860d4efbe/Aurseize.png
+U	Bristleboar	Leather Vest	Body Armour	2.24	681	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyaXN0bGVib2FyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a990c318c3/Bristleboar.png
+U	Bushwhack	Lizardscale Boots	Boots	2.24	643	3,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0J1c2h3YWNrIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2b4eaa8008/Bushwack.png
+U	The Knight-errant	Mail Sabatons	Boots	2.24	453	5,6,7,13,25,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0tuaWdodEVycmFudCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c9b81f5301/KnightErrant.png
+U	Sierran Inheritance	Marabout Garb	Body Armour	2.24	39	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL011dGV3aW5kU2FpbCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/41563c0946/MutewindSail.png
+U	Titanrot Cataphract	Maraketh Cuirass	Body Armour	2.24	657	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RpdGFucm90Q2F0YXBocmFjdCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/488faa86b6/TitanrotCataphract.png
+U	Rise of the Phoenix	Omen Crest Shield	Crest Shield	2.24	393	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0NyZXN0MDYiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6ba061f56a/Crest06.png
+U	Calgyra's Arc	Ornate Buckler	Buckler	2.24	94	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQ2FsZ3lyYXNBcmMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/034b5b4920/CalgyrasArc.png
+U	Ashrend	Pathfinder Coat	Body Armour	2.24	47	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0FzaHJlbmQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/57812fbbaf/Ashrend.png
+U	Nightscale	Pauascale Gloves	Gloves	2.24	354	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9OaWdodHNjYWxlIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/854d34c57b/Nightscale.png
+U	Valako's Vice	Plate Gauntlets	Gloves	2.24	371	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9WYWxha29zVmljZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/eaa501c825/ValakosVice.png
+U	Rondel de Ezo	Plated Buckler	Buckler	2.24	298	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvUm9uZGVsRGVFem8iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8b6a73e250/RondelDeEzo.png
+U	Foxshade	Quilted Vest	Body Armour	2.24	698	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0ZveGZvcm0iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f0823ddf72/Foxform.png
+U	Lycosidae	Rampart Tower Shield	Tower Shield	2.24	398	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvTHljb3NhIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6f1b56c26a/Lycosa.png
+U	Briskwrap	Rhoahide Coat	Body Armour	2.24	677	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyaXNrd3JhcCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/218fe84d16/Briskwrap.png
+U	Kaltenhalt	Ridged Buckler	Buckler	2.24	457	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvS2FsdGVuaGFsdCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d92d7571ef/Kaltenhalt.png
+U	Jarngreipr	Ringmail Gauntlets	Gloves	2.24	289	13,25,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9KYXJuZ3JlaXByIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/17f7200860/Jarngreipr.png
+U	Gravebind	Rope Cuffs	Gloves	2.24	81	13,26,27,28,29,30,31,32,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9HcmF2ZWJpbmQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b24b39dbcc/Gravebind.png
+U	Legionstride	Rough Greaves	Boots	2.24	668	2,5,6,7,13,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0xlZ2lvbnN0cmlkZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/21e4beb29d/Legionstride.png
+U	The Prisoner's Manacles	Kalguuran Cuffs	Gloves	2.24	198	13,26,27,28,29,30,31,32,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9Qcmlzb25lcnNNYW5hY2xlcyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/69b65a9c2d/PrisonersManacles.png
+U	The Sunken Vessel	Knight Armour	Body Armour	2.24	499	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZVN1bmtlblZlc3NlbCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/673054f6d7/TheSunkenVessel.png
+U	Geofri's Sanctuary	Revered Vestments	Body Armour	2.24	228	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0dlb2ZyaXNTYW5jdHVhcnkiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a6b93c135c/GeofrisSanctuary.png
+U	Nightwalker	Frayed Shoes	Boots	2.24	485	5,6,7,13,49,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1NoYWRvd3N0ZXAiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/4adfcbd807/Shadowstep.png
+U	The Biting Gale	Full Plate	Body Armour	2.24	321	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0tpbmdzZ3VhcmQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d9e01f3a0d/Kingsguard.png
+U	Revered Resin	Amber Amulet	Amulet	2.24	561	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1JldmVyZWRSZXNpbiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6139c327c5/ReveredResin.png
+U	Ming's Heart	Amethyst Ring	Ring	2.24	1113	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9NaW5nc0hlYXJ0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/aa98f01580/MingsHeart.png
+U	The Everlasting Gaze	Azure Amulet	Amulet	2.24	912	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1RoZUV2ZXJsYXN0aW5nR2F6ZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6712f57467/TheEverlastingGaze.png
+U	Ungil's Harmony	Azure Amulet	Amulet	2.24	429	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1VuZ2lsc0hhcm1vbnkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6865185b8f/UngilsHarmony.png
+U	The Anvil	Bloodstone Amulet	Amulet	2.24	65	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1RoZUFudmlsIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ee5dc2e9b8/TheAnvil.png
+U	Idol of Uldurn	Crimson Amulet	Amulet	2.24	57	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0lkb2xPZlVsZHVybiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/86bf4bd5d7/IdolOfUldurn.png
+U	Igniferis	Crimson Amulet	Amulet	2.24	487	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0lnbmlmZXJpcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5283d32ccb/Igniferis.png
+U	Bijouborne	Double Belt	Belt	2.24	37	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9Ud2luY2xhc3AiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/623cb1b701/Twinclasp.png
+U	Death Rush	Emerald Ring	Ring	2.24	465	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9EZWF0aFJ1c2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/85c32a7b7b/DeathRush.png
+U	Vigilant View	Emerald Ring	Ring	2.24	55	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9WaWdpbGFudFZpZXciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/345b32ae58/VigilantView.png
+U	Eye of Chayula	Gold Amulet	Amulet	2.24	46	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0V5ZU9mQ2hheXVsYSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b46b4e3204/EyeOfChayula.png
+U	Perandus Seal	Gold Ring	Ring	2.24	53	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9QZXJhbmR1c1NlYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/72cf86d082/PerandusSeal.png
+U	Ventor's Gamble	Gold Ring	Ring	2.24	180	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9WZW50b3JzR2FtYmxlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/bc113c96d9/VentorsGamble.png
+U	Waistgate	Heavy Belt	Belt	2.24	73	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png
+U	Blackheart	Iron Ring	Ring	2.24	470	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CbGFja2hlYXJ0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d6d4fda0c5/Blackheart.png
+U	Icefang Orbit	Iron Ring	Ring	2.24	208	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9JY2VmYW5nT3JiaXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9669553284/IcefangOrbit.png
+U	Venopuncture	Iron Ring	Ring	2.24	305	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9WZW5vcHVuY3R1cmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/052bb442a9/Venopuncture.png
+U	Surefooted Sigil	Jade Amulet	Amulet	2.24	521	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1N1cmVmb290ZWRTaWdpbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78449612a8/SurefootedSigil.png
+U	Ligurium Talisman	Lapis Amulet	Amulet	2.24	403	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0xpZ3VyaXVtVGFsaXNtYW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ad4bae46d9/LiguriumTalisman.png
+U	Stone of Lazhwar	Lapis Amulet	Amulet	2.24	373	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1N0b25lT2ZMYXpod2FyIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8d95196560/StoneOfLazhwar.png
+U	Doedre's Damning	Lazuli Ring	Ring	2.24	76	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9Eb2VkcmVzRGFtbmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8b682589c5/DoedresDamning.png
+U	Glowswarm	Lazuli Ring	Ring	2.24	617	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9HbG93c3dhcm0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a6ab61abaf/Glowswarm.png
+U	Seed of Cataclysm	Lazuli Ring	Ring	2.24	89	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9TZWVkT2ZDYXRhY2x5c20iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/4ae8a2cc6d/SeedOfCataclysm.png
+U	Keelhaul	Linen Belt	Belt	2.24	247	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9LZWVsaGF1bCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4a427d3e49/Keelhaul.png
+U	Soul Tether	Long Belt	Belt	2.24	558	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9Tb3VsVGV0aGVyIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3a7bb8985a/SoulTether.png
+U	Rondel of Fragility	Lunar Amulet	Amulet	2.24	426	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL1JvbmRlbE9mRnJhZ2lsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/156889f601/RondelOfFragility.png
+U	Evergrasping Ring	Pearl Ring	Ring	2.24	363	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9FdmVyZ3Jhc3BpbmdSaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2e75de4433/EvergraspingRing.png
+U	Heartbound Loop	Pearl Ring	Ring	2.24	350	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9IZWFydGJvdW5kTG9vcCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/dff515495d/HeartboundLoop.png
+U	Goregirdle	Plate Belt	Belt	2.24	38	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9Hb3JlZ2lyZGxlIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fbe737d02a/Goregirdle.png
+U	Gifts from Above	Prismatic Ring	Ring	2.24	334	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9HaWZ0c0Zyb21BYm92ZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4397e88f74/GiftsFromAbove.png
+U	Meginord's Girdle	Rawhide Belt	Belt	2.24	244	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9NZWdpbm9yZHNHaXJkbGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2feba3dafb/MeginordsGirdle.png
+U	Blistering Bond	Ruby Ring	Ring	2.24	438	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CbGlzdGVyaW5nQm9uZCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/624abc8043/BlisteringBond.png
+U	Cracklecreep	Ruby Ring	Ring	2.24	837	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9DcmFja2xlY3JlZXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8d67f6a770/Cracklecreep.png
+U	Polcirkeln	Sapphire Ring	Ring	2.24	698	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9Qb2xjaXJrZWxuIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/dc74bcffd7/Polcirkeln.png
+U	Whisper of the Brotherhood	Sapphire Ring	Ring	2.24	508	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9XaGlzcGVyT2ZUaGVCcm90aGVyaG9vZCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4f026422fc/WhisperOfTheBrotherhood.png
+U	Beacon of Azis	Solar Amulet	Amulet	2.24	571	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0JlYWNvbk9mQXppcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2d0ad03930/BeaconOfAzis.png
+U	Call of the Brotherhood	Topaz Ring	Ring	2.24	226	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9DYWxsT2ZUaGVCcm90aGVyaG9vZCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/217e78da44/CallOfTheBrotherhood.png
+U	The Burrower	Topaz Ring	Ring	2.24	225	10,11,12,33,35,36,37,55,58,59,64,65	WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9UaGVCdXJyb3dlciIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/27fc2ce96e/TheBurrower.png
+U	Birthright Buckle	Wide Belt	Belt	2.24	608	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9CaXJ0aHJpZ2h0QnVja2xlIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5549f2f4ca/BirthrightBuckle.png
+U	Cat O' Nine Tails	Utility Belt	Belt	2.24	51	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9DYXRPTmluZVRhaWxzIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/292ebc8389/CatONineTails.png
+U	Midnight Braid	Linen Belt	Belt	2.24	548	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9NaWRuaWdodEJyYWlkIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/191c4a3640/MidnightBraid.png
+U	Umbilicus Immortalis	Rawhide Belt	Belt	2.24	400	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9VbWJpbGljdXNJbW1vcnRhbGlzIiwidyI6MiwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/72e5991990/UmbilicusImmortalis.png
+U	Bonemeld	Gold Amulet	Amulet	2.24	549	10,11,12,53,56,57,58,59,60,61,62,63	WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0JvbmVtZWxkIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/029adcf607/Bonemeld.png
+U	Blood of the Warrior	Gargantuan Life Flask	Flask	2.24	309		WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVW5pcXVlcy9CbG9vZE9mVGhlS2FydWkiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIiwibGV2ZWwiOjF9XQ/78df98d926/BloodOfTheKarui.png
+U	Forsaken Bangle	Amethyst Charm	Charm	2.24	22		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvQ2hhb3NVbmlxdWVDaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e3dcd9d7e6/ChaosUniqueCharm.png
+U	Arakaali's Gift	Antidote Charm	Charm	2.24	187		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvQW50aWRvdGVVbmlxdWVDaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/ae5b677752/AntidoteUniqueCharm.png
+U	Ngamahu's Chosen	Ruby Charm	Charm	2.24	98		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvUnVieVVuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f88d02b00c/RubyUniqueCharm.png
+U	Breath of the Mountains	Sapphire Charm	Charm	2.24	306		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvU2FwcGhpcmVVbmlxdWVDaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c414406632/SapphireUniqueCharm.png
+U	Sanguis Heroum	Staunching Charm	Charm	2.24	102		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvU3RhdW5jaGluZ1VuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/67d2007223/StaunchingUniqueCharm.png
+U	Valako's Roar	Topaz Charm	Charm	2.24	222		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvVG9wYXpVbmlxdWVDaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f4956985b3/TopazUniqueCharm.png
+U	The Black Cat	Grounding Charm	Charm	2.19	29		WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvR3JvdW5kaW5nVW5pcXVlQ2hhcm0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1abbdce909/GroundingUniqueCharm.png
+U	Trephina	Forge Maul	Two Hand Mace	2.11	251	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9UcmVwaGluYSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9dacdb0705/Trephina.png
+U	Bronzebeard	Horned Crown	Helmet	2.05	282	13,34,64,65,66,67,68,69,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQnJvbnplYmVhcmQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/46de809d9c/Bronzebeard.png
+U	Scold's Bridle	Jade Tiara	Helmet	2	28	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvU2NvbGRzQnJpZGxlIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7ef2de7148/ScoldsBridle.png
+U	Indigon	Magus Tiara	Helmet	2	16	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvSW5kaWdvbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/77ea025658/Indigon.png
+U	Icetomb	Mail Vestments	Body Armour	2	25	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0ljZXRvbWIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/22e917e9e1/Icetomb.png
+U	Voll's Protector	Plated Vestments	Body Armour	2	48	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1ZvbGxzUHJvdGVjdG9yIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ccf71dd4ca/VollsProtector.png
+U	Quatl's Molt	Serpentscale Coat	Body Armour	1.95	15	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1F1YXRsc01vbHQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/737d22c152/QuatlsMolt.png
+U	Bramblejack	Rusted Cuirass	Body Armour	1.91	178	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYW1ibGVqYWNrIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/962f87b63e/Bramblejack.png
+U	Wings of Caelyn	Rusted Greathelm	Helmet	1.91	138	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvV2luZ3NPZkNhZWx5biIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/287705f3ec/WingsOfCaelyn.png
+U	Soul Mantle	Sacrificial Mantle	Body Armour	1.91	60	1,13,50,51,52,53,54,55,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1NvdWxNYW50bGUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ec54191d54/SoulMantle.png
+U	The Rat Cage	Scout's Vest	Body Armour	1.91	42	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZVJhdENhZ2UiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/c28265f92c/TheRatCage.png
+U	Idle Hands	Sectioned Bracers	Gloves	1.91	103	3,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9JZGxlSGFuZHMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3c2ae5adeb/IdleHands.png
+U	Innsmouth	Shabby Hood	Helmet	1.91	164	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvSW5uc21vdXRoIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8446a9220d/Innsmouth.png
+U	The Vile Knight	Shielded Helm	Helmet	1.91	90	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhlVmlsZUtuaWdodCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2a8eb27e3e/TheVileKnight.png
+U	Ezomyte Peak	Soldier Greathelm	Helmet	1.91	194	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRXpvbXl0ZVBlYWsiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1b31f98f15/EzomytePeak.png
+U	The Three Dragons	Solid Mask	Helmet	1.91	79	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhlVGhyZWVEcmFnb25zIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/42dce91438/TheThreeDragons.png
+U	Silverthorne	Spiked Buckler	Buckler	1.91	143	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvU2lsdmVydGhvcm5lIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d94b16bcb0/Silverthorne.png
+U	Dionadair	Splintered Tower Shield	Tower Shield	1.91	107	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvRGlvbmFkYWlyIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e3a7524c37/Dionadair.png
+U	Obern's Bastion	Stacked Sabatons	Boots	1.91	76	5,6,7,13,25,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL09iZXJuc0Jhc3Rpb24iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/51ed405611/ObernsBastion.png
+U	Doedre's Tenure	Stitched Gloves	Gloves	1.91	227	13,26,27,28,29,30,31,32,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9FbnJhcHRIYW5kcyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e11537f12a/EnraptHands.png
+U	Luminous Pace	Straw Sandals	Boots	1.91	247	5,6,7,13,70,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0JhdGVkUGFjZSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9230893f4e/BatedPace.png
+U	Dustbloom	Studded Vest	Body Armour	1.91	92	1,3,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0R1c3RibG9vbSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/293dfc4810/Dustbloom.png
+U	Northpaw	Suede Bracers	Gloves	1.91	137	3,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9Ob3J0aHBhdyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14ac29a0a2/Northpaw.png
+U	Lochtonial Caress	Tempered Mitts	Gloves	1.91	178	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9Mb2NodG9uaWFsQ2FyZXNzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3136a23eaa/LochtonialCaress.png
+U	Empire's Grasp	Titan Mitts	Gloves	1.91	41	2,13,26,27,28,29,30,31,32	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9FbXBpcmVzR3Jhc3AiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2a69a7e055/EmpiresGrasp.png
+U	Crown of Thorns	Twig Circlet	Helmet	1.91	201	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZlRob3JucyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9fa4aff8d2/CrownOfThorns.png
+U	Deathrattle	Twig Focus	Focus	1.91	171	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvRGVhdGhSYXR0bGUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/07d9e9bf4b/DeathRattle.png
+U	Atsak's Sight	Veiled Mask	Helmet	1.91	72	13,34,49,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQmFsZWZ1bFRlbXBlcmFuY2UiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/efc924e150/BalefulTemperance.png
+U	Corona of the Red Sun	Warrior Greathelm	Helmet	1.91	69	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ29yb25hT2ZUaGVSZWRTdW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d3f55492a9/CoronaOfTheRedSun.png
+U	Gloomform	Waxed Jacket	Body Armour	1.91	147	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0dhdGhlcmluZ0dsb29tIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8a3d890f79/GatheringGloom.png
+U	The Devouring Diadem	Wicker Tiara	Helmet	1.91	136	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRGV2b3VyaW5nRGlhZGVtIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/46221d1e66/DevouringDiadem.png
+U	Nocturne	Wooden Buckler	Buckler	1.91	107	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvTm9jdHVybmUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/c70425a166/Nocturne.png
+U	Threaded Light	Woven Focus	Focus	1.91	163	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvVGhyZWFkZWRMaWdodCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2c3fae606e/ThreadedLight.png
+U	Horns of Brynden	Rusted Greathelm	Helmet	1.91	139	2,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvSG9ybnNPZkJyeW5kZW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/651f202fb7/HornsOfBrynden.png
+U	Vow of Naoma	Wayfarer Jacket	Body Armour	1.91	78	1,13,49,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZURhbmNpbmdNaXJhZ2UiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cff15b65e4/TheDancingMirage.png
+U	Wondertrap	Silk Slippers	Boots	1.82	93	5,6,7,13,70,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1dvbmRlcnRyYXAiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f646d327d6/Wondertrap.png
+U	Wandering Reliquary	Steel Plate	Body Armour	1.82	67	1,2,13,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1dhbmRlcmluZ1JlbGlxdWFyeSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d01510d8c2/WanderingReliquary.png
+U	Apep's Supremacy	Voodoo Focus	Focus	1.36	15	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvQXBlcHNTdXByZW1hY3kiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0e4ab602c8/ApepsSupremacy.png
+U	Taryn's Shiver	Gelid Staff	Staff	1	42	13,38,39,87,88,89,90,91,92,93,94,95,96,97	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9UYXJ5bnNTaGl2ZXIiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/105c6f77ea/TarynsShiver.png
+U	The Flesh Poppet	Vicious Talisman	Talisman	1	31	13,14,15,16,17,18,19,20,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVW5pcXVlcy9UaGVTa2luVGhpZWYiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7209883e7c/TheSkinThief.png
+U	Effigy of Cruelty	Antler Focus	Focus	1	34	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvRWZmaWd5T2ZDcnVlbHR5IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7dd73b151e/EffigyOfCruelty.png
+U	The Black Insignia	Corsair Cap	Helmet	1	26	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVGhlQmxhY2tDcmVzdCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0d9e626b9a/TheBlackCrest.png
+U	Starkonja's Head	Leatherbound Hood	Helmet	1	36	3,13,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvU3Rhcmtvbmphc0hlYWQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7165820619/StarkonjasHead.png
+U	The Lethal Draw	Sacral Quiver	Quiver	1	7	33,34,35,36,37,38,39,40,41	WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9VbmlxdWVzL1RoZUxldGhhbERyYXciLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9dc8f2dd65/TheLethalDraw.png
+U	Serpent's Lesson	Tonal Focus	Focus	1	8	13,33,70,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL1VuaXF1ZXMvVG9uZXNPZkZhdGUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/99973e1794/TonesOfFate.png
+U	Ironride	Visored Helm	Helmet	1	12	13,25,34,64,65,66,67,68,69	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvSXJvbnJpZGUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2e28ae02cc/Ironride.png
+U	Bitterbloom	Feathered Robe	Body Armour	0.6867	347	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0Rhcmt3b29kUGVyaWFudGgiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/07fdc67fd9/DarkwoodPerianth.png
+U	Dunkelhalt	Leather Buckler	Buckler	0.6867	488	3,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvRHVua2VsaGFsdCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d87b0f268f/Dunkelhalt.png
+U	Bluetongue	Shortsword	One Hand Sword	0.6844	878	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL1VuaXF1ZXMvQmx1ZXRvbmd1ZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3fdac0787b/Bluetongue.png
+U	The Dark Defiler	Rattling Sceptre	Sceptre	0.6502	455	13,76,77,78,79,80	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL0RhcmtEZWZpbGVyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8aa299f0eb/DarkDefiler.png
+U	Oaksworn	Sigil Crest Shield	Crest Shield	0.6	166	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvT2Frc3dvcm4iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/db91a1ce52/Oaksworn.png
+U	Shackles of the Wretched	Aged Cuffs	Gloves	0.3614	253	13,26,27,28,29,30,31,32,71	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVW5pcXVlcy9TaGFja2xlc09mVGhlV3JldGNoZWQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5d61242edf/ShacklesOfTheWretched.png
+U	Visage of Ayah	Beaded Circlet	Helmet	0.3614	372	13,34,64,65,66,67,68,69,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvVmlzYWdlT2ZBeWFoIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2dca37cc27/VisageOfAyah.png
+U	Alkem Eira	Blazon Crest Shield	Crest Shield	0.3614	276	13,54,71,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQWxrZW1FaXJhIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/744604ba46/AlkemEira.png
+U	Necromantle	Bone Raiment	Body Armour	0.3614	756	1,13,50,51,52,53,54,55,70	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL05lY3JvbWFudGxlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/68d9c43f50/Necromantle.png
+U	Coat of Red	Chain Mail	Body Armour	0.3614	480	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0NvYXRPZlJlZCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0abde65fb9/CoatOfRed.png
+U	Shankgonne	Covered Sabatons	Boots	0.3614	204	5,6,7,13,25,81,82,83,84,85	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL1NoYW5rZ29ubmUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/64d1741f0b/Shankgonne.png
+U	Arvil's Wheel	Hardwood Targe	Targe	0.3614	255	13,25,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvQXJ2aWxzV2hlZWwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e0448a53d2/ArvilsWheel.png
+U	Wulfsbane	Painted Tower Shield	Tower Shield	0.3614	272	2,13,54,72,73,74,75	WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvV3VsZnNiYW5lIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/651230662e/Wulfsbane.png
+U	The Barrow Dweller	Rogue Armour	Body Armour	0.3614	563	1,13,25,50,51,52,53,54,55	WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL1RoZUJhcnJvd0R3ZWxsZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/66c4a202ed/TheBarrowDweller.png
+U	Siegebreaker	Ornate Belt	Belt	0.3614	615	1,2,3,4,5,6,7,8,9,10,11,12	WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9TaWVnZWJyZWFrZXIiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/67c4839f80/Siegebreaker.png
+U	Cursecarver	Acrid Wand	Wand	0.3422	265	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL0NsYXdtYXJrIiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/01ce3ef684/Clawmark.png
+U	Sanguine Diviner	Bone Wand	Wand	0.3422	317	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL1Nhbmd1aW5lRGl2aW5lciIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f4a70f16ee/SanguineDiviner.png
+U	Hoghunt	Felled Greatclub	Two Hand Mace	0.3422	419	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVW5pcXVlcy9Ib2dodW50IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f2611ee9b4/Hoghunt.png
+U	Mist Whisper	Makeshift Crossbow	Crossbow	0.3422	535	13,14,15,16,17,18,19,20,24,46,86	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9NaXN0V2hpc3BlciIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bc16946b14/MistWhisper.png
+U	Enezun's Charge	Volatile Wand	Wand	0.3422	328	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL0VuZXp1bnNDaGFyZ2UiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0c8063f72c/EnezunsCharge.png
+U	The Wicked Quill	Withered Wand	Wand	0.3422	538	13,38,39,87,88,89,90,91,93,94,95,96,97,98	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9VbmlxdWVzL1RoZVdpY2tlZFF1aWxsIiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/199e988221/TheWickedQuill.png
+U	Brynhand's Mark	Wooden Club	One Hand Mace	0.3422	396	13,14,19,20,21,22,23,42,43,44,45,47	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9CcnluaGFuZHNNYXJrIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d781b9c623/BrynhandsMark.png
+U	The Blood Thorn	Wrapped Quarterstaff	Quarterstaff	0.3422	313	13,14,15,16,17,18,19,20,21,22,23,24	WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9UaGVCbG9vZFRob3JuIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f36189922c/TheBloodThorn.png
+V	Heart of the Well	P	(10-15)% chance when a Charm is used to use another Charm without consuming Charges	explicit.stat_1949851472	
+V	Heart of the Well	P	(10-15)% increased Skill Effect Duration	explicit.stat_3377888098	
+V	Heart of the Well	P	(10-18)% increased Cooldown Recovery Rate	explicit.stat_1004011302	
+V	Heart of the Well	P	(15-25)% chance for Lightning Damage with Hits to be Lucky	explicit.stat_2466011626	
+V	Heart of the Well	P	(15-25)% increased Culling Strike Threshold	explicit.stat_2830644599	
+V	Heart of the Well	P	(15-25)% increased Damage while your Companion is in your Presence	explicit.stat_693180608	
+V	Heart of the Well	P	(15-25)% increased Exposure Effect	explicit.stat_2074866941	
+V	Heart of the Well	P	(20-30)% increased Mana Regeneration Rate while moving	explicit.stat_1327522346	
+V	Heart of the Well	P	(4-8)% increased Skill Speed	explicit.stat_970213192	
+V	Heart of the Well	P	(40-60)% increased Armour from Equipped Body Armour	explicit.stat_1015576579	
+V	Heart of the Well	P	(40-60)% increased Energy Shield from Equipped Body Armour	explicit.stat_1195319608	
+V	Heart of the Well	P	(40-60)% increased Evasion Rating from Equipped Body Armour	explicit.stat_3509362078	
+V	Heart of the Well	P	(40-60)% increased Ice Crystal Life	explicit.stat_3274422940	
+V	Heart of the Well	P	(5-10)% chance to Aggravate Bleeding on targets you Hit with Attacks	explicit.stat_2705185939	
+V	Heart of the Well	P	(5-10)% of Physical Damage prevented Recouped as Life	explicit.stat_1374654984	
+V	Heart of the Well	P	(5-8)% increased Attack Speed while a Rare or Unique Enemy is in your Presence	explicit.stat_314741699	
+V	Heart of the Well	P	(6-12)% chance for Trigger skills to refund half of Energy Spent	explicit.stat_599320227	
+V	Heart of the Well	P	(8-14)% increased speed of Recoup Effects	explicit.stat_2363593824	
+V	Heart of the Well	P	(8-16)% increased Mana Cost Efficiency	explicit.stat_4101445926	
+V	Heart of the Well	P	+(2-4)% to Thorns Critical Hit Chance	explicit.stat_2715190555	
+V	Heart of the Well	P	+(30-50)% Surpassing chance to Pierce a target	explicit.stat_2321178454	
+V	Heart of the Well	P	+1% to all Maximum Elemental Resistances	explicit.stat_1978899297	
+V	Heart of the Well	P	Charms applied to you have (15-25)% increased Effect	explicit.stat_3480095574	
+V	Heart of the Well	P	Gain (7-13)% of Damage as Extra Chaos Damage	explicit.stat_3398787959	
+V	Heart of the Well	P	Gain (9-15)% of Damage as Extra Cold Damage	explicit.stat_2505884597	
+V	Heart of the Well	P	Gain (9-15)% of Damage as Extra Fire Damage	explicit.stat_3015669065	
+V	Heart of the Well	P	Gain (9-15)% of Damage as Extra Lightning Damage	explicit.stat_3278136794	
+V	Heart of the Well	P	Gain Physical Thorns damage equal to (4-6)% of Item Armour on Equipped Body Armour	explicit.stat_1793740180	
+V	Heart of the Well	P	Minions gain (10-15)% of their maximum Life as Extra maximum Energy Shield	explicit.stat_943702197	
+V	Heart of the Well	P	Minions Regenerate (1-3)% of maximum Life per second	explicit.stat_2479683456	
+V	Heart of the Well	P	Minions Revive (5-10)% faster	explicit.stat_2639966148	
+V	Heart of the Well	P	Recover (2-4)% of maximum Life on Killing a Poisoned Enemy	explicit.stat_1781372024	
+V	Heart of the Well	P	Recover (5-10)% of maximum Mana when a Charm is used	explicit.stat_4121454694	
+V	Heart of the Well	P	Regenerate (1-1.5)% of maximum Life per Second if you've used a Life Flask in the past 10 seconds	explicit.stat_3161573445	
+V	Heart of the Well	S	(1-2)% increased Movement Speed	explicit.stat_2250533757	
+V	Heart of the Well	S	(10-5)% reduced Slowing Potency of Debuffs on You		
+V	Heart of the Well	S	(2-3)% increased Attack Speed	explicit.stat_210067635	
+V	Heart of the Well	S	(2-3)% increased Cast Speed	explicit.stat_2891184298	
+V	Heart of the Well	S	(2-3)% increased Cooldown Recovery Rate	explicit.stat_1004011302	
+V	Heart of the Well	S	(2-3)% of Damage is taken from Mana before Life	explicit.stat_458438597	
+V	Heart of the Well	S	(2-3)% of Damage taken Recouped as Life	explicit.stat_1444556985	
+V	Heart of the Well	S	(2-3)% of Skill Mana Costs Converted to Life Costs	explicit.stat_2480498143	
+V	Heart of the Well	S	(3-8)% increased Skill Effect Duration	explicit.stat_3377888098	
+V	Heart of the Well	S	(4-8)% increased chance to inflict Ailments	explicit.stat_1772247089	
+V	Heart of the Well	S	(4-8)% increased Critical Hit Chance for Spells	explicit.stat_737908626	
+V	Heart of the Well	S	(4-8)% increased Flask Charges gained	explicit.stat_1836676211	
+V	Heart of the Well	S	(4-8)% increased Flask Effect Duration	explicit.stat_3741323227	
+V	Heart of the Well	S	(4-8)% increased Mana Regeneration Rate	explicit.stat_789117908	
+V	Heart of the Well	S	(5-10)% increased Stun Threshold	explicit.stat_680068163	
+V	Heart of the Well	S	(6-12)% increased Critical Damage Bonus	explicit.stat_3556824919	
+V	Heart of the Well	S	(6-12)% increased Elemental Ailment Threshold	explicit.stat_3544800472	
+V	Heart of the Well	S	(6-12)% increased Life Regeneration rate	explicit.stat_44972811	
+V	Heart of the Well	S	(6-12)% increased Stun Buildup	explicit.stat_239367161	
+V	Heart of the Well	S	+1% to Maximum Cold Resistance	explicit.stat_3676141501	
+V	Heart of the Well	S	+1% to Maximum Fire Resistance	explicit.stat_4095671657	
+V	Heart of the Well	S	+1% to Maximum Lightning Resistance	explicit.stat_1011760251	
+V	Heart of the Well	S	Add (4-10)% of maximum Energy Shield to your Ailment Threshold	explicit.stat_3248607513	
+V	Heart of the Well	S	Add (4-10)% of maximum Energy Shield to your Stun Threshold	explicit.stat_3102607795	
+V	Heart of the Well	S	Damaging Ailments deal damage (2-4)% faster	explicit.stat_538241406	
+V	Heart of the Well	S	Debuffs on you expire (4-8)% faster	explicit.stat_1238227257	
+V	Heart of the Well	S	Gain (1-2) Rage when Hit by an Enemy	explicit.stat_3292710273	
+V	Heart of the Well	S	Gain 1 Rage on Melee Hit	explicit.stat_2709367754	
+V	Heart of the Well	S	Minions have (2-3)% increased Attack and Cast Speed	explicit.stat_3091578504	
+V	Heart of the Well	S	Minions have (3-12)% additional Physical Damage Reduction	explicit.stat_3119612865	
+V	Heart of the Well	S	Minions have (6-12)% increased Critical Hit Chance	explicit.stat_491450213	
+V	Heart of the Well	S	Minions have +(3-4)% to all Elemental Resistances	explicit.stat_1423639565	
+V	Heart of the Well	S	Recover (1-2)% of maximum Life on Kill	explicit.stat_2023107756	
+V	Heart of the Well	S	Recover (1-2)% of maximum Mana on Kill	explicit.stat_1030153674	
+V	Prism of Belief	X	+(1-3) to Level of all # Skills	explicit.stat_448592698	skill
+O	skill	Alchemist's Boon	explicit.stat_448592698|8
+O	skill	Ancestral Cry	explicit.stat_448592698|208
+O	skill	Ancestral Warrior Totem	explicit.stat_448592698|21
+O	skill	Arc	explicit.stat_448592698|98
+O	skill	Archmage	explicit.stat_448592698|11
+O	skill	Arctic Armour	explicit.stat_448592698|119
+O	skill	Arctic Howl	explicit.stat_448592698|237
+O	skill	Armour Breaker	explicit.stat_448592698|135
+O	skill	Armour Piercing Rounds	explicit.stat_448592698|174
+O	skill	Artillery Ballista	explicit.stat_448592698|86
+O	skill	Attrition	explicit.stat_448592698|5
+O	skill	Ball Lightning	explicit.stat_448592698|30
+O	skill	Barkskin	explicit.stat_448592698|242
+O	skill	Barrage	explicit.stat_448592698|100
+O	skill	Barrier Invocation	explicit.stat_448592698|67
+O	skill	Berserk	explicit.stat_448592698|12
+O	skill	Blasphemy	explicit.stat_448592698|63
+O	skill	Blink	explicit.stat_448592698|3
+O	skill	Blood Hunt	explicit.stat_448592698|178
+O	skill	Bloodhound's Mark	explicit.stat_448592698|192
+O	skill	Bone Cage	explicit.stat_448592698|145
+O	skill	Bone Offering	explicit.stat_448592698|31
+O	skill	Boneshatter	explicit.stat_448592698|163
+O	skill	Bonestorm	explicit.stat_448592698|107
+O	skill	Briarpatch	explicit.stat_448592698|238
+O	skill	Cast on Critical	explicit.stat_448592698|1
+O	skill	Cast on Dodge	explicit.stat_448592698|2
+O	skill	Cast on Elemental Ailment	explicit.stat_448592698|215
+O	skill	Cast on Freeze	explicit.stat_448592698|65
+O	skill	Cast on Ignite	explicit.stat_448592698|66
+O	skill	Cast on Minion Death	explicit.stat_448592698|69
+O	skill	Cast on Shock	explicit.stat_448592698|64
+O	skill	Charge Regulation	explicit.stat_448592698|7
+O	skill	Charged Staff	explicit.stat_448592698|55
+O	skill	Cluster Grenade	explicit.stat_448592698|26
+O	skill	Combat Frenzy	explicit.stat_448592698|76
+O	skill	Comet	explicit.stat_448592698|37
+O	skill	Conductivity	explicit.stat_448592698|82
+O	skill	Contagion	explicit.stat_448592698|159
+O	skill	Convalescence	explicit.stat_448592698|202
+O	skill	Cross Slash	explicit.stat_448592698|232
+O	skill	Cull The Weak	explicit.stat_448592698|203
+O	skill	Dark Effigy	explicit.stat_448592698|58
+O	skill	Defiance Banner	explicit.stat_448592698|70
+O	skill	Despair	explicit.stat_448592698|46
+O	skill	Detonate Dead	explicit.stat_448592698|78
+O	skill	Detonating Arrow	explicit.stat_448592698|56
+O	skill	Devour	explicit.stat_448592698|234
+O	skill	Disengage	explicit.stat_448592698|177
+O	skill	Dread Banner	explicit.stat_448592698|4
+O	skill	Earthquake	explicit.stat_448592698|158
+O	skill	Earthshatter	explicit.stat_448592698|84
+O	skill	Electrocuting Arrow	explicit.stat_448592698|110
+O	skill	Elemental Conflux	explicit.stat_448592698|6
+O	skill	Elemental Invocation	explicit.stat_448592698|72
+O	skill	Elemental Sundering	explicit.stat_448592698|196
+O	skill	Elemental Weakness	explicit.stat_448592698|216
+O	skill	Ember Fusillade	explicit.stat_448592698|149
+O	skill	Emergency Reload	explicit.stat_448592698|43
+O	skill	Enfeeble	explicit.stat_448592698|134
+O	skill	Entangle	explicit.stat_448592698|230
+O	skill	Escape Shot	explicit.stat_448592698|165
+O	skill	Essence Drain	explicit.stat_448592698|139
+O	skill	Eternal Rage	explicit.stat_448592698|239
+O	skill	Explosive Grenade	explicit.stat_448592698|168
+O	skill	Explosive Shot	explicit.stat_448592698|92
+O	skill	Explosive Spear	explicit.stat_448592698|184
+O	skill	Eye of Winter	explicit.stat_448592698|18
+O	skill	Falling Thunder	explicit.stat_448592698|155
+O	skill	Fangs of Frost	explicit.stat_448592698|189
+O	skill	Feral Invocation	explicit.stat_448592698|243
+O	skill	Ferocious Roar	explicit.stat_448592698|225
+O	skill	Fireball	explicit.stat_448592698|57
+O	skill	Firestorm	explicit.stat_448592698|29
+O	skill	Flame Breath	explicit.stat_448592698|229
+O	skill	Flame Wall	explicit.stat_448592698|162
+O	skill	Flameblast	explicit.stat_448592698|15
+O	skill	Flammability	explicit.stat_448592698|80
+O	skill	Flash Grenade	explicit.stat_448592698|142
+O	skill	Flicker Strike	explicit.stat_448592698|13
+O	skill	Forge Hammer	explicit.stat_448592698|207
+O	skill	Fortifying Cry	explicit.stat_448592698|206
+O	skill	Fragmentation Rounds	explicit.stat_448592698|173
+O	skill	Freezing Mark	explicit.stat_448592698|95
+O	skill	Freezing Salvo	explicit.stat_448592698|118
+O	skill	Frost Bomb	explicit.stat_448592698|157
+O	skill	Frost Darts	explicit.stat_448592698|211
+O	skill	Frost Wall	explicit.stat_448592698|45
+O	skill	Frostbolt	explicit.stat_448592698|140
+O	skill	Frozen Locus	explicit.stat_448592698|169
+O	skill	Furious Slam	explicit.stat_448592698|224
+O	skill	Fury of the Mountain	explicit.stat_448592698|231
+O	skill	Galvanic Rounds	explicit.stat_448592698|41
+O	skill	Gas Arrow	explicit.stat_448592698|89
+O	skill	Gas Grenade	explicit.stat_448592698|104
+O	skill	Gathering Storm	explicit.stat_448592698|28
+O	skill	Ghost Dance	explicit.stat_448592698|124
+O	skill	Glacial Bolt	explicit.stat_448592698|93
+O	skill	Glacial Cascade	explicit.stat_448592698|166
+O	skill	Glacial Lance	explicit.stat_448592698|182
+O	skill	Grim Feast	explicit.stat_448592698|129
+O	skill	Hailstorm Rounds	explicit.stat_448592698|40
+O	skill	Hammer of the Gods	explicit.stat_448592698|23
+O	skill	Hand of Chayula	explicit.stat_448592698|62
+O	skill	Herald of Ash	explicit.stat_448592698|120
+O	skill	Herald of Blood	explicit.stat_448592698|186
+O	skill	Herald of Ice	explicit.stat_448592698|121
+O	skill	Herald of Plague	explicit.stat_448592698|75
+O	skill	Herald of Thunder	explicit.stat_448592698|122
+O	skill	Hexblast	explicit.stat_448592698|34
+O	skill	High Velocity Rounds	explicit.stat_448592698|150
+O	skill	Hypothermia	explicit.stat_448592698|81
+O	skill	Ice Nova	explicit.stat_448592698|153
+O	skill	Ice Shards	explicit.stat_448592698|116
+O	skill	Ice Shot	explicit.stat_448592698|61
+O	skill	Ice Strike	explicit.stat_448592698|103
+O	skill	Ice-Tipped Arrows	explicit.stat_448592698|210
+O	skill	Incendiary Shot	explicit.stat_448592698|151
+O	skill	Incinerate	explicit.stat_448592698|99
+O	skill	Infernal Cry	explicit.stat_448592698|137
+O	skill	Iron Ward	explicit.stat_448592698|205
+O	skill	Killing Palm	explicit.stat_448592698|167
+O	skill	Leap Slam	explicit.stat_448592698|77
+O	skill	Lightning Arrow	explicit.stat_448592698|156
+O	skill	Lightning Conduit	explicit.stat_448592698|19
+O	skill	Lightning Rod	explicit.stat_448592698|172
+O	skill	Lightning Spear	explicit.stat_448592698|181
+O	skill	Lightning Warp	explicit.stat_448592698|47
+O	skill	Lingering Illusion	explicit.stat_448592698|68
+O	skill	Living Bomb	explicit.stat_448592698|244
+O	skill	Lunar Assault	explicit.stat_448592698|233
+O	skill	Lunar Blessing	explicit.stat_448592698|236
+O	skill	Magma Barrier	explicit.stat_448592698|126
+O	skill	Magnetic Salvo	explicit.stat_448592698|27
+O	skill	Mana Remnants	explicit.stat_448592698|125
+O	skill	Mana Tempest	explicit.stat_448592698|53
+O	skill	Mantra of Destruction	explicit.stat_448592698|60
+O	skill	Molten Blast	explicit.stat_448592698|114
+O	skill	Mortar Cannon	explicit.stat_448592698|212
+O	skill	Oil Barrage	explicit.stat_448592698|228
+O	skill	Oil Grenade	explicit.stat_448592698|54
+O	skill	Orb of Storms	explicit.stat_448592698|138
+O	skill	Overwhelming Presence	explicit.stat_448592698|74
+O	skill	Pain Offering	explicit.stat_448592698|105
+O	skill	Perfect Strike	explicit.stat_448592698|112
+O	skill	Permafrost Bolts	explicit.stat_448592698|175
+O	skill	Plague Bearer	explicit.stat_448592698|123
+O	skill	Plasma Blast	explicit.stat_448592698|25
+O	skill	Poisonburst Arrow	explicit.stat_448592698|171
+O	skill	Pounce	explicit.stat_448592698|221
+O	skill	Primal Strikes	explicit.stat_448592698|188
+O	skill	Profane Ritual	explicit.stat_448592698|90
+O	skill	Projected Mirage	explicit.stat_448592698|213
+O	skill	Raging Spirits	explicit.stat_448592698|127
+O	skill	Rain of Arrows	explicit.stat_448592698|48
+O	skill	Raise Zombie	explicit.stat_448592698|97
+O	skill	Rake	explicit.stat_448592698|191
+O	skill	Rampage	explicit.stat_448592698|222
+O	skill	Rapid Assault	explicit.stat_448592698|176
+O	skill	Rapid Shot	explicit.stat_448592698|115
+O	skill	Ravenous Swarm	explicit.stat_448592698|204
+O	skill	Reaper's Invocation	explicit.stat_448592698|9
+O	skill	Resonating Shield	explicit.stat_448592698|113
+O	skill	Rolling Magma	explicit.stat_448592698|217
+O	skill	Rolling Slam	explicit.stat_448592698|164
+O	skill	Sacrifice	explicit.stat_448592698|10
+O	skill	Savage Fury	explicit.stat_448592698|240
+O	skill	Scavenged Plating	explicit.stat_448592698|130
+O	skill	Seismic Cry	explicit.stat_448592698|33
+O	skill	Shard Scavenger	explicit.stat_448592698|73
+O	skill	Shattering Palm	explicit.stat_448592698|38
+O	skill	Shield Charge	explicit.stat_448592698|133
+O	skill	Shield Wall	explicit.stat_448592698|91
+O	skill	Shockburst Shards	explicit.stat_448592698|117
+O	skill	Shockchain Arrow	explicit.stat_448592698|42
+O	skill	Shockwave Totem	explicit.stat_448592698|136
+O	skill	Siege Ballista	explicit.stat_448592698|51
+O	skill	Siege Cascade	explicit.stat_448592698|24
+O	skill	Siphon Elements	explicit.stat_448592698|214
+O	skill	Siphoning Strike	explicit.stat_448592698|88
+O	skill	Skeletal Arsonist	explicit.stat_448592698|141
+O	skill	Skeletal Brute	explicit.stat_448592698|16
+O	skill	Skeletal Cleric	explicit.stat_448592698|17
+O	skill	Skeletal Frost Mage	explicit.stat_448592698|101
+O	skill	Skeletal Reaver	explicit.stat_448592698|50
+O	skill	Skeletal Sniper	explicit.stat_448592698|160
+O	skill	Skeletal Storm Mage	explicit.stat_448592698|32
+O	skill	Snap	explicit.stat_448592698|111
+O	skill	Snipe	explicit.stat_448592698|147
+O	skill	Sniper's Mark	explicit.stat_448592698|79
+O	skill	Solar Orb	explicit.stat_448592698|109
+O	skill	Soul Offering	explicit.stat_448592698|22
+O	skill	Spark	explicit.stat_448592698|154
+O	skill	Spear of Solaris	explicit.stat_448592698|194
+O	skill	Spearfield	explicit.stat_448592698|180
+O	skill	Spell Totem	explicit.stat_448592698|226
+O	skill	Spiral Volley	explicit.stat_448592698|20
+O	skill	Staggering Palm	explicit.stat_448592698|143
+O	skill	Stampede	explicit.stat_448592698|39
+O	skill	Storm Lance	explicit.stat_448592698|195
+O	skill	Storm Wave	explicit.stat_448592698|94
+O	skill	Stormblast Bolts	explicit.stat_448592698|59
+O	skill	Stormcaller Arrow	explicit.stat_448592698|146
+O	skill	Summon Spectre	explicit.stat_448592698|200
+O	skill	Sunder	explicit.stat_448592698|49
+O	skill	Supercharged Slam	explicit.stat_448592698|36
+O	skill	Tamed Companion	explicit.stat_448592698|193
+O	skill	Tempest Bell	explicit.stat_448592698|144
+O	skill	Tempest Flurry	explicit.stat_448592698|106
+O	skill	Temporal Chains	explicit.stat_448592698|14
+O	skill	Thrashing Vines	explicit.stat_448592698|235
+O	skill	Thunderous Leap	explicit.stat_448592698|185
+O	skill	Thunderstorm	explicit.stat_448592698|223
+O	skill	Time of Need	explicit.stat_448592698|71
+O	skill	Tornado	explicit.stat_448592698|218
+O	skill	Tornado Shot	explicit.stat_448592698|44
+O	skill	Toxic Domain	explicit.stat_448592698|209
+O	skill	Toxic Growth	explicit.stat_448592698|108
+O	skill	Trail of Caltrops	explicit.stat_448592698|198
+O	skill	Trinity	explicit.stat_448592698|197
+O	skill	Twister	explicit.stat_448592698|183
+O	skill	Unearth	explicit.stat_448592698|170
+O	skill	Vaulting Impact	explicit.stat_448592698|152
+O	skill	Vine Arrow	explicit.stat_448592698|148
+O	skill	Volcanic Fissure	explicit.stat_448592698|52
+O	skill	Volcano	explicit.stat_448592698|219
+O	skill	Voltaic Grenade	explicit.stat_448592698|87
+O	skill	Voltaic Mark	explicit.stat_448592698|96
+O	skill	Vulnerability	explicit.stat_448592698|83
+O	skill	Walking Calamity	explicit.stat_448592698|241
+O	skill	War Banner	explicit.stat_448592698|131
+O	skill	Wave of Frost	explicit.stat_448592698|85
+O	skill	Whirling Assault	explicit.stat_448592698|35
+O	skill	Whirling Slash	explicit.stat_448592698|179
+O	skill	Whirlwind Lance	explicit.stat_448592698|187
+O	skill	Wind Blast	explicit.stat_448592698|102
+O	skill	Wind Dancer	explicit.stat_448592698|128
+O	skill	Wind Serpent's Fury	explicit.stat_448592698|190
+O	skill	Wing Blast	explicit.stat_448592698|227
+O	skill	Withering Presence	explicit.stat_448592698|132
+O	skill	Wolf Pack	explicit.stat_448592698|220
