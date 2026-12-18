@@ -1,28 +1,30 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-18T22:49Z	exalted	0	0.5962
+H	Standard	2026-12-18T23:45Z	exalted	0	0.6667
 I	Currency	annul	Orb of Annulment	3	1	50	,,,,,0,50	
-I	Currency	exalted	Exalted Orb	1	46.67	-41.4	,,,0,-46.43,-39.38,-41.4	
-I	Currency	artificers	Artificer's Orb	0.5385	1.17	-28.21	,,,0,9.76,66.03,-28.21	
-I	Currency	chaos	Chaos Orb	1.68	8.67	67.74	0,,335,,33.33,23.26,67.74	
+I	Currency	exalted	Exalted Orb	1	56.67	-38.58	,,,0,-42.09,-40.77,-38.58	
+I	Currency	artificers	Artificer's Orb	0.7857	2.75	0	,,,,,,0	
+I	Currency	chaos	Chaos Orb	1.5	8.5	50	0,,306.7,0,33.33,-15.08,50	
 I	Currency	aug	Orb of Augmentation	0.05556	0.8333	-16.67	,,0,-62.5,-49.05,-42.52,-16.67	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.8571	2	-14.29	0,,,0,-11.4,-40.45,-14.29	
-I	Currency	regal	Regal Orb	0.2727	2	-59.09	,,0,50,-58.33,-53.41,-59.09	
-I	Currency	divine	Divine Orb	25.45	46.67	68.76	,,,0,93.13,63.83,68.76	
-I	Currency	chance	Orb of Chance	2.17	2.17	-85.56	,,0,-33.33,-93.33,,-85.56	
-I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	20	3.33	0	,,,,,0,0	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.8947	2.83	-10.53	0,,,0,-38.33,-16,-10.53	
+I	Currency	regal	Regal Orb	0.25	1.33	-68.75	,,0,-31.25,-54.17,-53.87,-68.75	
+I	Currency	divine	Divine Orb	24.29	56.67	61.01	,,,0,73.69,67.88,61.01	
+I	Currency	chance	Orb of Chance	2.2	1.83	-85.33	,,0,-63.33,,,-85.33	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	20	6.67	0	,,,,,0,0	
 I	Currency	scrap	Armourer's Scrap	0.3333	1.17	-16.67	,,,0,,150,-16.67	
-I	Currency	gcp	Gemcutter's Prism	1.5	0.5	-56.52	,,,0,-59.24,-43.14,-56.52	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	5	1.67	36.36	,,0,36.36,12.5,63.64,36.36	
+I	Currency	gcp	Gemcutter's Prism	1	0.1667	-71.15	,,,0,-57.93,-43.38,-71.15	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	4.5	3	22.73	,,0,36.36,5.68,63.64,22.73	
 I	Currency	transmute	Orb of Transmutation	0.05263	2.5	22.81	,,,0,41.35,104.3,22.81	
-I	Currency	whetstone	Blacksmith's Whetstone	0.5652	2.17	4.47	,,,,0,2.97,4.47	
+I	Currency	vaal	Vaal Orb	1	0.1667	0	,,,,,0,0	
+I	Currency	whetstone	Blacksmith's Whetstone	0.5652	2.17	-5.04	,,,,0,9.9,-5.04	
 I	Abyss	gnawed-collarbone	Gnawed Collarbone	4	0.6667	166.7	,,,,0,233.3,166.7	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	2	0.6667	100	,,0,-16.67,0,0,100	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	2	0.6667	100	,,0,-33.33,0,0,100	
 I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	1	0.1667	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	14	2.33	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-4	Uncut Spirit Gem (Level 4)	1	0.1667	-90	,,,,,0,-90	
 I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	1	0.1667	0	,,,,,0,0	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	1	0.1667	0	,,,,,0,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1	2.5	-80	,,,,0,-45,-80	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	1.68	0.2796	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	1	0.1667	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1	2.17	-80	,,,,0,-45,-80	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	1.5	0.25	0	,,,,,,0	
 I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1	0.3333	-93.55	,,,,,0,-93.55	
 I	Runes	greater-iron-rune	Greater Iron Rune	7	1.17	-12.5	,,,,,0,-12.5	
 I	Verisium	verisium	Verisium	0.01	0.1667	0	,,,,,,0	
