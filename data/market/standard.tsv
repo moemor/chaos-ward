@@ -1,26 +1,28 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-18T01:04Z	exalted	0	2.5
+H	Standard	2026-12-18T02:00Z	exalted	0	0.7273
 I	Currency	annul	Orb of Annulment	2	0.3333	0	,,,,,,0	
-I	Currency	exalted	Exalted Orb	1	43	-22.75	,,,,0,-20.97,-22.75	
-I	Currency	artificers	Artificer's Orb	2	1	100	,,,,0,-41.67,100	
-I	Currency	chaos	Chaos Orb	0.4	1	-60	,0,,306.7,0,50,-60	
-I	Currency	divine	Divine Orb	23.45	43	18.92	,,,,0,18.03,18.92	
-I	Currency	aug	Orb of Augmentation	0.04615	1	-30.77	,,,0,-62.5,-47.5,-30.77	
+I	Currency	exalted	Exalted Orb	1	43	-24.48	,,,,0,-24.26,-24.48	
+I	Currency	artificers	Artificer's Orb	2	1.33	100	,,,,0,-41.67,100	
+I	Currency	chaos	Chaos Orb	1.38	1.83	37.5	,0,,210,166.7,66.67,37.5	
+I	Currency	divine	Divine Orb	23.45	43	21.84	,,,,0,22.62,21.84	
+I	Currency	aug	Orb of Augmentation	0.04348	0.8333	-34.78	,,,0,-62.5,-47.5,-34.78	
 I	Currency	greater-regal-orb	Greater Regal Orb	1	0.1667	0	,,,,,,0	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.4118	1.17	-58.82	,0,,,0,-35.49,-58.82	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.4118	1.17	-58.82	,0,,,0,-38.89,-58.82	
 I	Currency	regal	Regal Orb	0.1	0.3333	-85	,,,0,-17.5,-45,-85	
 I	Currency	scrap	Armourer's Scrap	1	0.1667	150	,,,,0,,150	
-I	Currency	gcp	Gemcutter's Prism	2	0.3333	-42.31	,,,,0,-58.65,-42.31	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	23.45	3.91	0	,,,,,0,0	
-I	Currency	transmute	Orb of Transmutation	0.0381	0.6667	-11.11	,,,,0,9.8,-11.11	
+I	Currency	gcp	Gemcutter's Prism	2	0.3333	-47.06	,,,,0,-62.06,-47.06	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	6	1	50	,,,0,25,-3.12,50	
+I	Currency	transmute	Orb of Transmutation	0.04	0.5	-11.58	,,,,0,4.02,-11.58	
 I	Currency	vaal	Vaal Orb	2.35	7.82	0	,,,,,,0	
 I	Currency	whetstone	Blacksmith's Whetstone	1	0.1667	55.56	,,,,,0,55.56	
 I	Abyss	gnawed-collarbone	Gnawed Collarbone	5	0.8333	233.3	,,,,,0,233.3	
 I	Abyss	gnawed-jawbone	Gnawed Jawbone	1	0.1667	0	,,,0,-16.67,0,0	
 I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	23.45	3.91	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	4	0.6667	-20	,,,,,0,-20	
 I	LineageSupportGems	tacatis-ire	Tacati's Ire	15	2.5	0	,,,,,,0	
+I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	1.38	0.2292	0	,,,,,,0	
 I	Essences	essence-of-abrasion	Essence of Abrasion	2	0.3333	-75	,,,,,0,-75	
 I	Essences	essence-of-ice	Essence of Ice	1	0.1667	0	,,,,,,0	
-I	Essences	essence-of-insulation	Essence of Insulation	6	1	0	,,,,,,0	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	15.5	5.17	0	,,,,,,0	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1	0.1667	-93.55	,,,,,,-93.55	
+I	Runes	desert-rune	Desert Rune	0.5	0.1667	0	,,,,,,0	
+I	Runes	greater-iron-rune	Greater Iron Rune	8	1.33	0	,,,,,,0	
