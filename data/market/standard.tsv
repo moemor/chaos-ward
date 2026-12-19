@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-19T20:21Z	divine	20.81	5.25
+H	Standard	2026-12-19T21:17Z	divine	22.47	7
 I	Currency	alch	Orb of Alchemy	0.01201	0.05606	100	,0,1900,33.33,1500,,100	
 I	Currency	exalted	Exalted Orb	0.04805	3.5	-17.58	,,0,-30.84,-30.79,-30.53,-17.58	
 I	Currency	artificers	Artificer's Orb	0.04005	0.08009	11.11	,,0,33.33,74.81,-29.63,11.11	
@@ -17,20 +17,26 @@ I	Currency	gcp	Gemcutter's Prism	0.04805	0.008009	-74.18	,,0,-62.99,-54.82,-63.4
 I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.3124	0.1041	77.27	,0,36.36,16.67,63.64,-22.73,77.27	
 I	Currency	vaal	Vaal Orb	0.01802	0.04805	-62.5	,,,,0,0,-62.5	
 I	Currency	whetstone	Blacksmith's Whetstone	0.01922	0.1602	16.04	,,,0,67.62,49.01,16.04	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.09611	0.06407	100	,0,-16.67,0,0,66.67,100	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.2403	0.04005	66.67	,,,,0,,66.67	
-I	Abyss	preserved-rib	Preserved Rib	0.2403	0.04005	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-9	Uncut Skill Gem (Level 9)	0.04805	0.008009	0	,,0,,,,0	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.04805	0.008009	0	,,,0,233.3,100,0	
-I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.04805	0.008009	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	0.04805	0.008009	0	,,,,0,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.002403	0.008009	-98.4	,,,,0,-68,-98.4	
-I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	0.09611	0.01602	0	,,,,,,0	
-I	Idols	bear-idol	Bear Idol	0.04805	0.008009	0	,,,,,,0	
-I	Idols	primate-idol	Primate Idol	0.04805	0.008009	0	,,,,,,0	
-I	Runes	greater-adept-rune	Greater Adept Rune	0.09611	0.01602	0	,,,,,,0	
-I	Runes	greater-desert-rune	Greater Desert Rune	0.09611	0.01602	0	,,,,,,0	
-I	Runes	greater-iron-rune	Greater Iron Rune	0.09611	0.01602	-75	,,,,0,-12.5,-75	
-I	Runes	greater-storm-rune	Greater Storm Rune	0.2403	0.08009	0	,,,,,,0	
-I	Ritual	omen-of-amelioration	Omen of Amelioration	0.4805	0.1602	0	,,,,,,0	
-I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	0.4805	0.08009	0	,,,,,,0	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.08899	0.05933	100	,0,-16.67,0,0,66.67,100	
+I	Abyss	preserved-jawbone	Preserved Jawbone	0.2225	0.03708	66.67	,,,,0,,66.67	
+I	Abyss	preserved-rib	Preserved Rib	0.2225	0.03708	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-9	Uncut Skill Gem (Level 9)	0.0445	0.007416	0	,,0,,,,0	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.0445	0.007416	-53.85	,,,,0,-7.69,-53.85	
+I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.0445	0.007416	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	0.008899	0.007416	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	0.0445	0.007416	0	,,,,0,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.002225	0.007416	-98.4	,,,,0,-68,-98.4	
+I	Essences	essence-of-abrasion	Essence of Abrasion	0.0445	0.007416	-87.5	,,,0,-75,,-87.5	
+I	Essences	essence-of-electricity	Essence of Electricity	0.0445	0.007416	0	,,,,,,0	
+I	Essences	greater-essence-of-command	Greater Essence of Command	0.0445	0.007416	0	,,,,,,0	
+I	Essences	greater-essence-of-electricity	Greater Essence of Electricity	0.0445	0.007416	0	,,,,,,0	
+I	Essences	greater-essence-of-the-body	Greater Essence of the Body	0.0445	0.007416	0	,,,,,,0	
+I	Essences	greater-essence-of-the-mind	Greater Essence of the Mind	0.0445	0.007416	0	,,,,,,0	
+I	Idols	primate-idol	Primate Idol	1	0.1667	0	,,,,,,0	
+I	Idols	bear-idol	Bear Idol	0.0445	0.007416	0	,,,,,,0	
+I	Runes	greater-adept-rune	Greater Adept Rune	0.08899	0.01483	0	,,,,,,0	
+I	Runes	greater-desert-rune	Greater Desert Rune	0.08899	0.01483	0	,,,,,,0	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.08899	0.01483	-75	,,,,0,-12.5,-75	
+I	Runes	greater-storm-rune	Greater Storm Rune	0.2225	0.07416	0	,,,,,,0	
+I	Ritual	omen-of-amelioration	Omen of Amelioration	0.445	0.1483	0	,,,,,,0	
+I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	0.445	0.07416	0	,,,,,,0	
