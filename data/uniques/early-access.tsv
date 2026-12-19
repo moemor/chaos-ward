@@ -34,21 +34,21 @@ E	31	Gain (20-25) Life per enemy killed	enchant.stat_3695891184
 E	32	Gain (10-15) Mana per enemy killed	enchant.stat_1368271171
 E	33	(10-15)% increased Cast Speed	enchant.stat_2891184298
 E	34	(15-25)% increased Armour and Evasion	enchant.stat_2451402625
-E	35	+(20-25) to maximum Mana	enchant.stat_1050105434
-E	36	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
-E	37	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
-E	38	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
-E	39	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
-E	40	(20-30)% increased Damage	enchant.stat_2154246560
-E	41	(4-6)% increased Skill Speed	enchant.stat_970213192
-E	42	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
-E	43	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
-E	44	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
-E	45	Damage Penetrates (10-15)% Lightning Resistance	enchant.stat_818778753
-E	46	Break (10-15)% increased Armour	enchant.stat_1776411443
-E	47	(5-10)% increased Quantity of Gold Dropped by Slain Enemies	enchant.stat_3175163625
-E	48	+1 to Maximum Frenzy Charges	enchant.stat_4078695
-E	49	+1 to Level of all Melee Skills	enchant.stat_9187492
+E	35	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
+E	36	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
+E	37	Damage Penetrates (10-15)% Lightning Resistance	enchant.stat_818778753
+E	38	Break (10-15)% increased Armour	enchant.stat_1776411443
+E	39	(5-10)% increased Quantity of Gold Dropped by Slain Enemies	enchant.stat_3175163625
+E	40	+1 to Maximum Frenzy Charges	enchant.stat_4078695
+E	41	+1 to Level of all Melee Skills	enchant.stat_9187492
+E	42	+(20-25) to maximum Mana	enchant.stat_1050105434
+E	43	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
+E	44	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
+E	45	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
+E	46	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
+E	47	(20-30)% increased Damage	enchant.stat_2154246560
+E	48	(4-6)% increased Skill Speed	enchant.stat_970213192
+E	49	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
 E	50	(15-25)% increased Physical Damage	enchant.stat_1509134228
 E	51	Adds (9-14) to (15-22) Fire Damage	enchant.stat_709508406
 E	52	Adds (8-12) to (13-19) Cold Damage	enchant.stat_1037193709
@@ -60,17 +60,17 @@ E	57	Causes (20-30)% increased Stun Buildup	enchant.stat_791928121
 E	58	(10-20)% increased Melee Strike Range with this weapon	enchant.stat_548198834
 E	59	Grants 1 Rage on Hit	enchant.stat_1725749947
 E	60	(20-30)% increased Elemental Damage with Attacks	enchant.stat_387439868
-E	61	(15-25)% increased Evasion and Energy Shield	enchant.stat_1999113824
+E	61	(15-25)% increased Armour and Energy Shield	enchant.stat_3321629045
 E	62	+(1-3)% to Maximum Cold Resistance	enchant.stat_3676141501
 E	63	+(20-30) to Spirit	enchant.stat_3981240776
 E	64	+1 to Maximum Power Charges	enchant.stat_227523295
 E	65	+(50-100) to Accuracy Rating	enchant.stat_803737631
 E	66	+1 to Level of all Minion Skills	enchant.stat_2162097452
-E	67	(15-25)% increased Armour and Energy Shield	enchant.stat_3321629045
-E	68	(10-15)% increased Block chance	enchant.stat_2481353198
-E	69	+3% to maximum Block chance	enchant.stat_480796730
-E	70	(20-25) Life gained when you Block	enchant.stat_762600725
-E	71	(10-15) Mana gained when you Block	enchant.stat_2122183138
+E	67	(10-15)% increased Block chance	enchant.stat_2481353198
+E	68	+3% to maximum Block chance	enchant.stat_480796730
+E	69	(20-25) Life gained when you Block	enchant.stat_762600725
+E	70	(10-15) Mana gained when you Block	enchant.stat_2122183138
+E	71	(15-25)% increased Evasion and Energy Shield	enchant.stat_1999113824
 E	72	Adds (13-20) to (21-31) Fire Damage	enchant.stat_709508406
 E	73	Adds (11-17) to (18-26) Cold Damage	enchant.stat_1037193709
 E	74	Adds (1-3) to (41-61) Lightning Damage	enchant.stat_3336890334
@@ -83,9 +83,9 @@ E	80	(3-5)% increased Movement Speed	enchant.stat_2250533757
 E	81	(20-30)% increased Stun Threshold	enchant.stat_680068163
 E	82	(20-30)% increased Freeze Threshold	enchant.stat_3780644166
 E	83	(30-20)% reduced Slowing Potency of Debuffs on You	
-E	84	+(20-30)% Surpassing chance to Pierce a target	enchant.stat_2321178454
-E	85	Projectiles have (10-20)% chance to Chain an additional time from terrain	enchant.stat_4081947835
-E	86	Loads an additional bolt	enchant.stat_1967051901
+E	84	Loads an additional bolt	enchant.stat_1967051901
+E	85	+(20-30)% Surpassing chance to Pierce a target	enchant.stat_2321178454
+E	86	Projectiles have (10-20)% chance to Chain an additional time from terrain	enchant.stat_4081947835
 E	87	Leech 3% of Physical Attack Damage as Life	enchant.stat_2557965901
 E	88	Leech 2% of Physical Attack Damage as Mana	enchant.stat_707457662
 E	89	+1 to Level of all Skills	enchant.stat_4283407333
