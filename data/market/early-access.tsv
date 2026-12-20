@@ -1,323 +1,324 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Early Access	2026-12-20T17:07Z	divine	1226	5.7
-I	Currency	alch	Orb of Alchemy	0.01631	4.66	588.9	142.8,361.4,101.5,1.08,397.5,75.26,588.9	
-I	Currency	exalted	Exalted Orb	0.0008155	6.67	-12.57	-14.99,-23.76,5.06,5.31,1.87,16.29,-12.57	
-I	Currency	annul	Orb of Annulment	0.27	162.3	-7.23	-7.99,-18.21,0.48,10.19,6.85,-6.8,-7.23	
-I	Currency	architects-orb	Architect's Orb	5.62	81.5	5.15	2.73,-23.54,-10.08,5,-8.61,0.84,5.15	
-I	Currency	divine	Divine Orb	1	247.3	33.04	21.08,27.79,38.87,34.44,36.02,38.73,33.04	
-I	Currency	artificers	Artificer's Orb	0.01785	0.5057	312.8	371.5,-18.27,-12.21,-16.35,-5.69,74.21,312.8	
-I	Currency	chaos	Chaos Orb	0.1755	247.3	-25.16	-16.27,-21.38,-28.24,-25.58,-26.62,-28.16,-25.16	
-I	Currency	chance	Orb of Chance	0.00897	0.01346	37.5	12.5,7.5,-25,-16.67,-6.33,-27.08,37.5	
-I	Currency	etcher	Arcanist's Etcher	0.08777	0.7022	0	0,0,0,-3.33,-10,0,0	
-I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	1.44	71.83	-21.81	5.74,-7.3,36.34,9.54,16.24,-16.01,-21.81	
-I	Currency	scrap	Armourer's Scrap	0.01209	0.965	1382	298.2,176,873.3,2041,1832,208.7,1382	
-I	Currency	cryptic-key	Cryptic Key	1	2.67	0	0,0,50,125,40.35,25,0	
-I	Currency	crystallised-corruption	Crystallised Corruption	38.64	380	452.1	154.7,372.6,182,443,366.7,211.7,452.1	
-I	Currency	fracturing-orb	Fracturing Orb	30.28	403.7	14.63	-0.8,-24.08,-5.05,2.22,0.97,1.56,14.63	
-I	Currency	hinekoras-lock	Hinekora's Lock	8384	8384	-6.15	-2.19,-5.63,-9.03,-8.05,-2.06,-4.64,-6.15	
-I	Currency	kopecs-orb-of-sacrifice	Kopec's Orb of Sacrifice	20	3.33	900	450,275,330,0,375,625,900	
-I	Currency	perfect-chaos-orb	Perfect Chaos Orb	3.7	257.7	-0.71	-10.43,-14.48,-9.37,-5.14,-11.65,-5.29,-0.71	
-I	Currency	perfect-exalted-orb	Perfect Exalted Orb	0.6233	626.7	22.83	-4.35,3.64,19.23,20.84,17.82,21.6,22.83	
-I	Currency	perfect-regal-orb	Perfect Regal Orb	0.2105	2	269.3	357.9,440.8,203.7,456.5,423.5,400.7,269.3	
-I	Currency	vaal-blacksmiths-infuser	Vaal Blacksmith's Infuser	1.8	1.5	-88.27	11.73,23.84,-16.14,-25.5,-5.02,-41.19,-88.27	
-I	Currency	aug	Orb of Augmentation	1.539e-05	0.0002718	13.21	11.29,,-40,,-18.23,-2.45,13.21	
-I	Currency	bauble	Glassblower's Bauble	0.0008155	0.0006796	-99.5	400,-99.5,,,,,-99.5	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.0001087	0.0002718	12.94	0,5.88,5.04,3.36,6.38,0.84,12.94	
-I	Currency	regal	Regal Orb	0.0004023	0.2124	689.4	98.49,120,460,650.7,669,672.4,689.4	
-I	Currency	gcp	Gemcutter's Prism	0.6268	28.83	478.6	185.5,331.9,628.5,560.8,519.8,480.2,478.6	
-I	Currency	greater-chaos-orb	Greater Chaos Orb	1.67	46.67	78.42	-21.12,48.66,10.22,-28.3,21.75,23.2,78.42	
-I	Currency	greater-exalted-orb	Greater Exalted Orb	0.125	0.1667	0	-19.34,-53.13,-6.47,-27.27,-17.54,-31.41,0	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.01117	0.04839	-49.52	-1.39,3.23,-74.41,-52.69,-76.45,-73.77,-49.52	
-I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.0006698	0.1119	64.27	-33.33,-33.53,-33.33,-80,,-0.98,64.27	
-I	Currency	greater-orb-of-transmutation	Greater Orb of Transmutation	0.0004077	0.06388	131.2	,-14.35,82.23,,,5.11,131.2	
-I	Currency	mirror	Mirror of Kalandra	12090	14103	-3.07	1.67,1.03,-0.09,-0.47,-1.74,-5.1,-3.07	
-I	Currency	orb-of-extraction	Orb of Extraction	93.33	46.67	976.9	-2.97,14.95,9.22,24.36,69.02,624.1,976.9	
-I	Currency	perfect-orb-of-augmentation	Perfect Orb of Augmentation	0.3701	47	11.02	-7.1,-7.47,-5.5,-30,-36.28,1.81,11.02	
-I	Currency	perfect-orb-of-transmutation	Perfect Orb of Transmutation	0.07143	0.3333	57.14	-11.51,-4.51,-4.5,-4.35,16.15,-10.94,57.14	
-I	Currency	transmute	Orb of Transmutation	1.539e-05	0.0004077	109.4	4.22,10.49,0,,9.81,22.5,109.4	
-I	Currency	vaal-armourers-infuser	Vaal Armourer's Infuser	10.01	393.8	656	51,101,448.5,572.9,926.5,553.7,656	
-I	Currency	vaal-catalysing-infuser	Vaal Catalysing Infuser	79	79	29.42	0,39.25,14.68,28.33,14.77,19.17,29.42	
-I	Currency	vaal	Vaal Orb	0.04588	26	232.6	-4.89,-0.31,-0.13,71.89,161.9,253.6,232.6	
-I	Currency	vaal-cultivation-orb	Vaal Cultivation Orb	1.49	8.67	-12.19	-10.22,-9.84,-7.12,-8.69,-10.59,-24.33,-12.19	
-I	Currency	whetstone	Blacksmith's Whetstone	0.01316	1.5	-45.7	58.73,36.11,58.47,-35.17,-47.83,-37.96,-45.7	
-I	Currency	wisdom	Scroll of Wisdom	8.155e-08	0.0001359	0	0,0,0,0,,,0	
-I	Currency	yuguls-orb-of-sacrifice	Yugul's Orb of Sacrifice	14.5	4.83	45	,0,-9.5,93.33,-80,,45	
-I	Fragments	breachlord-sac	Breachlord Sac	140.3	140.3	39.64	28.03,36.57,-9.51,-50.25,-20.4,-42.79,39.64	
-I	Fragments	call-of-the-shadows	Call of the Shadows	4.91	45.83	10.34	-48.07,-16.91,-33.08,-42.1,-52.41,-40.36,10.34	
-I	Fragments	an-audience-with-the-king	An Audience with the King	1	0.1667	50	-65.48,-41.67,36.52,50,-6.27,41.67,50	
-I	Fragments	ancient-crisis-fragment	Ancient Crisis Fragment	2.9	4.83	62.3	39.71,60.65,77.31,109.6,104.6,76.63,62.3	
-I	Fragments	cowardly-fate	Cowardly Fate	12.67	6.33	-16.94	-44.7,-18.81,-1.64,-57.6,-33.33,-17.9,-16.94	
-I	Fragments	deadly-fate	Deadly Fate	14	9.33	-23.29	-19.86,-18.2,-22.74,-41.1,-16.44,-22.9,-23.29	
-I	Fragments	faded-crisis-fragment	Faded Crisis Fragment	29	24.17	75.92	179.5,101.5,116,116.7,108.7,11.71,75.92	
-I	Fragments	kulemaks-invitation	Kulemak's Invitation	13.83	110.7	-10.31	-36.67,-18.7,-21.58,-22.58,-29.37,-11.51,-10.31	
-I	Fragments	origin-cradle	Origin Cradle	41	13.67	14.02	-40.71,-50.41,-41.64,-2.57,-44.09,-24.9,14.02	
-I	Fragments	ravens-reflection	Raven's Reflection	0.5517	2.67	-72.41	-14.78,-18.24,-23.77,-25,-37.13,0,-72.41	
-I	Fragments	simulacrum	Simulacrum	81.83	81.83	424.3	-19.22,28.8,9.66,-39.79,-28.93,40.92,424.3	
-I	Fragments	head-of-the-king	Head of the King	18.75	37.5	120.6	4.46,61.84,132.2,259.8,207.5,101.5,120.6	
-I	Fragments	origin-core	Origin Core	77	38.5	3.69	3.02,3.53,4.44,2.24,-12.23,-3.54,3.69	
-I	Fragments	origin-spark	Origin Spark	17	5.67	-20.17	-14.71,-35.43,-22.4,1.27,-31.39,-1.6,-20.17	
-I	Fragments	shattered-triskelion	Shattered Triskelion	3	0.5	-25	0,0,-50,,0,0,-25	
-I	Fragments	victorious-fate	Victorious Fate	13.33	6.67	-8.27	-6.53,8.54,-12.74,-39.61,-6.27,-8.27,-8.27	
-I	Fragments	weathered-crisis-fragment	Weathered Crisis Fragment	5	4.17	139.3	44.41,61.72,85.89,83.44,69.16,83.14,139.3	
-I	Abyss	amanamus-gaze	Amanamu's Gaze	37	6.17	23.33	11.25,-17,20.74,23.33,22.22,23.33,23.33	
-I	Abyss	ancient-rib	Ancient Rib	17.84	130.8	72.65	27.62,31.38,17.64,-14.29,26.91,43.9,72.65	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.3333	2.17	90.29	-1.81,9.15,3.36,148.9,185.4,181.3,90.29	
-I	Abyss	ancient-collarbone	Ancient Collarbone	27.67	41.5	20.52	5.74,50.97,46.42,60.44,25.4,59.85,20.52	
-I	Abyss	ancient-jawbone	Ancient Jawbone	127.7	872.3	97.69	13.03,7.7,60.17,83.59,3.9,46.2,97.69	
-I	Abyss	preserved-cranium	Preserved Cranium	20.87	52.17	18.31	-20.46,-10.91,-10.81,-10.9,-0.87,-20.64,18.31	
-I	Abyss	tecrods-gaze	Tecrod's Gaze	30	5	-29.41	42.71,87.25,164.4,297.8,676.5,390.5,-29.41	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.003262	0.0005437	-20	,,-80,,,,-20	
-I	Abyss	kurgals-gaze	Kurgal's Gaze	70	23.33	75	16.67,,51.25,54.58,73.33,-10,75	
-I	Abyss	preserved-collarbone	Preserved Collarbone	0.25	0.3333	25	0,-92.86,0,4.62,25,25,25	
+H	Early Access	2026-12-20T18:24Z	divine	1134	5.51
+I	Currency	alch	Orb of Alchemy	0.009091	1.67	263.6	-20,13.33,17.65,17.65,19.7,26.03,263.6	
+I	Currency	exalted	Exalted Orb	0.0008815	11.17	19.2	17.66,-6.92,33.82,29.34,30.03,35.55,19.2	
+I	Currency	annul	Orb of Annulment	0.3153	295.5	16.68	-3.32,-12.93,8.8,20.85,7.12,-8.28,16.68	
+I	Currency	architects-orb	Architect's Orb	5.81	109.5	10.4	5.02,-16.54,-8.65,-0.26,-5.55,0.67,10.4	
+I	Currency	divine	Divine Orb	1	429.5	14.91	8.58,16.58,23.11,21.34,21.72,22.88,14.91	
+I	Currency	artificers	Artificer's Orb	0.024	0.312	101.7	85.19,-72.84,-72.79,-71.72,-62.96,-37.04,101.7	
+I	Currency	chaos	Chaos Orb	0.1816	429.5	-13.15	-5.13,-13.86,-18.63,-17.58,-17.57,-18.7,-13.15	
+I	Currency	etcher	Arcanist's Etcher	0.09078	0.6052	0	0,0,-2.5,0,-10,0,0	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	1.33	73.5	36.31	110.1,56.24,150.8,126.9,95.18,88.02,36.31	
+I	Currency	regal	Regal Orb	0.001789	0.06052	-0.49	,,-8.41,-0.98,,-0.98,-0.49	
+I	Currency	scrap	Armourer's Scrap	0.1325	3.33	538.2	30.57,99.44,267.9,108.8,10.54,321.6,538.2	
+I	Currency	cryptic-key	Cryptic Key	1	0.5	0	0,0,42.86,100,43.14,14.29,0	
+I	Currency	crystallised-corruption	Crystallised Corruption	21.71	25.33	189.5	144.2,156.8,341.3,366.3,335.6,230.6,189.5	
+I	Currency	chance	Orb of Chance	0.3871	2	372.7	108.4,-0.27,45.67,450.4,602.1,417.6,372.7	
+I	Currency	fracturing-orb	Fracturing Orb	33.85	406.2	54.38	22,-7.8,16.34,16.54,23.14,22.82,54.38	
+I	Currency	hinekoras-lock	Hinekora's Lock	8221	6851	-13.76	-7.56,-9.92,-11.28,-12.22,-13.11,-10.55,-13.76	
+I	Currency	kopecs-orb-of-sacrifice	Kopec's Orb of Sacrifice	20	3.33	900	450,275,330,0,375,716.7,900	
+I	Currency	perfect-chaos-orb	Perfect Chaos Orb	3.7	118.3	2.41	-4.94,-14.67,-9.81,-2.18,-11.19,-1.88,2.41	
+I	Currency	perfect-exalted-orb	Perfect Exalted Orb	0.6251	765.2	25.56	1.54,8.4,20.14,23.51,20.92,21.25,25.56	
+I	Currency	perfect-regal-orb	Perfect Regal Orb	0.07407	0.3333	63.59	518.4,585.6,349.1,591.6,517.6,385.1,63.59	
+I	Currency	vaal-blacksmiths-infuser	Vaal Blacksmith's Infuser	14.31	38.17	-6.72	17.71,23.84,6.15,-13.7,-9.15,-16.9,-6.72	
+I	Currency	aug	Orb of Augmentation	1.663e-05	0.0002938	13.21	11.29,,-40,,-21.92,-18.11,13.21	
+I	Currency	bauble	Glassblower's Bauble	0.0008815	0.0007346	-99.5	400,-99.5,,,,,-99.5	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.000115	0.0004407	9.57	1.61,5,4.23,1.22,4.29,0,9.57	
+I	Currency	gcp	Gemcutter's Prism	0.6381	27.33	232.9	37.61,159,382.8,271.9,242.4,219.8,232.9	
+I	Currency	greater-chaos-orb	Greater Chaos Orb	1.67	46.67	374	205,230,178.6,180.9,155.5,219.1,374	
+I	Currency	greater-exalted-orb	Greater Exalted Orb	0.1017	2	16.95	25.23,1.55,42.58,4.55,24.84,-0.55,16.95	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.0307	0.1842	34.84	4.1,36.77,-73.13,-67.1,-84.06,-72.46,34.84	
+I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.000724	0.1209	64.27	-33.33,-33.53,-33.33,-80,,-0.98,64.27	
+I	Currency	greater-orb-of-transmutation	Greater Orb of Transmutation	0.003301	0.03026	20.45	,,0,,,,20.45	
+I	Currency	kamasas-orb-of-sacrifice	Kamasa's Orb of Sacrifice	10	6.67	400	,92.86,390.9,0,,195.8,400	
+I	Currency	mirror	Mirror of Kalandra	12230	16303	-3.58	-0.05,-0.35,-1.25,-3.05,-2.69,-4.46,-3.58	
+I	Currency	orb-of-extraction	Orb of Extraction	64.2	53.5	702.5	7.86,18.59,23.3,42.35,286.7,898.3,702.5	
+I	Currency	perfect-orb-of-augmentation	Perfect Orb of Augmentation	0.3697	29.33	10.92	-20.19,-29.77,-21.27,-34.95,-6.62,0.96,10.92	
+I	Currency	perfect-orb-of-transmutation	Perfect Orb of Transmutation	0.07143	0.1667	57.14	-8,-4.5,-4.51,-4.35,3.41,-10.54,57.14	
+I	Currency	transmute	Orb of Transmutation	1.663e-05	0.0004407	109.4	4.22,10.49,0,,10.15,11,109.4	
+I	Currency	vaal-armourers-infuser	Vaal Armourer's Infuser	11.08	684.8	964.1	92.16,140.8,529.3,1280,834.2,856,964.1	
+I	Currency	vaal-catalysing-infuser	Vaal Catalysing Infuser	62.83	251.3	9.07	0,47.55,21.51,35.4,19.78,21.63,9.07	
+I	Currency	vaal	Vaal Orb	0.04815	26	400.8	71.23,5.69,39.9,138.5,253,303.8,400.8	
+I	Currency	vaal-cultivation-orb	Vaal Cultivation Orb	1.5	40.17	3.95	8.53,10.03,8.87,2.9,12.24,-6.12,3.95	
+I	Currency	whetstone	Blacksmith's Whetstone	0.01337	1.67	33.69	284.6,372.6,746.2,56.25,22.3,47.84,33.69	
+I	Fragments	breachlord-sac	Breachlord Sac	199	33.17	98.01	4.7,52.37,16.6,-50.25,-20.91,-48.81,98.01	
+I	Fragments	call-of-the-shadows	Call of the Shadows	4.73	11.83	4.7	-48.29,-3.82,-31.83,-56.39,-47.59,-43.06,4.7	
+I	Fragments	an-audience-with-the-king	An Audience with the King	1	0.3333	0	-74.9,-60.42,0,0,-45.66,0,0	
+I	Fragments	ancient-crisis-fragment	Ancient Crisis Fragment	3.07	7.67	92.36	58.13,80.52,93.22,134.1,96.79,90.62,92.36	
+I	Fragments	cowardly-fate	Cowardly Fate	12	8	17.07	-15.77,29.11,37.89,-45.53,11.95,24.12,17.07	
+I	Fragments	deadly-fate	Deadly Fate	14.2	11.83	-18.86	-34.29,-10.79,-30.1,-34.73,-10.48,-29.75,-18.86	
+I	Fragments	faded-crisis-fragment	Faded Crisis Fragment	23	38.33	48.61	190.9,96.13,100.2,143.5,104,49.03,48.61	
+I	Fragments	kulemaks-invitation	Kulemak's Invitation	13.87	104	-5.29	-44.16,-11.87,-18.19,-19.61,-18.59,-6.14,-5.29	
+I	Fragments	origin-cradle	Origin Cradle	22.56	33.83	-13.8	3.74,-24.52,-15.52,46.15,-3.76,12.81,-13.8	
+I	Fragments	ravens-reflection	Raven's Reflection	0.5	2.33	-75	-19.65,-28.12,-24.11,-48.78,-20.32,0,-75	
+I	Fragments	simulacrum	Simulacrum	62	51.67	249.8	-28.67,26.07,0.58,-45.44,-15.6,-20.14,249.8	
+I	Fragments	head-of-the-king	Head of the King	16.6	27.67	81.56	-5.45,110.3,106.6,236,168,110.1,81.56	
+I	Fragments	origin-core	Origin Core	77.67	38.83	6.2	4.9,6.38,5.86,3.83,-20.72,-4.97,6.2	
+I	Fragments	origin-spark	Origin Spark	29	14.5	60.66	15.9,-56.76,-8.9,50.6,22.25,1.07,60.66	
+I	Fragments	victorious-fate	Victorious Fate	20	10	14.29	-26.44,-16,-41.31,-56.19,-22.9,-26.35,14.29	
+I	Fragments	weathered-crisis-fragment	Weathered Crisis Fragment	4	6	166.4	103.1,125.6,156.9,159.6,143.2,156,166.4	
+I	Abyss	amanamus-gaze	Amanamu's Gaze	37	6.17	23.33	11.25,-27.56,15.56,23.33,21.11,23.33,23.33	
+I	Abyss	ancient-rib	Ancient Rib	19.34	132.2	52	-3.45,38.23,-35.9,-24.54,-0.66,1.54,52	
+I	Abyss	preserved-jawbone	Preserved Jawbone	0.3333	2.17	77.78	-8.84,3.02,-4.76,103.8,166.7,163.5,77.78	
+I	Abyss	ancient-collarbone	Ancient Collarbone	26.4	66	22.08	11.94,38.47,64.43,66.15,24.46,61.27,22.08	
+I	Abyss	ancient-jawbone	Ancient Jawbone	94.17	188.3	30.41	0.63,20.04,52.73,31.56,24.76,18.51,30.41	
+I	Abyss	preserved-cranium	Preserved Cranium	19.57	45.67	53.81	9.46,30.81,23.6,22.9,40.75,6.83,53.81	
+I	Abyss	tecrods-gaze	Tecrod's Gaze	30	5	-29.41	29.73,88.2,147.3,643.9,258.8,422.9,-29.41	
+I	Abyss	kurgals-gaze	Kurgal's Gaze	70	11.67	75	16.67,,51.25,54.58,73.33,-10,75	
+I	Abyss	preserved-collarbone	Preserved Collarbone	0.25	0.3333	25	0,-46.43,3.7,1.69,25,25,25	
 I	Abyss	preserved-rib	Preserved Rib	0.06667	0.1667	-50.64	,0,85.11,,83.22,48.09,-50.64	
-I	Abyss	preserved-vertebrae	Preserved Vertebrae	2	0.3333	-86.27	,-83,-49.1,-37.51,-63.18,-32.01,-86.27	
-I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	0.0008155	0.001767	-80	-19.56,35,-10.67,100,-73,-57.56,-80	
-I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	0.5	0.5	0	84.35,100,100,100,92,0,0	
-I	UncutGems	uncut-spirit-gem-4	Uncut Spirit Gem (Level 4)	0.1755	0.08777	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	0.04077	0.04077	3372	2.17,168.1,179.9,941.7,2088,2522,3372	
-I	UncutGems	uncut-skill-gem-5	Uncut Skill Gem (Level 5)	0.0008155	0.0008155	44.44	0,44.44,,,,,44.44	
-I	UncutGems	uncut-skill-gem-8	Uncut Skill Gem (Level 8)	0.0008155	0.0004077	-97.14	,0,,-49.9,,-97.14,-97.14	
-I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	1	0.3333	50	,0,-25,0,,50,50	
+I	Abyss	preserved-vertebrae	Preserved Vertebrae	2	0.3333	-71.68	,-64.93,17.75,43.55,45.09,13.46,-71.68	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.003526	0.0005876	-20	,,-80,,,,-20	
+I	UncutGems	uncut-skill-gem-5	Uncut Skill Gem (Level 5)	0.0008815	0.0008815	44.44	0,44.44,,,,,44.44	
+I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	1	0.3333	50	,0,-25,12.5,,50,50	
 I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	1	0.5	0	0,0,0,,0,-8.33,0	
-I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	4.797e-05	0.0001359	-35.29	-23,-5,-75.25,-7.79,15.01,,-35.29	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.0008155	0.0001359	242.9	174.3,242.9,137.9,178.6,242.9,145.2,242.9	
-I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.0002718	0.0001359	-28.57	-26.02,-46.43,-28.57,7.14,-64.29,-34.52,-28.57	
-I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.0002718	0.0002718	-33.33	0,-71.25,-50,-41.67,-50,-43.14,-33.33	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.0002039	0.0002718	-57.14	-70.78,-65.71,-81.71,-44.13,-80,-84.79,-57.14	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	4.077e-05	0.0008155	-25	5.29,0.43,350.2,10.14,58.32,78.12,-25	
-I	UncutGems	uncut-skill-gem-20	Uncut Skill Gem (Level 20)	35.65	101	106.6	13.3,23.4,80.52,126.1,40.73,81.5,106.6	
-I	UncutGems	uncut-skill-gem-2	Uncut Skill Gem (Level 2)	0.0002146	0.0006796	-60.53	,-25,-41.67,,50,,-60.53	
-I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	0.004893	0.002446	500	0,,,,400,400,500	
-I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	4	0.6667	-33.33	0,1.89,15,-54.81,-68.52,-41.67,-33.33	
-I	UncutGems	uncut-spirit-gem-17	Uncut Spirit Gem (Level 17)	0.00299	0.01495	-54.17	-21.88,0,0,0,-17.5,-40.62,-54.17	
-I	UncutGems	uncut-spirit-gem-20	Uncut Spirit Gem (Level 20)	58.5	136.5	49.62	23.49,26.15,36.52,43.33,24.99,27.22,49.62	
-I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	1.93	0.3218	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-9	Uncut Spirit Gem (Level 9)	73.33	36.67	7233	0,0,0,,7400,6900,7233	
-I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.0001165	0.0002718	-73.81	61.51,58.89,10,,-70.06,-63.33,-73.81	
-I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.0002243	0.001495	-83.78	558.6,1279,-62.34,-82.19,-75.12,-48.57,-83.78	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.02449	1.78	-87.07	-79.27,-32.71,-93,-93.13,-71.76,-85.1,-87.07	
-I	LineageSupportGems	ailiths-chimes	Ailith's Chimes	3	0.5	0	-8.33,-25,-37.22,-38.89,-11.11,0,0	
-I	LineageSupportGems	amanamus-tithe	Amanamu's Tithe	27	4.5	800	550,461.1,500,338.9,270.4,472.2,800	
+I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	0.02755	0.03673	468.2	42.34,227.3,3.03,672.7,465,536.4,468.2	
+I	UncutGems	uncut-spirit-gem-5	Uncut Spirit Gem (Level 5)	10	1.67	-41.18	,,0,-41.18,-41.18,,-41.18	
+I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	5.185e-05	0.0001469	-35.29	-5.71,10,-75.25,-1.86,16,175,-35.29	
+I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	0.04407	0.08815	2627	10.37,120.3,135.7,1038,1712,2041,2627	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.0008815	0.0005876	200	140,200,124,175,200,159.6,200	
+I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.0002938	0.0001469	-44.44	-35.83,-58.33,-44.44,-45.83,-72.22,-51.39,-44.44	
+I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.0003305	0.0008815	-25	0,-64.44,-50,-38.46,-50,-43.14,-25	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.0002204	0.0002938	-75	-82.95,-80,-65.35,-82.95,-88.33,-90.73,-75	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	4.407e-05	0.0007346	-17.77	515.9,7.47,22.53,40.41,552.8,196.8,-17.77	
+I	UncutGems	uncut-skill-gem-1	Uncut Skill Gem (Level 1)	8	1.33	60	0,-13.33,-45,70,60,30,60	
+I	UncutGems	uncut-skill-gem-20	Uncut Skill Gem (Level 20)	41.18	75.5	119.6	-2.03,5.48,84.24,98.93,53.44,51.71,119.6	
+I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	0.005289	0.003526	500	0,,,,400,400,500	
+I	UncutGems	uncut-spirit-gem-10	Uncut Spirit Gem (Level 10)	0.002644	0.0004407	200	,0,0,,200,200,200	
+I	UncutGems	uncut-spirit-gem-16	Uncut Spirit Gem (Level 16)	3	1	200	180,300,283.3,152.1,275,256.7,200	
+I	UncutGems	uncut-spirit-gem-17	Uncut Spirit Gem (Level 17)	0.003232	0.01616	-54.17	-29.17,0,0,0,-17.5,-40.62,-54.17	
+I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	0.0008815	0.002938	-83.33	-32.96,13.89,-25.45,66.67,-76.09,-58.75,-83.33	
+I	UncutGems	uncut-spirit-gem-20	Uncut Spirit Gem (Level 20)	45.1	157.8	18.05	32.93,32.44,47.4,48.59,36.74,26.66,18.05	
+I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	60	10	-23.4	0,-48.3,-17.02,-23.4,-19.57,-23.4,-23.4	
+I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.0001976	0.00191	-93.45	259,605.7,-81.2,-90.64,-86.65,-75.87,-93.45	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.00707	0.4619	-88.56	-26.18,80.69,-82.57,-57.22,-30.57,19.53,-88.56	
+I	UncutGems	uncut-skill-gem-8	Uncut Skill Gem (Level 8)	3	0.5	0	0,,0,-33.33,-25,,0	
+I	UncutGems	uncut-skill-gem-2	Uncut Skill Gem (Level 2)	0.000232	0.0007346	-60.53	,-25,-41.67,,50,,-60.53	
+I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	4	0.6667	-33.33	0,4.58,15,-51.67,-64.44,-41.67,-33.33	
+I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.0001259	0.0001469	-73.81	57.87,56.6,-14.44,,-67.92,-63.33,-73.81	
+I	LineageSupportGems	ailiths-chimes	Ailith's Chimes	3	0.5	50	37.5,15,-10.42,3.57,38.89,50,50	
+I	LineageSupportGems	amanamus-tithe	Amanamu's Tithe	27.5	9.17	816.7	555.6,461.1,500,338.9,183.3,472.2,816.7	
 I	LineageSupportGems	arjuns-medal	Arjun's Medal	1	0.3333	0	,0,0,0,,,0	
-I	LineageSupportGems	atziris-impatience	Atziri's Impatience	27	9	200	0,0,2.78,11.11,77.78,172.2,200	
-I	LineageSupportGems	breachlords-amalgam	Breachlord's Amalgam	183.5	61.17	45.63	60.45,94.05,39.07,64.48,95.63,45.83,45.63	
-I	LineageSupportGems	breachlords-rift	Breachlord's Rift	305	50.83	-60.63	-47.02,9.58,-9.65,3.26,-16.1,-67.73,-60.63	
-I	LineageSupportGems	vruuns-aftermath	Vruun's Aftermath	0.08777	0.02926	0	,0,,,,100,0	
-I	LineageSupportGems	diallas-desire	Dialla's Desire	6	7	20	-2,-2,0,-20,7.5,20,20	
-I	LineageSupportGems	arbiters-ignition	Arbiter's Ignition	15	2.5	1400	0,220,650,450,700,1200,1400	
-I	LineageSupportGems	ataluis-bloodletting	Atalui's Bloodletting	75	37.5	76.47	1.38,20.31,1.92,45.78,41.15,53.73,76.47	
-I	LineageSupportGems	atziris-allure	Atziri's Allure	49	8.17	2.08	0,0,,1.04,0,,2.08	
-I	LineageSupportGems	atziris-communion	Atziri's Communion	883.3	441.7	-2.73	-36.62,7.1,-18.72,-9.72,6.92,19.3,-2.73	
+I	LineageSupportGems	breachlords-amalgam	Breachlord's Amalgam	156.7	182.8	-5.74	32.33,47.07,12.18,24.66,35.74,29.17,-5.74	
+I	LineageSupportGems	breachlords-rift	Breachlord's Rift	525	175	-17.11	-57.21,34.05,10.53,26.32,-28.95,26.16,-17.11	
+I	LineageSupportGems	diallas-desire	Dialla's Desire	6	7	20	-1.14,-3,0,-20,11.33,20,20	
+I	LineageSupportGems	arbiters-ignition	Arbiter's Ignition	15	2.5	1400	0,220,650,450,766.7,1175,1400	
+I	LineageSupportGems	ataluis-bloodletting	Atalui's Bloodletting	56.33	28.17	31.01	10.08,27.91,-25.81,50.9,33.64,40.26,31.01	
+I	LineageSupportGems	atziris-communion	Atziri's Communion	883.3	441.7	28.86	-15.71,39.92,6.78,17.44,37.28,54.39,28.86	
+I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	0.25	0.1667	50	,,,,0,,50	
 I	LineageSupportGems	daressos-passion	Daresso's Passion	0.1667	0.1667	-66.67	0,,,,,,-66.67	
-I	LineageSupportGems	dominus-grasp	Dominus' Grasp	6.5	2.17	14.71	-24.12,-20.59,-16.18,50,16.18,76.47,14.71	
-I	LineageSupportGems	eshs-prowess	Esh's Prowess	35	5.83	233.3	90.48,85.71,261.9,261.9,260.7,266.7,233.3	
-I	LineageSupportGems	garukhans-resolve	Garukhan's Resolve	78	39	-76.82	-41.65,-64.29,-73.7,-69.59,-59.71,-66.69,-76.82	
+I	LineageSupportGems	dominus-grasp	Dominus' Grasp	4	2	-33.33	-34.38,-22.22,-18.89,4.63,41.67,94.44,-33.33	
+I	LineageSupportGems	eshs-prowess	Esh's Prowess	35	5.83	233.3	90.48,85.71,261.9,261.9,261.9,267.2,233.3	
+I	LineageSupportGems	garukhans-resolve	Garukhan's Resolve	78	39	-69.24	-29.03,-40.11,-67.86,-59.48,-46.68,-55.92,-69.24	
 I	LineageSupportGems	kalisas-crescendo	Kalisa's Crescendo	1	0.1667	0	0,,,0,,0,0	
-I	LineageSupportGems	morganas-tempest	Morgana's Tempest	10	1.67	100	20,,-26.67,,-80,-80,100	
 I	LineageSupportGems	olroths-hubris	Olroth's Hubris	16.5	5.5	-2.94	0,0,0,,0,,-2.94	
 I	LineageSupportGems	paquates-pact	Paquate's Pact	4	0.6667	300	0,0,0,,,,300	
-I	LineageSupportGems	prototype-seventeen	Prototype Seventeen	100	16.67	154.2	77.97,103.4,,,141.5,154.2,154.2	
-I	LineageSupportGems	rakiatas-flow	Rakiata's Flow	50	25	-57.63	-38.61,-27.7,-27.41,-32.6,-46.98,-27.99,-57.63	
-I	LineageSupportGems	rathas-assault	Ratha's Assault	6	2	-14.29	0,,-7.14,,0,-28.57,-14.29	
-I	LineageSupportGems	rigwalds-ferocity	Rigwald's Ferocity	113.2	75.5	2.95	-10.57,-22.03,-45.08,-11.06,8.94,2.35,2.95	
-I	LineageSupportGems	seraphs-heart	Seraph's Heart	888.5	296.2	42.05	51.88,-57.55,-51.88,,45.56,,42.05	
-I	LineageSupportGems	siones-temper	Sione's Temper	10	1.67	-37.5	0,40.62,25,-42.19,-52.34,6.25,-37.5	
-I	LineageSupportGems	uhtreds-exodus	Uhtred's Exodus	303.5	101.2	92.09	0,,23.42,30.8,,26.58,92.09	
-I	LineageSupportGems	uhtreds-rite	Uhtred's Rite	339	113	67700	2367,3900,7025,46570,99900,300,67700	
-I	LineageSupportGems	uul-netols-embrace	Uul-Netol's Embrace	1051	175.2	10.52	22.75,34.07,40.36,19.68,26.43,46.08,10.52	
-I	LineageSupportGems	xophs-pyre	Xoph's Pyre	500	83.33	517.3	19.75,-19.75,-26.7,-75.31,-7.41,307.4,517.3	
-I	LineageSupportGems	zerphis-infamy	Zerphi's Infamy	40	13.33	65.33	0,65.33,-13.2,-18.58,25.03,40.53,65.33	
-I	LineageSupportGems	doedres-undoing	Doedre's Undoing	27	4.5	440	66.67,80,76.25,60,13.33,100,440	
+I	LineageSupportGems	prototype-seventeen	Prototype Seventeen	100	16.67	138.1	66.67,90.48,,,126.2,138.1,138.1	
+I	LineageSupportGems	rakiatas-flow	Rakiata's Flow	42.67	42.67	-43.92	-4.22,20.05,22.79,-3.2,-30.69,3.54,-43.92	
+I	LineageSupportGems	rathas-assault	Ratha's Assault	6	2	-14.29	0,,-9.52,,0,-28.57,-14.29	
+I	LineageSupportGems	rigwalds-ferocity	Rigwald's Ferocity	72.6	60.5	-41.69	-30.27,-35.81,-41.1,-23.78,-6.51,-2.41,-41.69	
+I	LineageSupportGems	seraphs-heart	Seraph's Heart	888.5	296.2	36.69	46.15,-59.23,-56.38,,40.08,,36.69	
+I	LineageSupportGems	siones-temper	Sione's Temper	25	8.33	127.3	10.61,104.6,59.09,-4.55,-22.73,25.76,127.3	
+I	LineageSupportGems	uhtreds-exodus	Uhtred's Exodus	303.5	101.2	97.24	0,,9.11,34.31,,29.98,97.24	
+I	LineageSupportGems	uhtreds-rite	Uhtred's Rite	338	56.33	67500	2367,3900,6900,18650,,50100,67500	
+I	LineageSupportGems	uul-netols-embrace	Uul-Netol's Embrace	1051	175.2	10.52	27.76,34.17,34.96,5.96,23.75,34.48,10.52	
+I	LineageSupportGems	xophs-pyre	Xoph's Pyre	500	166.7	733.3	53.61,-16.67,20.83,-66.67,25,355.6,733.3	
+I	LineageSupportGems	zerphis-infamy	Zerphi's Infamy	38	12.67	456.1	437.6,485.4,207.3,282.2,342.7,412.2,456.1	
+I	LineageSupportGems	doedres-undoing	Doedre's Undoing	26.5	8.83	396.9	68.75,68.75,61.25,50,26.56,87.5,396.9	
 I	LineageSupportGems	einhars-beastrite	Einhar's Beastrite	4	0.6667	-7.69	0,-7.69,-7.69,-7.69,,,-7.69	
-I	LineageSupportGems	eshs-radiance	Esh's Radiance	131.7	65.83	-45.02	-27.97,-13.29,-22.62,-70.35,-21.63,-36.59,-45.02	
-I	LineageSupportGems	her-declaration	Her Declaration	899	149.8	129.5	28.93,-48.94,33.44,-4.2,40.35,36.15,129.5	
-I	LineageSupportGems	khatals-rejuvenation	Khatal's Rejuvenation	27.67	13.83	-1.19	-13.69,0,-22.62,36.51,-12.3,8.93,-1.19	
+I	LineageSupportGems	eshs-radiance	Esh's Radiance	131	65.5	-45.3	-27.97,-27.66,1.46,-45.79,-13.71,-31.52,-45.3	
+I	LineageSupportGems	arakaalis-lust	Arakaali's Lust	0.0008815	0.0001469	0	0,0,,,,,0	
+I	LineageSupportGems	hayoxis-fulmination	Hayoxi's Fulmination	30	5	275	0,97.92,137.5,,,237.5,275	
+I	LineageSupportGems	her-declaration	Her Declaration	600	400	63.76	79.31,-45.41,22.65,15.99,46.47,48.7,63.76	
+I	LineageSupportGems	kaoms-madness	Kaom's Madness	175	29.17	600	252,187.5,,580,372,191,600	
+I	LineageSupportGems	khatals-rejuvenation	Khatal's Rejuvenation	39	13	39.29	-13.69,-21.43,-10.71,36.51,-9.38,-21.43,39.29	
 I	LineageSupportGems	mórrigans-insight	Mórrigan's Insight	3	0.5	-93.16	,,0,,0,93.92,-93.16	
 I	LineageSupportGems	sins-lament	Sin's Lament	50	8.33	-28.57	,0,,,,,-28.57	
-I	LineageSupportGems	tacatis-ire	Tacati's Ire	0.0008155	0.0001359	0	0,,0,,,,0	
+I	LineageSupportGems	tacatis-ire	Tacati's Ire	0.0008815	0.0001469	0	0,,0,,,,0	
 I	LineageSupportGems	tasalios-rhythm	Tasalio's Rhythm	1	0.1667	0	0,,,,0,0,0	
-I	LineageSupportGems	tuls-stillness	Tul's Stillness	331.8	276.5	73.41	42.68,82.29,25.57,,0.26,54.18,73.41	
-I	LineageSupportGems	uhtreds-constellation	Uhtred's Constellation	50.17	50.17	616.7	7.14,87.5,146.4,297.6,501.2,360.7,616.7	
-I	LineageSupportGems	uhtreds-omen	Uhtred's Omen	34.5	11.5	15	46.11,15,27.73,26.11,44.78,35.28,15	
-I	LineageSupportGems	voranas-siege	Vorana's Siege	161	80.5	-5.01	5.62,37.86,25.71,13.13,47,-8.35,-5.01	
-I	LineageSupportGems	zarokhs-refrain	Zarokh's Refrain	55	9.17	685.7	26.79,323.8,,464.3,528.6,667.9,685.7	
-I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	0.002718	0.001359	11.11	0,0,33.33,0,33.33,,11.11	
-I	LineageSupportGems	styrns-mountain	Styrn's Mountain	0.08155	0.01359	0	,,,,,,0	
-I	LineageSupportGems	tuls-avalanche	Tul's Avalanche	0.008155	0.001359	0	,,,,,,0	
-I	LineageSupportGems	zarokhs-revolt	Zarokh's Revolt	0.08155	0.01359	0	,,,,,0,0	
-I	Essences	greater-essence-of-opulence	Greater Essence of Opulence	7	22.17	7.69	0,,23.08,,,-55.9,7.69	
-I	Essences	essence-of-delirium	Essence of Delirium	1	2.17	-50	0,-50,-25,-16.67,-50,-47.06,-50	
-I	Essences	essence-of-the-breach	Essence of the Breach	6.68	27.83	-46.17	-5.71,-6.17,15.17,15.51,-6.15,-44.93,-46.17	
-I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	0.5	0.1667	66.67	,7.14,113.8,233.3,,,66.67	
-I	Essences	perfect-essence-of-battle	Perfect Essence of Battle	64	53.33	6300	0,0,0,0,2935,900,6300	
-I	Essences	perfect-essence-of-opulence	Perfect Essence of Opulence	1	0.1667	-60	,0,,,-40,-60,-60	
-I	Essences	essence-of-haste	Essence of Haste	0.001223	0.0008155	0	,,,,,,0	
-I	Essences	essence-of-hysteria	Essence of Hysteria	5.57	6.5	-7.14	,-20.45,33.33,6.67,4.95,8.49,-7.14	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.0008155	0.0002718	-66.67	,,,,,0,-66.67	
-I	Essences	greater-essence-of-thawing	Greater Essence of Thawing	0.5	0.3333	1400	,,,,1400,1400,1400	
-I	Essences	lesser-essence-of-abrasion	Lesser Essence of Abrasion	0.001631	0.0005437	0	,,,,,,0	
+I	LineageSupportGems	tecrods-revenge	Tecrod's Revenge	16	2.67	700	0,25,50,50,50,666.7,700	
+I	LineageSupportGems	tuls-stillness	Tul's Stillness	394	131.3	25.68	-1.44,11.25,-23.37,-70.97,-27.7,-7.5,25.68	
+I	LineageSupportGems	uhtreds-constellation	Uhtred's Constellation	37.75	25.17	439.3	7.14,71.43,171.4,296.4,411.5,439.7,439.3	
+I	LineageSupportGems	uhtreds-omen	Uhtred's Omen	41.75	27.83	7.05	13.25,-11.54,-6.26,9.4,-5.58,8.12,7.05	
+I	LineageSupportGems	voranas-siege	Vorana's Siege	170.8	113.8	204.9	271.8,284.5,293,208,348.6,159.4,204.9	
+I	LineageSupportGems	zarokhs-refrain	Zarokh's Refrain	55	9.17	685.7	26.79,323.8,,464.3,571.4,721.4,685.7	
+I	LineageSupportGems	atziris-impatience	Atziri's Impatience	27	4.5	200	0,0,2.78,11.11,90.12,172.2,200	
+I	LineageSupportGems	vruuns-aftermath	Vruun's Aftermath	0.09078	0.03026	0	,0,,,,100,0	
+I	LineageSupportGems	morganas-tempest	Morgana's Tempest	10	1.67	76.47	0,,-35.29,,-82.35,-82.35,76.47	
+I	Essences	greater-essence-of-opulence	Greater Essence of Opulence	7	22.17	7.69	0,,23.08,,,-60.68,7.69	
+I	Essences	essence-of-delirium	Essence of Delirium	1.13	2.83	-43.33	0,-50,-33.33,-16.67,-50,-37.5,-43.33	
+I	Essences	essence-of-the-breach	Essence of the Breach	6.7	30.17	-42.54	-1.96,-6.93,27.86,21.61,-2.88,-41.43,-42.54	
+I	Essences	perfect-essence-of-battle	Perfect Essence of Battle	36.67	18.33	3567	0,0,0,0,2416,2733,3567	
+I	Essences	essence-of-haste	Essence of Haste	0.001322	0.0008815	0	,,,,,,0	
+I	Essences	essence-of-horror	Essence of Horror	2.5	0.8333	-16.67	,0,0,,0,0,-16.67	
+I	Essences	essence-of-hysteria	Essence of Hysteria	5.57	6.5	7.83	,0,54.84,-15.32,15.67,27.57,7.83	
+I	Essences	essence-of-insanity	Essence of Insanity	2	3.33	-33.33	,0,0,,-44.44,-33.33,-33.33	
+I	Essences	essence-of-the-abyss	Essence of the Abyss	2	13.33	368.7	0,28.89,143,603,134.4,134.4,368.7	
+I	Essences	greater-essence-of-ice	Greater Essence of Ice	0.007052	0.001175	0	,0,,,0,,0	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.0008815	0.0004407	-66.67	,,,,,0,-66.67	
+I	Essences	greater-essence-of-thawing	Greater Essence of Thawing	0.5	0.3333	0	,,,,0,0,0	
+I	Essences	perfect-essence-of-enhancement	Perfect Essence of Enhancement	1	0.1667	900	0,0,900,900,,1150,900	
+I	Essences	perfect-essence-of-the-mind	Perfect Essence of the Mind	0.02644	0.004407	0	0,,0,,0,,0	
+I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	0.5	0.1667	66.67	0,7.14,113.8,,233.3,,66.67	
+I	Essences	lesser-essence-of-abrasion	Lesser Essence of Abrasion	0.001763	0.0005876	0	,,,,,,0	
 I	Essences	perfect-essence-of-sorcery	Perfect Essence of Sorcery	0.5	0.1667	50	0,,25,,50,50,50	
-I	Essences	perfect-essence-of-the-mind	Perfect Essence of the Mind	0.02446	0.004077	-89.66	-89.66,,-89.66,,-89.66,,-89.66	
-I	Essences	greater-essence-of-haste	Greater Essence of Haste	0.0008155	0.0001359	0	0,139900,,8900,8900,8900,0	
-I	SoulCores	atmohuas-soul-core-of-retreat	Atmohua's Soul Core of Retreat	8	6.67	14.29	7.14,0,0,-28.57,14.29,,14.29	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1.67	2.5	16.67	5,13.75,-3.75,7.06,-1.65,7.16,16.67	
+I	SoulCores	atmohuas-soul-core-of-retreat	Atmohua's Soul Core of Retreat	7.5	2.5	0	0,-6.67,-6.67,-33.33,6.67,,0	
 I	SoulCores	citaqualotls-soul-core-of-foulness	Citaqualotl's Soul Core of Foulness	18	3	7100	,,,,0,1767,7100	
 I	SoulCores	atziris-soul-core-of-vitality	Atziri's Soul Core of Vitality	1	0.1667	-98	23,69,100,24,-25.67,60,-98	
-I	SoulCores	quipolatls-soul-core-of-flow	Quipolatl's Soul Core of Flow	15	5	87.5	0,,-6.25,25,75,25,87.5	
-I	SoulCores	soul-core-of-azcapa	Soul Core of Azcapa	22.75	15.17	62.5	61.9,19.39,28.57,74.29,3.57,32.33,62.5	
-I	SoulCores	soul-core-of-citaqualotl	Soul Core of Citaqualotl	9.5	6.33	216.7	-12.5,33.33,141.7,182.3,166.7,1001,216.7	
-I	SoulCores	soul-core-of-jiquani	Soul Core of Jiquani	6.83	6.83	79.82	64.47,84.21,34.5,27.38,66.67,57.89,79.82	
-I	SoulCores	soul-core-of-ticaba	Soul Core of Ticaba	1	0.1667	-63.64	3.03,39.39,154.6,900,239.7,372.7,-63.64	
-I	SoulCores	soul-core-of-topotante	Soul Core of Topotante	1	0.1667	0	0,0,0,0,0,0,0	
-I	SoulCores	hayoxis-soul-core-of-heatproofing	Hayoxi's Soul Core of Heatproofing	3	0.5	-33.33	-11.11,,-11.11,-11.11,,-33.33,-33.33	
-I	SoulCores	jiquanis-soul-core-of-targeting	Jiquani's Soul Core of Targeting	5	0.8333	0	,,,,,,0	
-I	SoulCores	raven-touched-shard	Raven-Touched Shard	799	133.2	56.16	0,-22.17,1.06,7.49,34.95,51.38,56.16	
-I	SoulCores	soul-core-of-atmohua	Soul Core of Atmohua	4	0.6667	100	600,525,650,650,525,,100	
-I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.04077	0.006796	-78.57	,0,,,,,-78.57	
-I	SoulCores	soul-core-of-puhuarte	Soul Core of Puhuarte	15	2.5	650	275,112.5,300,300,325,325,650	
-I	SoulCores	soul-core-of-quipolatl	Soul Core of Quipolatl	19	6.33	0	-5.92,-19.3,-10.2,0,-3.8,3.51,0	
+I	SoulCores	quipolatls-soul-core-of-flow	Quipolatl's Soul Core of Flow	15	2.5	87.5	0,,-6.25,25,75,25,87.5	
+I	SoulCores	soul-core-of-azcapa	Soul Core of Azcapa	22.75	15.17	62.5	34.52,-11.22,7.14,28.1,21.03,27.38,62.5	
+I	SoulCores	soul-core-of-citaqualotl	Soul Core of Citaqualotl	9.5	6.33	216.7	-13.33,44.44,154.7,183.4,166.7,213.9,216.7	
+I	SoulCores	soul-core-of-jiquani	Soul Core of Jiquani	6.83	6.83	7.49	0,10.11,-31.84,-22.21,2.25,-13.48,7.49	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1.69	3.67	37.5	18.35,33.48,12.4,19.49,15.7,25.14,37.5	
+I	SoulCores	soul-core-of-ticaba	Soul Core of Ticaba	1	0.1667	0	160,194.4,477.8,2650,379.3,0,0	
+I	SoulCores	soul-core-of-topotante	Soul Core of Topotante	0.3085	0.05142	40	,0,-22.67,,-94,-28.4,40	
+I	SoulCores	hayoxis-soul-core-of-heatproofing	Hayoxi's Soul Core of Heatproofing	3	0.5	-40	-20,,-20,-20,,-40,-40	
+I	SoulCores	raven-touched-shard	Raven-Touched Shard	400	66.67	-20	-7.67,-12.88,8.33,20,39.32,53.84,-20	
+I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.04407	0.007346	-80	,0,,,,,-80	
+I	SoulCores	soul-core-of-puhuarte	Soul Core of Puhuarte	15.5	5.17	675	275,112.5,300,300,316.7,333.3,675	
+I	SoulCores	soul-core-of-quipolatl	Soul Core of Quipolatl	19	6.33	0	-7.89,-14.91,-8.48,0,-5.92,0.88,0	
 I	SoulCores	soul-core-of-tzamoto	Soul Core of Tzamoto	2	0.3333	0	,0,0,,,0,0	
-I	SoulCores	soul-core-of-zalatl	Soul Core of Zalatl	7	4.67	483.3	233.3,233.3,272.2,251.4,177.8,400,483.3	
+I	SoulCores	soul-core-of-zalatl	Soul Core of Zalatl	7	3.5	147.1	41.18,41.18,38.24,15.37,23.53,118.8,147.1	
+I	SoulCores	tzamotos-soul-core-of-ferocity	Tzamoto's Soul Core of Ferocity	7.5	2.5	-3.85	81.62,86.61,53.85,47.44,3.1,92.31,-3.85	
 I	SoulCores	uromotis-soul-core-of-attenuation	Uromoti's Soul Core of Attenuation	1.67	0.8333	0	,,,,,,0	
-I	SoulCores	atziris-soul-core-of-devotion	Atziri's Soul Core of Devotion	350	58.33	20.69	0,3.45,-45.75,-41.82,-25.52,-62.64,20.69	
-I	SoulCores	jiquanis-soul-core-of-malediction	Jiquani's Soul Core of Malediction	50	8.33	90.48	33.33,16.19,33.33,90.48,,250.5,90.48	
-I	SoulCores	jiquanis-soul-core-of-severing	Jiquani's Soul Core of Severing	500	83.33	733.3	-4.58,,-33.33,,,43.33,733.3	
-I	SoulCores	tzamotos-soul-core-of-ferocity	Tzamoto's Soul Core of Ferocity	15	5	400	372.2,395.8,255.6,322.2,144.4,363,400	
-I	Idols	idol-of-eeshta	Idol of Eeshta	32	16	166.7	41.67,147.2,175,175,162.5,166.7,166.7	
-I	Idols	idol-of-maxarius	Idol of Maxarius	40	6.67	33.33	-66.67,-40.48,50,25.38,27.78,33.33,33.33	
-I	Idols	idol-of-ralakesh	Idol of Ralakesh	10	3.33	42.86	0,5.61,37.3,-7.47,11.9,42.86,42.86	
-I	Idols	idol-of-yeena	Idol of Yeena	2.5	0.8333	-28.57	0,,-14.29,,14.29,-14.29,-28.57	
+I	Idols	carved-majesty	Carved Majesty	1000	166.7	-51.64	0,,,-31.1,,,-51.64	
+I	Idols	cat-idol	Cat Idol	0.1816	0.03026	0	,,,,,,0	
+I	Idols	stag-idol	Stag Idol	0.1816	0.03026	0	,,,,,0,0	
+I	Idols	idol-of-eeshta	Idol of Eeshta	31	10.33	158.3	52.08,160.2,175,175,162.5,166.7,158.3	
+I	Idols	idol-of-maxarius	Idol of Maxarius	27.5	9.17	117.1	0,77.63,247.4,190.7,202.6,215.8,117.1	
+I	Idols	idol-of-ralakesh	Idol of Ralakesh	10	3.33	33.33	0,-1.43,26.67,0.89,-4.44,33.33,33.33	
+I	Idols	idol-of-yeena	Idol of Yeena	4	0.6667	14.29	0,,-14.29,,14.29,-14.29,14.29	
 I	Idols	owl-idol	Owl Idol	0.4545	0.8333	-9.09	,,,-9.09,,50,-9.09	
-I	Idols	fox-idol	Fox Idol	15	17.5	114.3	-2.86,0,0,-18.93,-11.31,0,114.3	
+I	Idols	fox-idol	Fox Idol	15	7.5	114.3	-7.14,0,0,-18.85,-24.4,0,114.3	
 I	Idols	hawk-idol	Hawk Idol	1	0.1667	0	0,0,0,0,0,0,0	
 I	Idols	idol-of-grold	Idol of Grold	14	7	100	0,,,157.1,,,100	
-I	Idols	idol-of-sirrius	Idol of Sirrius	11	3.67	-68.57	-1.43,-19.43,64.29,128.6,121.3,127.1,-68.57	
-I	Idols	panther-idol	Panther Idol	10	1.67	900	0,250,700,1050,800,900,900	
-I	Idols	rabbit-idol	Rabbit Idol	4	3.33	0	0,-35.94,-25,-25,-17.5,0,0	
-I	Idols	carved-majesty	Carved Majesty	1900	316.7	123.3	,143,,111.4,23.44,,123.3	
-I	Idols	primate-idol	Primate Idol	2	0.6667	0	0,-12.5,-8.75,0,0,-27.5,0	
-I	Idols	idol-of-the-pharisee	Idol of the Pharisee	5	0.8333	150	0,0,,,,0,150	
-I	Runes	aldurs-legacy	Aldur's Legacy	3559	2966	38.22	0,18.07,34.07,47.08,19.22,29.84,38.22	
-I	Runes	ancient-rune-of-splinters	Ancient Rune of Splinters	12	2	84.62	0,7.69,7.69,7.69,16.24,292.3,84.62	
-I	Runes	astrids-creativity	Astrid's Creativity	33.2	55.33	-11.07	-12.98,-9.4,-0.99,-7.03,-14.24,-3.86,-11.07	
-I	Runes	betrayal-of-aldur	Betrayal of Aldur	22.67	11.33	183.3	0,,0,0,-6.25,21.88,183.3	
+I	Idols	idol-of-sirrius	Idol of Sirrius	11	3.67	-67.96	0,-27.77,67.48,133,123.3,130.8,-67.96	
+I	Idols	panther-idol	Panther Idol	10	1.67	900	0,250,700,1050,850,,900	
+I	Idols	primate-idol	Primate Idol	0.0005876	0.0002938	-33.33	,,,,,0,-33.33	
+I	Idols	rabbit-idol	Rabbit Idol	4	2.67	0	0,-38.75,-25,-27.08,-15,0,0	
+I	Runes	aldurs-legacy	Aldur's Legacy	3599	1800	36.49	0,22.08,36.62,28.24,24.94,10.18,36.49	
+I	Runes	ancient-rune-of-splinters	Ancient Rune of Splinters	12	6	100	16.67,16.67,16.67,16.67,25.93,166.7,100	
+I	Runes	astrids-creativity	Astrid's Creativity	32.6	27.17	5.88	14.19,16.29,20.17,4.02,13.62,14.44,5.88	
 I	Runes	breath-of-aldur	Breath of Aldur	5	0.8333	-9.09	0,9.09,27.27,27.27,27.27,,-9.09	
+I	Runes	cadigans-epiphany	Cadigan's Epiphany	42.5	14.17	32.81	-48.47,-39.45,-16.67,-22.57,-27.08,-33.68,32.81	
+I	Runes	greater-adept-rune	Greater Adept Rune	0.25	0.1667	75	0,0,11.11,16.67,,75,75	
 I	Runes	greater-desert-rune	Greater Desert Rune	0.1667	0.6667	0	0,0,0,0,0,0,0	
-I	Runes	countess-seskes-rune-of-archery	Countess Seske's Rune of Archery	9	7.5	80	0,20,38,113.3,83.33,78.75,80	
-I	Runes	craiceanns-rune-of-recovery	Craiceann's Rune of Recovery	3	0.5	0	0,-11.11,0,0,-33.33,0,0	
-I	Runes	fenumus-rune-of-agony	Fenumus' Rune of Agony	2	0.3333	-27.27	-9.09,-1.52,-27.27,-31.82,-27.27,-40.4,-27.27	
-I	Runes	fenumus-rune-of-draining	Fenumus' Rune of Draining	0.5	0.1667	-50	0,200,,,-50,-50,-50	
-I	Runes	fenumus-rune-of-spinning	Fenumus' Rune of Spinning	2	1	-33.33	0,44.44,-50,-33.33,-33.33,-38.89,-33.33	
-I	Runes	greater-adept-rune	Greater Adept Rune	0.25	0.1667	75	0,0,8.33,16.67,,75,75	
-I	Runes	greater-resolve-rune	Greater Resolve Rune	0.5	0.5	100	,33.33,166.7,80,100,100,100	
-I	Runes	greater-robust-rune	Greater Robust Rune	1	0.6667	0	0,-25,0,0,0,0,0	
+I	Runes	countess-seskes-rune-of-archery	Countess Seske's Rune of Archery	10	8.33	100	0,20,36.67,118,91.67,81.11,100	
+I	Runes	craiceanns-rune-of-recovery	Craiceann's Rune of Recovery	3	0.5	0	0,-22.22,0,0,-33.33,0,0	
+I	Runes	fenumus-rune-of-agony	Fenumus' Rune of Agony	2	0.3333	-33.33	-16.67,-11.11,-25,-36.11,-33.33,-44.44,-33.33	
+I	Runes	fenumus-rune-of-spinning	Fenumus' Rune of Spinning	2	1	-33.33	0,66.67,-50,-33.33,-33.33,-38.89,-33.33	
+I	Runes	greater-resolve-rune	Greater Resolve Rune	0.5	0.3333	100	,33.33,166.7,80,100,100,100	
+I	Runes	greater-robust-rune	Greater Robust Rune	1	0.3333	0	0,-16.67,0,0,0,0,0	
 I	Runes	greater-rune-of-nobility	Greater Rune of Nobility	4	0.6667	100	0,50,,,,,100	
 I	Runes	greater-stone-rune	Greater Stone Rune	0.07692	0.1667	0	,,,,,,0	
-I	Runes	masterwork-rune	Masterwork Rune	34.3	211.5	252.3	-15.67,19.76,107.8,201.6,149.7,200.1,252.3	
-I	Runes	perfect-body-rune	Perfect Body Rune	199	33.17	306.1	1.7,2.04,47.28,281,256.1,126,306.1	
+I	Runes	masterwork-rune	Masterwork Rune	31.95	117.2	211.4	-19.04,26.44,93.78,189.2,139,200.1,211.4	
+I	Runes	perfect-body-rune	Perfect Body Rune	199	33.17	300.7	0,0.67,45.3,272.5,251.3,123,300.7	
 I	Runes	perfect-charging-rune	Perfect Charging Rune	100	16.67	100	0,0,,,,,100	
 I	Runes	perfect-glacial-rune	Perfect Glacial Rune	150	100	-25	-25,,0,16.67,-25.12,-25,-25	
-I	Runes	rune-of-acrobatics	Rune of Liberation	20	10	17.65	,0,80.39,,,341.2,17.65	
-I	Runes	rune-of-the-blossom	Rune of the Blossom	20	3.33	122.2	-3.7,75.93,11.11,177.8,,,122.2	
-I	Runes	saqawals-rune-of-the-sky	Saqawal's Rune of the Sky	4.75	3.17	-5	-2,-2.22,-2.22,0,-1.33,0,-5	
-I	Runes	serles-triumph	Serle's Triumph	75	25	74.42	68.6,60.47,63.18,43.02,33.91,73.98,74.42	
-I	Runes	thane-grannells-rune-of-mastery	Thane Grannell's Rune of Mastery	7	2.33	-12.5	,0,,-12.5,-12.5,,-12.5	
-I	Runes	thane-lelds-rune-of-spring	Thane Leld's Rune of Spring	3	0.5	500	0,0,50,,500,900,500	
+I	Runes	rune-of-acrobatics	Rune of Liberation	20	6.67	17.65	,0,64.71,,,341.2,17.65	
+I	Runes	rune-of-the-blossom	Rune of the Blossom	20	6.67	122.2	-5.56,151.8,11.11,177.8,,177.8,122.2	
+I	Runes	saqawals-rune-of-the-sky	Saqawal's Rune of the Sky	4.5	1.5	-6.9	3.45,-3.45,0.86,3.45,2.71,3.45,-6.9	
+I	Runes	serles-triumph	Serle's Triumph	75	25	74.42	68.6,60.47,63.18,36.43,29.07,73.69,74.42	
+I	Runes	thane-grannells-rune-of-mastery	Thane Grannell's Rune of Mastery	7	3.5	-12.5	,0,,-12.5,-12.5,,-12.5	
 I	Runes	the-greatwolfs-rune-of-willpower	The Greatwolf's Rune of Willpower	5	0.8333	-28.57	0,0,-85.71,35.71,-28.57,-28.57,-28.57	
 I	Runes	thruds-might	Thrud's Might	4.5	1.5	-40	0,,6.67,6.67,6.67,6.67,-40	
-I	Runes	uhtreds-sidereus	Uhtred's Sidereus	5	0.8333	0	0,0,-4,0,0,0,0	
-I	Runes	warding-rune-of-equinox	Warding Rune of Equinox	20	6.67	53.85	48.72,,53.85,53.85,53.85,,53.85	
-I	Runes	warding-rune-of-heart	Warding Rune of Heart	1	0.1667	-95.65	0,-13.04,0,0,0,0,-95.65	
-I	Runes	emergent-protection	Emergent Protection	200	33.33	1900	578.2,100,,,5000,,1900	
-I	Runes	iron-rune	Iron Rune	0.001631	0.0002718	-78.38	,0,,,-56.76,-86.49,-78.38	
-I	Runes	farruls-rune-of-the-hunt	Farrul's Rune of the Hunt	1	0.3333	0	0,0,0,0,0,0,0	
-I	Runes	greater-body-rune	Greater Body Rune	1	0.1667	16.2	0,,,,115.8,132.4,16.2	
-I	Runes	greater-glacial-rune	Greater Glacial Rune	0.002718	0.005437	-59.74	0,8.7,-3.37,-11.23,-36.59,-15.45,-59.74	
-I	Runes	greater-iron-rune	Greater Iron Rune	0.2066	4.17	49.79	-51.01,3.57,3.57,33.19,45,45,49.79	
-I	Runes	greater-mind-rune	Greater Mind Rune	0.008155	0.001359	-15.49	1.41,1.41,1.41,1.41,,,-15.49	
-I	Runes	greater-rebirth-rune	Greater Rebirth Rune	2	0.6667	1300	-6.67,250,2000,,,950,1300	
-I	Runes	greater-rune-of-alacrity	Greater Rune of Alacrity	43	21.5	87.5	28.11,70.06,76.05,84.11,83.14,86.41,87.5	
-I	Runes	greater-rune-of-tithing	Greater Rune of Tithing	5	1.67	-68.5	0,-81.1,,466.9,435.4,,-68.5	
-I	Runes	greater-storm-rune	Greater Storm Rune	0.001631	0.002718	-75	1.69,25,,-87.5,-87.5,-87.5,-75	
-I	Runes	greater-ward-rune	Greater Ward Rune	8	2.67	0	-25,0,,,,-9.38,0	
-I	Runes	hedgewitch-assandras-rune-of-wisdom	Hedgewitch Assandra's Rune of Wisdom	1	1.5	0	0,0,0,0,0,0,0	
+I	Runes	warding-rune-of-heart	Warding Rune of Heart	25	4.17	8.7	-6.52,,0,0,0,0,8.7	
+I	Runes	emergent-protection	Emergent Protection	200	33.33	194.9	0,-70.51,,-70.51,1375,,194.9	
+I	Runes	iron-rune	Iron Rune	0.001763	0.0002938	-78.38	,0,,,-56.76,-87.99,-78.38	
+I	Runes	kolrs-hunt	Kolr's Hunt	0.0008815	0.0001469	0	,,,,,,0	
+I	Runes	farruls-rune-of-the-hunt	Farrul's Rune of the Hunt	1	0.1667	0	0,0,0,0,0,0,0	
+I	Runes	greater-body-rune	Greater Body Rune	1	0.1667	-18.34	0,,,,47.45,63.33,-18.34	
+I	Runes	greater-glacial-rune	Greater Glacial Rune	0.002404	0.004407	-69.7	-8.64,0,-11.11,-6.57,-41.67,-13.89,-69.7	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.2	3.83	55.9	-92.1,11.36,17.39,43.39,55.9,55.9,55.9	
+I	Runes	greater-mind-rune	Greater Mind Rune	0.008815	0.001469	-13.04	4.35,4.35,4.35,4.35,,,-13.04	
+I	Runes	greater-rune-of-alacrity	Greater Rune of Alacrity	43	21.5	73.15	-6.71,56.6,69.13,69.8,69.8,73.15,73.15	
+I	Runes	greater-rune-of-tithing	Greater Rune of Tithing	5	0.8333	-73.68	-24.67,-84.21,,373.7,347.4,-73.68,-73.68	
+I	Runes	greater-storm-rune	Greater Storm Rune	0.001763	0.002938	-75.21	9.02,23.93,,-87.61,-87.61,-87.61,-75.21	
+I	Runes	hedgewitch-assandras-rune-of-wisdom	Hedgewitch Assandra's Rune of Wisdom	1	1.17	0	0,0,0,0,0,0,0	
 I	Runes	katlas-gloom	Katla's Gloom	40	6.67	-10.11	0,-21.35,,,-32.58,-26.97,-10.11	
-I	Runes	lesser-iron-rune	Lesser Iron Rune	0.001631	0.0002718	0	0,,,,,0,0	
-I	Runes	mind-rune	Mind Rune	0.01755	0.05851	0	,,,,,,0	
-I	Runes	perfect-iron-rune	Perfect Iron Rune	107.1	125	-46.43	-45.29,-6.09,-52.3,-71.4,-62.52,-53.36,-46.43	
+I	Runes	lesser-iron-rune	Lesser Iron Rune	0.001763	0.0002938	0	0,,,,,0,0	
+I	Runes	mind-rune	Mind Rune	0.01816	0.03026	0	,,,,,,0	
+I	Runes	perfect-iron-rune	Perfect Iron Rune	99.33	99.33	-45.62	-53.06,9.95,-47.77,-61.81,-56.34,-42.75,-45.62	
+I	Runes	perfect-robust-rune	Perfect Robust Rune	300	250	20	,0,,,20,,20	
 I	Runes	rune-of-culmination	Rune of Culmination	50	8.33	3233	0,,166.7,966.7,,3233,3233	
-I	Runes	rune-of-foundations	Rune of Foundations	10	1.67	900	888.9,1600,1633,,,1817,900	
-I	Runes	rune-of-renown	Rune of Renown	4.5	1.5	-10	40,80,80,,66.67,26.67,-10	
-I	Runes	rune-of-the-prism	Rune of the Prism	5	3.33	-35.48	-2.69,-87.1,16.13,-29.03,-29.03,-87.1,-35.48	
-I	Runes	stone-rune	Stone Rune	8.155e-05	0.0001359	0	,,,,,,0	
-I	Runes	passion-of-aldur	Passion of Aldur	8	1.33	700	83.33,333.3,300,350,400,550,700	
-I	Runes	perfect-desert-rune	Perfect Desert Rune	250	41.67	150	0,8.33,20,-4.75,-80,35,150	
-I	Ritual	omen-of-sinistral-necromancy	Omen of Sinistral Necromancy	0.7022	0.5851	-11.11	3.7,10.37,,11.11,11.11,-11.11,-11.11	
-I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	2.4	84.33	296	48.36,135.3,121.8,124.8,174,213.6,296	
-I	Ritual	omen-of-chance	Omen of Chance	177.4	207	103.9	-1.13,-0.13,-1.35,3.9,31.57,301.9,103.9	
-I	Ritual	omen-of-chaotic-quantity	Omen of Chaotic Quantity	1.92	20.5	284.4	0,100,79.87,468,325.7,299,284.4	
-I	Ritual	omen-of-dextral-annulment	Omen of Dextral Annulment	94.9	316.3	-6.96	-12.1,-1.55,-3.47,2.31,-6.56,-0.1,-6.96	
-I	Ritual	omen-of-dextral-crystallisation	Omen of Dextral Crystallisation	4	8	124	-30.9,-56.01,-3.02,-32.1,-48.2,3.58,124	
-I	Ritual	omen-of-dextral-erasure	Omen of Dextral Erasure	110	36.67	49.46	11,33.49,48.57,37.71,29.57,63.67,49.46	
-I	Ritual	omen-of-light	Omen of Light	72.46	1570	-3.88	-14.86,-4.08,-6.87,-2.29,-8.94,-7.95,-3.88	
-I	Ritual	omen-of-sinistral-annulment	Omen of Sinistral Annulment	169.2	846	5.09	4.18,2.81,7.57,-4.47,-18.03,-9.27,5.09	
-I	Ritual	omen-of-sinistral-crystallisation	Omen of Sinistral Crystallisation	2.53	6.33	26.67	-12.25,8.77,-8.31,-1.12,-13.33,-15.52,26.67	
-I	Ritual	omen-of-sinistral-exaltation	Omen of Sinistral Exaltation	2.86	10.5	164.3	98.29,158.5,-58.06,18.2,158.5,155.4,164.3	
-I	Ritual	omen-of-amelioration	Omen of Amelioration	0.3625	4.83	58.18	31.08,33.59,27.27,-3.48,28.09,45.45,58.18	
-I	Ritual	omen-of-bartering	Omen of Bartering	0.8175	18.67	63.5	-18.6,17.32,36.56,145.3,49.02,53.54,63.5	
-I	Ritual	omen-of-catalysing-exaltation	Omen of Catalysing Exaltation	1.18	10.83	41.82	0,68,27.44,56,14.42,32.59,41.82	
-I	Ritual	omen-of-chaotic-effectiveness	Omen of Chaotic Effectiveness	15	20	2150	0,242.2,171.5,427.4,498,665,2150	
-I	Ritual	omen-of-chaotic-monsters	Omen of Chaotic Monsters	0.4375	2.33	75	51.4,60.49,41.22,35.94,100,77.21,75	
-I	Ritual	omen-of-chaotic-rarity	Omen of Chaotic Rarity	1.06	12.5	44.05	0,94.31,61.33,127.3,172.7,139.5,44.05	
-I	Ritual	omen-of-dextral-exaltation	Omen of Dextral Exaltation	0.6667	5	-16.44	0,16.43,1.01,-32.72,-7.76,-16.44,-16.44	
-I	Ritual	omen-of-putrefaction	Omen of Putrefaction	0.008155	0.004077	36.87	,,0,23.18,23.18,23.18,36.87	
-I	Ritual	omen-of-resurgence	Omen of Resurgence	0.01631	0.05437	-92.96	-35.08,0.04,0.28,,-98.24,,-92.96	
-I	Ritual	omen-of-sanctification	Omen of Sanctification	11	31.17	57.14	29.76,22.5,30.12,11.43,49.29,35.71,57.14	
-I	Ritual	omen-of-sinistral-erasure	Omen of Sinistral Erasure	186	465	-12.42	-14.24,-10.85,-0.99,-17.08,-26.01,-9.66,-12.42	
-I	Ritual	omen-of-the-ancients	Omen of the Ancients	2.38	17.83	613.3	0,36.77,88.82,58.7,300,280.6,613.3	
-I	Ritual	omen-of-the-blessed	Omen of the Blessed	10.07	25.17	106.9	-36.02,-21.92,-11.1,-38.19,-4.03,51.38,106.9	
-I	Ritual	omen-of-whittling	Omen of Whittling	126.6	2744	-1	-16.01,-5.42,-9.65,-6.4,-10.22,-4,-1	
-I	Ritual	uhtreds-saga	Uhtred's Saga	5.67	8.5	-5.56	-4,33.33,37.5,21.53,-1.54,21.3,-5.56	
-I	Ritual	voranas-saga	Vorana's Saga	2	0.3333	-50	0,-25,0,-75,-12.5,,-50	
-I	Ritual	medveds-saga	Medved's Saga	2	0.3333	100	0,0,0,0,6.25,525,100	
-I	Expedition	blazing-flux	Blazing Flux	17.5	5.83	346.1	17.89,60.22,103.9,210.1,154.9,-4.41,346.1	
-I	Expedition	chilling-flux	Chilling Flux	3	0.5	0	-8.33,0,-2.02,15.28,3.7,0,0	
-I	Expedition	perfect-flux	Perfect Flux	822.9	960	28.57	-4.52,-9.29,18.75,13.48,31.59,19.76,28.57	
-I	Expedition	void-flux	Void Flux	10	8.33	233.3	20.83,33.33,33.33,26.54,170,217.6,233.3	
-I	Expedition	expedition-logbook	Expedition Logbook	7.75	62	474.9	170.5,440.6,485.2,399.5,422.2,359.9,474.9	
-I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	5	4.17	25	-17,-13.89,-16.67,-27.08,-13.39,121.3,25	
-I	Delirium	diluted-liquid-guilt	Diluted Liquid Guilt	0.0008155	0.0001359	3.12	0,3.12,,3.12,3.12,3.12,3.12	
+I	Runes	rune-of-foundations	Rune of Foundations	10	1.67	900	1067,1600,1633,,,1783,900	
+I	Runes	rune-of-renown	Rune of Renown	4.5	1.5	-10	20,80,80,,66.67,0,-10	
+I	Runes	rune-of-the-prism	Rune of the Prism	4	2	-48.39	-16.13,-87.1,16.13,-9.68,-87.1,,-48.39	
+I	Runes	fenumus-rune-of-draining	Fenumus' Rune of Draining	0.5	0.1667	-50	0,200,,,-50,-50,-50	
+I	Runes	thane-lelds-rune-of-spring	Thane Leld's Rune of Spring	3	0.5	500	0,0,50,,500,900,500	
+I	Runes	warding-rune-of-equinox	Warding Rune of Equinox	20	6.67	37.93	32.18,,37.93,37.93,37.93,,37.93	
+I	Runes	greater-ward-rune	Greater Ward Rune	8	2.67	0	-25,0,,,,-9.38,0	
+I	Runes	stone-rune	Stone Rune	8.815e-05	0.0001469	0	,,,,,,0	
+I	Ritual	omen-of-light	Omen of Light	70.89	1347	3.56	-5.36,6.73,2.26,7.75,-0.9,0.12,3.56	
+I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	1.54	33.67	141.1	35.02,129.5,101,127.2,164.5,215.2,141.1	
+I	Ritual	omen-of-chance	Omen of Chance	168	112	93.1	-1.94,0.27,-0.1,-2.54,34.73,186.7,93.1	
+I	Ritual	omen-of-chaotic-quantity	Omen of Chaotic Quantity	1.8	15	260	0,100,60.48,441,436.6,330.3,260	
+I	Ritual	omen-of-dextral-annulment	Omen of Dextral Annulment	98.87	379	7.23	-0.42,9.71,0.59,7.45,2.46,10.04,7.23	
+I	Ritual	omen-of-dextral-crystallisation	Omen of Dextral Crystallisation	3.95	13.83	185.9	-32.26,-10.28,2.59,-16.53,0.32,18.78,185.9	
+I	Ritual	omen-of-dextral-erasure	Omen of Dextral Erasure	110	36.67	33.68	2.96,32.92,28.95,25.23,19.89,56.16,33.68	
+I	Ritual	omen-of-secret-compartments	Omen of Secret Compartments	2	0.3333	-48.94	0,-48.94,18.09,-48.94,-48.94,-48.94,-48.94	
+I	Ritual	omen-of-sinistral-annulment	Omen of Sinistral Annulment	165.5	551.7	1.38	2.82,1.2,5.27,-2.51,-12.33,-9.19,1.38	
+I	Ritual	omen-of-sinistral-crystallisation	Omen of Sinistral Crystallisation	2.67	1.33	33.33	-15.31,6.84,-15.43,-5.44,-2.5,-14.25,33.33	
+I	Ritual	omen-of-sinistral-exaltation	Omen of Sinistral Exaltation	3	6	1700	1011,1580,214,703.1,1522,1560,1700	
+I	Ritual	omen-of-amelioration	Omen of Amelioration	0.3869	8.83	16.06	-14.87,-10.27,-14.19,-32.77,0,-13.7,16.06	
+I	Ritual	omen-of-bartering	Omen of Bartering	0.8284	18.5	65.67	-20.04,-0.91,106.9,102.5,53.23,73.55,65.67	
+I	Ritual	omen-of-catalysing-exaltation	Omen of Catalysing Exaltation	1.36	15.67	63.48	0,68,23.85,56,14.36,31.67,63.48	
+I	Ritual	omen-of-chaotic-effectiveness	Omen of Chaotic Effectiveness	15	20	2798	0,242.5,396.8,381.2,686.6,1021,2798	
+I	Ritual	omen-of-chaotic-monsters	Omen of Chaotic Monsters	0.4091	1.5	8.08	0,10.73,-6.72,-10.21,32.1,19.23,8.08	
+I	Ritual	omen-of-chaotic-rarity	Omen of Chaotic Rarity	0.9016	9.17	22.95	0,94.31,72.95,168.3,172.7,118.8,22.95	
+I	Ritual	omen-of-dextral-exaltation	Omen of Dextral Exaltation	0.6667	5	-33.33	-16.5,-22.98,-16.3,-53.71,-18.09,-33.33,-33.33	
+I	Ritual	omen-of-gambling	Omen of Gambling	8.815e-05	0.0001469	0	,,,4900,,,0	
+I	Ritual	omen-of-putrefaction	Omen of Putrefaction	0.008815	0.01322	81.82	,0,39.82,63.64,63.64,63.64,81.82	
+I	Ritual	omen-of-resurgence	Omen of Resurgence	0.2	0.8333	20	20,20,-25.31,1.47,26,31.51,20	
+I	Ritual	omen-of-sanctification	Omen of Sanctification	11	29.33	26.92	0,-0.64,19.23,-5.29,20.96,14.33,26.92	
+I	Ritual	omen-of-sinistral-erasure	Omen of Sinistral Erasure	186.6	497.5	-13.12	-14.57,-7.59,-4.55,-20.38,-30.12,-10.86,-13.12	
+I	Ritual	omen-of-the-ancients	Omen of the Ancients	2.38	17.83	613.3	2.58,50,104.3,94.02,445.4,242.2,613.3	
+I	Ritual	omen-of-the-blessed	Omen of the Blessed	11.72	35.17	214.8	-24.87,7.07,4.44,-15,-4.42,90.26,214.8	
+I	Ritual	omen-of-whittling	Omen of Whittling	124.3	2776	23.06	12.63,23.09,10.72,15.55,15.32,21.35,23.06	
+I	Ritual	uhtreds-saga	Uhtred's Saga	4	2.67	-38.46	10.45,23.08,49.68,18.12,-11.21,-9.62,-38.46	
+I	Ritual	voranas-saga	Vorana's Saga	2	0.3333	-50	0,-25,0,-75,-4.17,,-50	
+I	Ritual	omen-of-sinistral-necromancy	Omen of Sinistral Necromancy	0.7263	0.6052	-15.79	-5.26,3.64,5.26,5.26,5.26,-15.79,-15.79	
+I	Expedition	blazing-flux	Blazing Flux	18	3	319	4.74,46.31,86.21,225.9,179.3,-18.53,319	
+I	Expedition	chilling-flux	Chilling Flux	2.5	0.8333	-16.67	-11.11,0,-2.02,11.11,5.56,0,-16.67	
+I	Expedition	crackling-flux	Crackling Flux	2.83	2.83	-4.1	1.54,-32.31,-9.74,1.54,1.54,-32.31,-4.1	
+I	Expedition	perfect-flux	Perfect Flux	634.6	1481	1.87	-10.72,-4.96,12.35,28.41,29.52,33.3,1.87	
+I	Expedition	void-flux	Void Flux	10	3.33	233.3	29.17,33.33,33.33,55.9,205.6,213.3,233.3	
+I	Expedition	expedition-logbook	Expedition Logbook	8.58	54.33	537.1	178,403.9,514.3,660.6,358.3,371.4,537.1	
+I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	5	2.5	25	-16.67,-16.67,-18.75,-29.17,19.64,117.9,25	
 I	Delirium	ancient-concentrated-liquid-suffering	Ancient Concentrated Liquid Suffering	2.25	1.5	125	0,,,100,,100,125	
-I	Delirium	concentrated-liquid-isolation	Concentrated Liquid Isolation	5	10	-9.91	39.64,30.99,33.56,-10.87,-18.83,-11.04,-9.91	
-I	Delirium	concentrated-liquid-suffering	Concentrated Liquid Suffering	1.5	2	-12.5	-10.01,-26.3,-41.67,-41.67,-25.46,-10.54,-12.5	
-I	Delirium	liquid-despair	Liquid Despair	9	1.5	6200	0,0.52,2038,10400,8650,6900,6200	
-I	Delirium	potent-liquid-ferocity	Potent Liquid Ferocity	91.3	152.2	146.8	1.62,-0.93,113.7,122.2,113.1,96.18,146.8	
-I	Delirium	diluted-liquid-ire	Diluted Liquid Ire	0.0001359	0.0001359	16.67	,,0,5,200,0,16.67	
-I	Delirium	liquid-disgust	Liquid Disgust	3.16	0.5266	0	,,,,0,0,0	
-I	Delirium	potent-liquid-contempt	Potent Liquid Contempt	3.82	7	-33.66	-3.16,2.38,2.08,16.91,14.35,-11.61,-33.66	
-I	Delirium	potent-liquid-melancholy	Potent Liquid Melancholy	1	0.8333	0	0,0,0,0,0,0,0	
-I	Delirium	liquid-envy	Liquid Envy	0.08155	0.01359	257.1	0,0,0,66.07,-96.43,257.1,257.1	
+I	Delirium	concentrated-liquid-isolation	Concentrated Liquid Isolation	5	15	-18.37	25.71,15.72,20.68,-15.02,-25.22,-19.11,-18.37	
+I	Delirium	liquid-despair	Liquid Despair	10	3.33	6900	0,0.8,540.6,10400,6900,6900,6900	
+I	Delirium	liquid-envy	Liquid Envy	0.25	0.1667	175	0,,0,,0,,175	
+I	Delirium	liquid-paranoia	Liquid Paranoia	1	0.1667	0	,,,,,,0	
+I	Delirium	potent-liquid-ferocity	Potent Liquid Ferocity	70.16	222.2	130.4	19.32,25.79,154.6,165.2,159.9,201.9,130.4	
+I	Delirium	potent-liquid-contempt	Potent Liquid Contempt	6	3	71.43	75.99,70.29,42.86,94.78,90.69,46.43,71.43	
+I	Delirium	potent-liquid-melancholy	Potent Liquid Melancholy	1	0.6667	0	0,0,0,0,0,0,0	
+I	Delirium	diluted-liquid-guilt	Diluted Liquid Guilt	0.0008815	0.0001469	4.76	0,4.76,,4.76,4.76,4.76,4.76	
+I	Delirium	concentrated-liquid-suffering	Concentrated Liquid Suffering	1.5	0.5	-25	-21.16,-37.5,-50,-50,-36.11,-21.11,-25	
+I	Delirium	diluted-liquid-ire	Diluted Liquid Ire	0.0001469	0.0001469	16.67	,,0,3.85,200,0,16.67	
+I	Delirium	liquid-disgust	Liquid Disgust	3.27	0.5447	0	,,,,0,0,0	
+I	Breach	breachstone	Breachstone	0.0008815	0.0008815	-50	0,,-32.61,-50,,,-50	
+I	Breach	flesh-catalyst	Flesh Catalyst	0.001816	0.121	0	0,0,0,0,0,,0	
+I	Breach	chayulas-catalyst	Chayula's Catalyst	0.5	1.33	-50	-47.5,-28.15,0,-77.29,-72.42,-63.17,-50	
+I	Breach	eshs-catalyst	Esh's Catalyst	1	0.1667	50	-25,-49.24,-50,-48.43,22.22,43.06,50	
+I	Breach	refined-carapace-catalyst	Refined Carapace Catalyst	3.4	14.17	-69.64	-24.6,-10.71,-69.99,3.22,-68.75,-61.53,-69.64	
+I	Breach	sibilant-catalyst	Sibilant Catalyst	1.97	88.83	686.7	292.3,-3.57,197.8,620.1,694.7,333.3,686.7	
+I	Breach	xophs-catalyst	Xoph's Catalyst	0.3333	3	133.3	0,-68.18,-6.68,123.2,34.17,40,133.3	
+I	Breach	carapace-catalyst	Carapace Catalyst	0.0008962	0.008962	103.3	,100,,,33.33,33.33,103.3	
+I	Breach	necrotic-catalyst	Necrotic Catalyst	3.98	112.8	454.1	,-65.22,139.6,310,294.2,244.5,454.1	
+I	Breach	neural-catalyst	Neural Catalyst	0.01816	0.09078	0	,,,,,0,0	
+I	Breach	refined-eshs-catalyst	Refined Esh's Catalyst	40.91	75	3991	,1970,765.4,4375,,4914,3991	
+I	Breach	refined-reaver-catalyst	Refined Reaver Catalyst	63.33	475	-35.15	21.1,-1.45,-7.54,-32.08,-13.49,-6.1,-35.15	
+I	Breach	refined-sibilant-catalyst	Refined Sibilant Catalyst	103.3	620	21.57	0.88,53.14,14.74,56.47,54.89,32.94,21.57	
+I	Breach	tuls-catalyst	Tul's Catalyst	0.001763	0.0005876	-42.86	-42.86,,,,,-42.86,-42.86	
 I	Breach	breach-splinter	Breach Splinter	0.004808	0.1667	44.23	10.38,41.51,25.55,41.51,,42.87,44.23	
-I	Breach	breachstone	Breachstone	4	10	60	60,60,29.69,40,45.71,60,60	
-I	Breach	flesh-catalyst	Flesh Catalyst	0.001755	0.117	0	0,,0,0,0,,0	
-I	Breach	chayulas-catalyst	Chayula's Catalyst	0.3636	2	-63.64	-47.5,-18.1,0,-74.76,-75.74,-61.67,-63.64	
-I	Breach	carapace-catalyst	Carapace Catalyst	0.04762	0.3333	42.86	0,-43.75,0,0,10,50,42.86	
-I	Breach	reaver-catalyst	Reaver Catalyst	4.39	16.83	778.3	230.1,351.1,549.5,252,479.2,482.4,778.3	
-I	Breach	refined-carapace-catalyst	Refined Carapace Catalyst	3.4	14.17	-70.82	-16.43,-44.22,-70.39,-24.56,,-70.32,-70.82	
-I	Breach	sibilant-catalyst	Sibilant Catalyst	1.97	88.83	505.2	153.4,-25.08,84.62,433.4,511.3,264.7,505.2	
-I	Breach	xophs-catalyst	Xoph's Catalyst	0.3333	5	156.4	9.89,-65.03,-14.31,144.4,50.64,53.85,156.4	
-I	Breach	necrotic-catalyst	Necrotic Catalyst	4.19	132.8	571.2	,-60,175.6,364.6,359.9,400,571.2	
-I	Breach	neural-catalyst	Neural Catalyst	0.01755	0.08777	-97.8	,,,,,-97.8,-97.8	
-I	Breach	refined-eshs-catalyst	Refined Esh's Catalyst	40.91	75	3991	,1333,1108,3050,,9427,3991	
-I	Breach	refined-reaver-catalyst	Refined Reaver Catalyst	76.67	76.67	0.44	47.51,30.04,18.93,-13.1,10.8,23.84,0.44	
-I	Breach	refined-sibilant-catalyst	Refined Sibilant Catalyst	131.6	680	54.84	,35.24,23.57,31.18,49.1,57.39,54.84	
-I	Verisium	verisium	Verisium	0.002086	40	649.2	-3.12,46.14,42.28,288.6,422,854.6,649.2	
-I	Verisium	sovereign-alloy	Sovereign Alloy	2	0.3333	14.29	14.29,14.29,14.29,14.29,12.17,14.29,14.29	
-I	Verisium	transcendent-alloy	Transcendent Alloy	25.5	8.5	27.5	-2.92,-3.33,3.83,30,30,0,27.5	
-I	Verisium	swift-alloy	Swift Alloy	0.05708	0.009514	-30	,0,-95,-95,-47.5,,-30	
-I	Verisium	exceptional-verisium	Exceptional Verisium	0.448	9.33	124	6.25,25,58.33,-50,-33.33,-13.54,124	
-I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	0.08155	0.01359	9900	0,0,7400,-45,200,5050,9900	
+I	Verisium	expansive-alloy	Expansive Alloy	1	0.1667	0	0,50,,,,-40,0	
+I	Verisium	verisium	Verisium	0.002042	30.67	472.2	-19.34,12.18,23.49,212.2,309.3,627.2,472.2	
+I	Verisium	runic-alloy	Runic Alloy	0.1	0.1667	-90	,,,,50,,-90	
+I	Verisium	sovereign-alloy	Sovereign Alloy	2	0.3333	0	0,0,0,0,-2.78,0,0	
+I	Verisium	transcendent-alloy	Transcendent Alloy	26	4.33	30	-3.33,-3.12,-17.75,30,30,0,30	
+I	Verisium	swift-alloy	Swift Alloy	0.0617	0.01028	-30	,0,-95,-95,-47.5,,-30	
+I	Verisium	exceptional-verisium	Exceptional Verisium	0.4783	9.17	139.1	8.33,25,52.78,-50,-25,-17.53,139.1	
 I	Verisium	mystic-alloy	Mystic Alloy	3.5	1.17	75	0,33.33,50,,,50,75	
 I	Verisium	olroths-crest-of-the-sun	Olroth's Crest of the Sun	10	6.67	42.86	14.29,33.33,35.71,28.57,38.1,,42.86	
 I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	0.08108	0.5	-59.46	,-14.63,25,-68.75,-64.46,-75,-59.46	
-I	Verisium	celestial-alloy	Celestial Alloy	9	1.5	-87.14	-25.92,13.57,14.22,-57.86,-86.55,-57.14,-87.14	
