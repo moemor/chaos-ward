@@ -1,32 +1,30 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-20T08:15Z	divine	23.1	5.2
-I	Currency	alch	Orb of Alchemy	0.01299	0.02165	-80.8	,0,28,-30.67,28,-85.78,-80.8	
-I	Currency	exalted	Exalted Orb	0.04329	1.67	-20.63	,,0,-28.72,-24.02,-12.64,-20.63	
+H	Standard	2026-12-20T09:11Z	divine	23.1	5.2
+I	Currency	alch	Orb of Alchemy	0.01804	0.07215	-73.33	,0,28,-89.33,28,-85.78,-73.33	
+I	Currency	exalted	Exalted Orb	0.04329	1.67	-14.78	,,0,-21.6,-19.95,-17.74,-14.78	
 I	Currency	artificers	Artificer's Orb	0.1923	0.1603	86.67	,,,,,0,86.67	
-I	Currency	chaos	Chaos Orb	0.1923	0.8333	11.13	,,,,,,11.13	
-I	Currency	divine	Divine Orb	1	1.67	17.46	,,0,30.8,23.82,8.31,17.46	
-I	Currency	annul	Orb of Annulment	1	1.67	0	,,,,,,0	
-I	Currency	chance	Orb of Chance	0.0974	0.06494	-85	,0,-63.33,,,-75.15,-85	
-I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	9	1.5	0	,,,,,,0	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.04329	0.01443	0	,,0,-33.33,-35.54,-20.87,0	
-I	Currency	regal	Regal Orb	0.01082	0.01443	-62.5	0,,-25,-40.91,-53.33,-61.01,-62.5	
-I	Currency	scrap	Armourer's Scrap	0.01318	0.05051	-23.91	,,0,,75,-27.16,-23.91	
-I	Currency	gcp	Gemcutter's Prism	0.3463	0.05772	140	,0,-10,-47.12,-47.5,-70,140	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.1299	0.06494	-40	0,-40,-7.5,-30,20,-22.22,-40	
-I	Currency	vaal	Vaal Orb	0.01603	0.07215	-62.96	,,,0,0,-44.44,-62.96	
+I	Currency	chaos	Chaos Orb	0.1923	0.8333	0.96	,,,,,0,0.96	
+I	Currency	divine	Divine Orb	1	1.67	11.31	,,0,21.32,18.57,16.2,11.31	
+I	Currency	annul	Orb of Annulment	0.7778	1.17	-51.16	,,,,,,-51.16	
+I	Currency	chance	Orb of Chance	0.0974	0.06494	-85	0,,-63.33,,-60,-72,-85	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	9	1.5	0	,,,,,0,0	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.04329	0.01443	-7.69	,,0,-14.83,-42.36,-31.72,-7.69	
+I	Currency	regal	Regal Orb	0.01082	0.01443	-62.5	0,,-4,-40.91,-52.27,-57.98,-62.5	
+I	Currency	scrap	Armourer's Scrap	0.01443	0.05772	-16.67	,,0,,45.51,-37.5,-16.67	
+I	Currency	gcp	Gemcutter's Prism	0.1948	0.06494	35	,0,-7.14,-47,-52.5,-70,35	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.1299	0.06494	-18.18	0,,16.67,36.36,63.64,-3.03,-18.18	
+I	Currency	vaal	Vaal Orb	0.01701	0.07937	-60.71	,,,0,0,-33.33,-60.71	
 I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.08658	0.01443	33.33	,,,0,233.3,166.7,33.33	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.06494	0.02165	50	,0,-33.33,0,0,100,50	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.07215	0.03608	66.67	,0,-25,0,20,100,66.67	
 I	Abyss	gnawed-rib	Gnawed Rib	0.08658	0.02886	100	,,,0,,100,100	
+I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	0.08658	0.01443	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.04329	0.007215	0	,,,,0,0,0	
 I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.06494	0.02165	-70	,,,0,-40,-80,-70	
-I	UncutGems	uncut-skill-gem-10	Uncut Skill Gem (Level 10)	0.02165	0.01443	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-11	Uncut Skill Gem (Level 11)	0.04329	0.03608	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.008658	0.007215	-80	,,,0,225,,-80	
-I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	0.04329	0.02886	0	,,,,,,0	
-I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	0.8658	0.1443	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.08658	0.04329	-60	,,,0,-62,-80,-60	
 I	LineageSupportGems	dominus-grasp	Dominus' Grasp	0.4329	0.07215	0	,,,,,,0	
 I	Essences	lesser-essence-of-thawing	Lesser Essence of Thawing	0.04329	0.007215	0	,,,,,,0	
+I	SoulCores	soul-core-of-citaqualotl	Soul Core of Citaqualotl	0.04329	0.007215	-90	,,,,0,,-90	
 I	SoulCores	soul-core-of-topotante	Soul Core of Topotante	0.04329	0.01443	0	,,,,,,0	
 I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.04329	0.007215	0	,,,,,,0	
+I	Runes	iron-rune	Iron Rune	0.04329	0.007215	0	,,0,,,,0	
 I	Verisium	verisium	Verisium	0.1299	0.02165	29900	,,,,,0,29900	
