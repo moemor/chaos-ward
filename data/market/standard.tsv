@@ -1,39 +1,32 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-20T03:56Z	exalted	0	10
-I	Currency	alch	Orb of Alchemy	0.25	0.5	-84	,0,28,-89.33,28,-85.6,-84	
-I	Currency	exalted	Exalted Orb	1	41.5	-11.06	,,0,-27.14,-25.02,-23.33,-11.06	
-I	Currency	artificers	Artificer's Orb	0.6667	0.3333	-33.33	,,0,-28.72,60,-54.17,-33.33	
-I	Currency	chaos	Chaos Orb	0.1	0.1667	-90	,335,0,105,-9.46,29.71,-90	
-I	Currency	divine	Divine Orb	20.75	41.5	7.56	,,0,31.81,27.75,25.83,7.56	
-I	Currency	annul	Orb of Annulment	41.5	13.83	33.33	,,,,,,33.33	
-I	Currency	chance	Orb of Chance	3.12	4.17	-79.17	,0,-63.33,,-33.33,-76.22,-79.17	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	1.6	1.33	60	,,0,-7.99,-34.27,-31.11,60	
-I	Currency	regal	Regal Orb	0.3333	0.8333	-50	,0,50,-54,-45.45,-59.7,-50	
+H	Standard	2026-12-20T04:53Z	exalted	0	1.2
+I	Currency	alch	Orb of Alchemy	0.25	0.6667	100	,0,1900,33.33,1500,80,100	
+I	Currency	exalted	Exalted Orb	1	50.17	-11.75	,,0,-36.52,-23,-20.67,-11.75	
+I	Currency	artificers	Artificer's Orb	1	0.1667	33.33	,,0,2.32,94.71,-28.21,33.33	
+I	Currency	chaos	Chaos Orb	0.8333	1.67	-16.67	,335,0,66.67,23.26,11.99,-16.67	
+I	Currency	divine	Divine Orb	21.5	50.17	3.82	,,0,54.18,19.38,15.73,3.82	
+I	Currency	annul	Orb of Annulment	35.83	17.92	25	,,,,,,25	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	193.5	32.25	0	,,,,,0,0	
+I	Currency	chance	Orb of Chance	2.89	4.33	-80.74	,0,-63.33,,-33.33,-77.22,-80.74	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	1.6	1.33	60	,,0,-11.4,-34.5,-29.11,60	
+I	Currency	regal	Regal Orb	0.25	0.3333	-62.5	,0,-25,-40.91,-62.5,-62.73,-62.5	
 I	Currency	scrap	Armourer's Scrap	0.6522	2.5	63.04	,,0,,150,-22.92,63.04	
-I	Currency	gcp	Gemcutter's Prism	0.1	0.1167	-55.56	,,,,,0,-55.56	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	20.75	13.83	0	,,0,,0,,0	
-I	Currency	vaal	Vaal Orb	0.3333	2.17	-66.67	,,,0,0,0,-66.67	
-I	Currency	whetstone	Blacksmith's Whetstone	0.4783	1.83	-12.32	,,,0,2.14,-4.35,-12.32	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	1	0.3333	-33.33	,,,0,233.3,166.7,-33.33	
+I	Currency	gcp	Gemcutter's Prism	1	0.3333	-71.01	,,0,-59.24,-43.14,-61.35,-71.01	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	21.5	14.33	0	,,0,,0,,0	
+I	Currency	vaal	Vaal Orb	0.3333	2	-66.67	,,,0,0,0,-66.67	
+I	Currency	whetstone	Blacksmith's Whetstone	0.4783	1.83	-11.61	,,,0,2.97,-3.57,-11.61	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	1.33	0.6667	-11.11	,,,0,233.3,166.7,-11.11	
 I	Abyss	gnawed-rib	Gnawed Rib	1.83	1.83	83.33	,,,0,,100,83.33	
 I	Abyss	preserved-jawbone	Preserved Jawbone	3.33	1.67	11.11	,,,,0,,11.11	
 I	UncutGems	uncut-skill-gem-10	Uncut Skill Gem (Level 10)	0.5	0.3333	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-11	Uncut Skill Gem (Level 11)	1	1	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.2	0.1667	-80	,,,0,166.7,,-80	
-I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	1	2	0	,,,,,,0	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.2	0.1667	-80	,,,0,225,,-80	
+I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	1	1.83	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-7	Uncut Skill Gem (Level 7)	1	0.6667	0	,,,,,,0	
-I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	0.2	0.1667	0	,,,,,,0	
 I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	15	2.5	1400	,,,,0,,1400	
-I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	20.75	3.46	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	10.38	3.46	-50	,,,,0,,-50	
+I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	21.5	3.58	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1.5	0.5	-70	,,,0,-56.67,-80,-70	
 I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	20	3.33	0	,,,,,,0	
-I	Essences	essence-of-abrasion	Essence of Abrasion	1	0.1667	-87.5	,,,0,-75,,-87.5	
-I	Essences	essence-of-electricity	Essence of Electricity	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-command	Greater Essence of Command	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-electricity	Greater Essence of Electricity	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-the-body	Greater Essence of the Body	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-the-mind	Greater Essence of the Mind	1	0.1667	0	,,,,,,0	
 I	Essences	lesser-essence-of-thawing	Lesser Essence of Thawing	1	0.1667	0	,,,,,,0	
-I	Idols	primate-idol	Primate Idol	20.75	3.46	0	,,,,,,0	
 I	Runes	greater-iron-rune	Greater Iron Rune	2	0.3333	-75	,,,,0,-12.5,-75	
 I	Runes	greater-resolve-rune	Greater Resolve Rune	1	0.1667	0	,,,,,,0	
