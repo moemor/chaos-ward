@@ -1,39 +1,41 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-21T02:13Z	divine	13.2	5
-I	Currency	artificers	Artificer's Orb	0.1263	0.1894	66.67	,0,-41.67,54.17,-61.11,16.67,66.67	
-I	Currency	exalted	Exalted Orb	0.07576	2.5	34.19	,0,-24.26,-27.61,-20.43,-4.28,34.19	
+H	Standard	2026-12-21T03:10Z	divine	12.15	5
+I	Currency	artificers	Artificer's Orb	0.1646	0.1646	100	,0,-30,33.33,-56.11,20.83,100	
+I	Currency	exalted	Exalted Orb	0.08228	2.17	41.11	,0,-31.95,-28.54,-29.79,-23.3,41.11	
 I	Currency	chaos	Chaos Orb	0.2	0.3333	15.57	,,,,,0,15.57	
-I	Currency	divine	Divine Orb	1	2.5	-31.43	,0,22.62,27.34,17.92,5.48,-31.43	
-I	Currency	etcher	Arcanist's Etcher	0.07576	0.2525	-77.78	0,,,,-77.78,,-77.78	
-I	Currency	aug	Orb of Augmentation	0.001894	0.02525	-62.5	0,-62.5,-48.33,-39.82,446.4,0,-62.5	
-I	Currency	chance	Orb of Chance	0.2273	0.1894	-80	0,-63.33,,,-80.22,-77.02,-80	
-I	Currency	greater-regal-orb	Greater Regal Orb	0.7576	0.1263	900	,,,0,,,900	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.08658	0.101	14.29	,0,-33.33,-47.39,-10.58,0.9,14.29	
-I	Currency	regal	Regal Orb	0.02273	0.1136	-55	0,-17.5,-45,-47.27,-57.2,-55.98,-55	
-I	Currency	scrap	Armourer's Scrap	0.07576	0.404	150	,0,,150,-21.06,6.27,150	
-I	Currency	gcp	Gemcutter's Prism	0.07576	0.08838	-73.53	,0,-62.06,-49.26,-66.91,-6.62,-73.53	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.974	1.14	221.4	0,25,-3.12,50,-2.78,41.25,221.4	
-I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.2083	0.1389	0	,,,,,,0	
-I	Currency	vaal	Vaal Orb	0.2917	0.9722	285	,,,0,0,-61.14,285	
-I	Currency	whetstone	Blacksmith's Whetstone	0.02956	0.404	-27.69	,,0,48.24,9.35,-18.5,-27.69	
-I	Abyss	gnawed-rib	Gnawed Rib	0.1515	0.02525	100	,,0,,100,87.5,100	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.6818	0.1136	200	,,0,,,38.89,200	
-I	Abyss	preserved-rib	Preserved Rib	0.3788	0.06313	0	,,,,,0,0	
+I	Currency	divine	Divine Orb	1	2.17	-31.42	,0,42.42,35.42,38.55,26.52,-31.42	
+I	Currency	etcher	Arcanist's Etcher	0.08228	0.2743	-77.78	0,,,,-77.78,,-77.78	
+I	Currency	aug	Orb of Augmentation	0.002057	0.02743	-62.5	0,-62.5,-52.41,-27.92,-16.19,0,-62.5	
+I	Currency	chance	Orb of Chance	0.2468	0.2057	-80	0,-63.33,,,-65.67,-79.03,-80	
+I	Currency	greater-regal-orb	Greater Regal Orb	0.8228	0.1371	900	,,,0,,,900	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.09403	0.1097	14.29	,0,11.71,-46.05,-16.93,1.61,14.29	
+I	Currency	regal	Regal Orb	0.01592	0.08228	-70.97	0,50,-46.61,-52.27,-57.98,-54.17,-70.97	
+I	Currency	scrap	Armourer's Scrap	0.08228	0.4388	150	,0,,150,-22.12,0.23,150	
+I	Currency	gcp	Gemcutter's Prism	0.08228	0.05485	-74.18	,0,-62.99,-54.82,-63.42,-31.51,-74.18	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.9873	0.6582	227.3	0,36.36,16.67,63.64,-3.03,54.77,227.3	
+I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.2263	0.1508	0	,,,,,,0	
+I	Currency	vaal	Vaal Orb	0.2169	1.19	163.6	,,0,0,-33.33,-57.74,163.6	
+I	Currency	whetstone	Blacksmith's Whetstone	0.0265	0.2605	-5.54	,,0,105.3,36.44,27.69,-5.54	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.1646	0.05485	33.33	,,0,233.3,166.7,0,33.33	
+I	Abyss	gnawed-rib	Gnawed Rib	0.1646	0.02743	100	,,0,,100,87.5,100	
+I	Abyss	preserved-jawbone	Preserved Jawbone	0.6582	0.2194	166.7	,,0,,,38.89,166.7	
 I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	1	0.1667	0	,,,,,,0	
 I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	1	0.1667	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.2	0.03333	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.07576	0.01263	0	,,,,,0,0	
+I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.08228	0.01371	0	,,,,,0,0	
 I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.07576	0.01263	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.07576	0.01263	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.303	0.05051	14.29	,,,0,-71.43,-77.86,14.29	
-I	Essences	essence-of-electricity	Essence of Electricity	0.07576	0.01263	0	,,,,,0,0	
-I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	0.07576	0.01263	0	,,,,,,0	
-I	Essences	greater-essence-of-the-body	Greater Essence of the Body	0.07576	0.01263	0	,,,,,0,0	
+I	UncutGems	uncut-support-gem-1	Uncut Support Gem (Level 1)	0.08228	0.01371	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.08228	0.01371	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.288	0.09599	-30	,,0,-50,-80,-69.75,-30	
+I	Essences	essence-of-grounding	Essence of Grounding	0.08228	0.01371	0	,,,,,,0	
+I	Essences	essence-of-electricity	Essence of Electricity	0.08228	0.01371	0	,,,,,0,0	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.9873	0.1646	-20	,,,,0,,-20	
+I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	0.08228	0.01371	0	,,,,,,0	
+I	Essences	greater-essence-of-the-body	Greater Essence of the Body	0.08228	0.01371	0	,,,,,0,0	
 I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	2.5	0.8333	0	,,,,,,0	
-I	Idols	idol-of-egrin	Idol of Egrin	0.3788	0.06313	0	,,,,,,0	
-I	Runes	greater-desert-rune	Greater Desert Rune	0.7576	0.1263	400	,,,,,0,400	
-I	Runes	greater-robust-rune	Greater Robust Rune	0.07576	0.01263	0	,,,,,,0	
-I	Runes	greater-iron-rune	Greater Iron Rune	0.07576	0.05051	-87.5	,,,0,-12.5,-75,-87.5	
-I	Runes	greater-storm-rune	Greater Storm Rune	0.1136	0.1894	-70	,,,,,0,-70	
-I	Verisium	verisium	Verisium	0.0007652	0.01263	1.01	,,,,0,29900,1.01	
+I	Idols	idol-of-egrin	Idol of Egrin	0.4114	0.06857	0	,,,,,,0	
+I	Runes	greater-desert-rune	Greater Desert Rune	0.8228	0.1371	400	,,,,,0,400	
+I	Runes	greater-robust-rune	Greater Robust Rune	0.08228	0.01371	0	,,,,,,0	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.08228	0.02743	-87.5	,,,0,-12.5,-54.17,-87.5	
+I	Runes	greater-storm-rune	Greater Storm Rune	0.1131	0.1508	-72.5	,,,,,0,-72.5	
+I	Verisium	verisium	Verisium	0.0008311	0.01371	1.01	,,,,0,29900,1.01	
