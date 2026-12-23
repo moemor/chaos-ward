@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-23T02:22Z	divine	22.03	15
+H	Standard	2026-12-23T03:19Z	divine	22.05	15
 I	Currency	alch	Orb of Alchemy	0.0227	0.01513	-75	-91.67,0,-88.89,-84.72,-67.97,-66.14,-75	
 I	Currency	exalted	Exalted Orb	0.0454	6.5	-10.71	-21.97,-18.06,-19.49,-12.05,37.81,5.22,-10.71	
 I	Currency	artificers	Artificer's Orb	0.03914	0.1892	-31.03	-44,6.67,-64.89,-3.33,30.77,31.34,-31.03	
@@ -17,23 +17,20 @@ I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.0454	0.007567	-76.62	0
 I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.00227	0.007567	-98.18	,,,,0,,-98.18	
 I	Currency	vaal	Vaal Orb	0.1816	2.06	300	0,0,-33.33,-57.74,71.83,102.3,300	
 I	Currency	whetstone	Blacksmith's Whetstone	0.01991	0.1892	28.65	0,105.3,36.44,27.69,20.57,119.8,28.65	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.0908	0.03027	33.33	0,233.3,166.7,0,33.33,33.33,33.33	
-I	Abyss	gnawed-rib	Gnawed Rib	0.0908	0.03027	100	0,,100,87.5,100,0,100	
-I	Abyss	preserved-collarbone	Preserved Collarbone	0.681	0.1135	-14.29	,,,,0,-77.14,-14.29	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.0454	0.007567	-66.67	,0,,38.89,125,133.3,-66.67	
-I	Abyss	preserved-rib	Preserved Rib	0.454	0.07567	100	,,,0,0,-30,100	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.1333	0.02222	0	,,,,,,0	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.09069	0.03023	33.33	0,233.3,166.7,0,33.33,33.33,33.33	
+I	Abyss	gnawed-rib	Gnawed Rib	0.09069	0.03023	100	0,,100,83.33,100,0,100	
+I	Abyss	preserved-collarbone	Preserved Collarbone	0.6802	0.1134	-14.29	,,,,0,-77.14,-14.29	
+I	Abyss	preserved-jawbone	Preserved Jawbone	0.04535	0.007558	-66.67	,0,,3.7,188.9,133.3,-66.67	
+I	Abyss	preserved-rib	Preserved Rib	0.4535	0.07558	100	,,,0,0,-30,100	
 I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	1	0.1667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.07567	0.07567	66.67	,0,0,,100,100,66.67	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.0908	0.01513	100	,0,0,0,79.69,,100	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.07783	0.0908	-65.71	0,-50,-80,-69.75,-61.78,-72.71,-65.71	
-I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.01513	0.007567	-66.67	,,,0,0,-50,-66.67	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.09069	0.04535	100	,0,0,100,,100,100	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.09069	0.01512	100	,0,0,0,74.51,,100	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.07709	0.1285	-66	0,-50,-80,-76.33,-59.97,-71.45,-66	
 I	Essences	greater-essence-of-alacrity	Greater Essence of Alacrity	0.06667	0.01111	0	,,,,,,0	
 I	Essences	greater-essence-of-ice	Greater Essence of Ice	0.06667	0.01111	0	,,,,,,0	
-I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	0.454	0.07567	400	,,,0,,,400	
-I	Runes	greater-desert-rune	Greater Desert Rune	0.227	0.03783	150	,,,0,75,100,150	
-I	Runes	storm-rune	Storm Rune	0.0454	0.007567	0	,,,,0,,0	
-I	Runes	greater-body-rune	Greater Body Rune	0.0454	0.0454	-50	,,,,0,0,-50	
-I	Runes	greater-glacial-rune	Greater Glacial Rune	0.1816	0.0908	100	,,,,0,86.11,100	
-I	Runes	greater-iron-rune	Greater Iron Rune	1	0.1667	0	,,,,,,0	
-I	Verisium	verisium	Verisium	0.002609	0.03783	474.7	,,0,29900,1.01,1.01,474.7	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	0.2267	0.03779	-67.74	,0,-32.26,,,-35.48,-67.74	
+I	Runes	greater-desert-rune	Greater Desert Rune	0.2267	0.03779	150	,,,0,41.67,100,150	
+I	Runes	storm-rune	Storm Rune	0.04535	0.007558	0	,,,,0,,0	
+I	Runes	greater-body-rune	Greater Body Rune	0.04535	0.04535	-50	,,,,0,0,-50	
+I	Runes	greater-glacial-rune	Greater Glacial Rune	0.1814	0.1512	100	,,,,0,88.89,100	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.136	0.02267	-62.5	,0,-12.5,-54.17,-56.77,-70.24,-62.5	
