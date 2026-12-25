@@ -1,5 +1,5 @@
 # Chaos Ward Uniques: Preise von poe.ninja (Economy-API), Enchants aus den Spieldaten
-H	Early Access	2026-12-24	divine	932.9
+H	Early Access	2026-12-25	divine	932.9
 E	1	(15-25)% increased Energy Shield	enchant.stat_4015621042
 E	2	(20-10)% reduced Attribute Requirements	
 E	3	(3-5)% additional Physical Damage Reduction	enchant.stat_3771516363
@@ -9,8 +9,8 @@ E	6	+1% to all Maximum Elemental Resistances	enchant.stat_1978899297
 E	7	+(30-40) to maximum Life	enchant.stat_3299347043
 E	8	(40-50)% increased Thorns damage	enchant.stat_1315743832
 E	9	+(13-19)% to Chaos Resistance	enchant.stat_2923486259
-E	10	(15-25)% increased Armour	enchant.stat_2866361420
-E	11	(15-25)% increased Evasion Rating	enchant.stat_2106365538
+E	10	(15-25)% increased Evasion Rating	enchant.stat_124859000
+E	11	(15-25)% increased Armour	enchant.stat_2866361420
 E	12	(15-25)% increased maximum Energy Shield	enchant.stat_2482852589
 E	13	+(20-25)% to Fire Resistance	enchant.stat_3372524247
 E	14	+(20-25)% to Cold Resistance	enchant.stat_4220027924
@@ -33,57 +33,57 @@ E	30	(20-30)% increased Critical Hit Chance for Spells	enchant.stat_737908626
 E	31	Gain (20-25) Life per enemy killed	enchant.stat_3695891184
 E	32	Gain (10-15) Mana per enemy killed	enchant.stat_1368271171
 E	33	(10-15)% increased Cast Speed	enchant.stat_2891184298
-E	34	+(20-25) to maximum Mana	enchant.stat_1050105434
-E	35	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
-E	36	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
-E	37	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
-E	38	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
-E	39	(20-30)% increased Damage	enchant.stat_2154246560
-E	40	(4-6)% increased Skill Speed	enchant.stat_970213192
-E	41	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
-E	42	(15-25)% increased Armour and Energy Shield	enchant.stat_3321629045
-E	43	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
-E	44	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
-E	45	Damage Penetrates (10-15)% Lightning Resistance	enchant.stat_818778753
-E	46	Break (10-15)% increased Armour	enchant.stat_1776411443
-E	47	(5-10)% increased Quantity of Gold Dropped by Slain Enemies	enchant.stat_3175163625
-E	48	+1 to Maximum Frenzy Charges	enchant.stat_4078695
-E	49	+1 to Level of all Melee Skills	enchant.stat_9187492
-E	50	(15-25)% increased Armour and Evasion	enchant.stat_2451402625
+E	34	(15-25)% increased Armour and Evasion	enchant.stat_2451402625
+E	35	+(20-25) to maximum Mana	enchant.stat_1050105434
+E	36	(15-25)% increased Life Regeneration rate	enchant.stat_44972811
+E	37	(20-30)% increased Mana Regeneration Rate	enchant.stat_789117908
+E	38	+(5-10)% to all Elemental Resistances	enchant.stat_2901986750
+E	39	(10-15)% increased Rarity of Items found	enchant.stat_3917489142
+E	40	(20-30)% increased Damage	enchant.stat_2154246560
+E	41	(4-6)% increased Skill Speed	enchant.stat_970213192
+E	42	(15-20)% increased Critical Damage Bonus	enchant.stat_3556824919
+E	43	(15-25)% increased Armour and Energy Shield	enchant.stat_3321629045
+E	44	Damage Penetrates (10-15)% Fire Resistance	enchant.stat_2653955271
+E	45	Damage Penetrates (10-15)% Cold Resistance	enchant.stat_3417711605
+E	46	Damage Penetrates (10-15)% Lightning Resistance	enchant.stat_818778753
+E	47	Break (10-15)% increased Armour	enchant.stat_1776411443
+E	48	(5-10)% increased Quantity of Gold Dropped by Slain Enemies	enchant.stat_3175163625
+E	49	+1 to Maximum Frenzy Charges	enchant.stat_4078695
+E	50	+1 to Level of all Melee Skills	enchant.stat_9187492
 E	51	(15-25)% increased Evasion and Energy Shield	enchant.stat_1999113824
 E	52	+(1-3)% to Maximum Cold Resistance	enchant.stat_3676141501
 E	53	+(20-30) to Spirit	enchant.stat_3981240776
 E	54	+1 to Maximum Power Charges	enchant.stat_227523295
 E	55	+(50-100) to Accuracy Rating	enchant.stat_803737631
 E	56	+1 to Level of all Minion Skills	enchant.stat_2162097452
-E	57	(10-15)% increased Block chance	enchant.stat_2481353198
-E	58	+3% to maximum Block chance	enchant.stat_480796730
-E	59	(20-25) Life gained when you Block	enchant.stat_762600725
-E	60	(10-15) Mana gained when you Block	enchant.stat_2122183138
-E	61	(15-25)% increased Physical Damage	enchant.stat_1509134228
-E	62	Adds (9-14) to (15-22) Fire Damage	enchant.stat_709508406
-E	63	Adds (8-12) to (13-19) Cold Damage	enchant.stat_1037193709
-E	64	Adds (1-2) to (29-43) Lightning Damage	enchant.stat_3336890334
-E	65	Adds (7-11) to (12-18) Chaos damage	enchant.stat_2223678961
-E	66	(6-8)% increased Attack Speed	enchant.stat_210067635
-E	67	+(5-10)% to Critical Damage Bonus	enchant.stat_2694482655
-E	68	Causes (20-30)% increased Stun Buildup	enchant.stat_791928121
-E	69	(10-20)% increased Melee Strike Range with this weapon	enchant.stat_548198834
-E	70	Grants 1 Rage on Hit	enchant.stat_1725749947
-E	71	(20-30)% increased Elemental Damage with Attacks	enchant.stat_387439868
-E	72	Adds (13-20) to (21-31) Fire Damage	enchant.stat_709508406
-E	73	Adds (11-17) to (18-26) Cold Damage	enchant.stat_1037193709
-E	74	Adds (1-3) to (41-61) Lightning Damage	enchant.stat_3336890334
-E	75	Adds (10-16) to (17-25) Chaos damage	enchant.stat_2223678961
-E	76	(40-50)% increased Elemental Damage with Attacks	enchant.stat_387439868
-E	77	(10-15)% chance to Maim on Hit	enchant.stat_2763429652
-E	78	Bow Attacks fire an additional Arrow	
-E	79	Loads an additional bolt	enchant.stat_1967051901
-E	80	+(1-3)% to Maximum Lightning Resistance	enchant.stat_1011760251
-E	81	(3-5)% increased Movement Speed	enchant.stat_2250533757
-E	82	(20-30)% increased Stun Threshold	enchant.stat_680068163
-E	83	(20-30)% increased Freeze Threshold	enchant.stat_3780644166
-E	84	(30-20)% reduced Slowing Potency of Debuffs on You	
+E	57	+(1-3)% to Maximum Lightning Resistance	enchant.stat_1011760251
+E	58	(3-5)% increased Movement Speed	enchant.stat_2250533757
+E	59	(20-30)% increased Stun Threshold	enchant.stat_680068163
+E	60	(20-30)% increased Freeze Threshold	enchant.stat_3780644166
+E	61	(30-20)% reduced Slowing Potency of Debuffs on You	
+E	62	(10-15)% increased Block chance	enchant.stat_2481353198
+E	63	+3% to maximum Block chance	enchant.stat_480796730
+E	64	(20-25) Life gained when you Block	enchant.stat_762600725
+E	65	(10-15) Mana gained when you Block	enchant.stat_2122183138
+E	66	(15-25)% increased Physical Damage	enchant.stat_1509134228
+E	67	Adds (9-14) to (15-22) Fire Damage	enchant.stat_709508406
+E	68	Adds (8-12) to (13-19) Cold Damage	enchant.stat_1037193709
+E	69	Adds (1-2) to (29-43) Lightning Damage	enchant.stat_3336890334
+E	70	Adds (7-11) to (12-18) Chaos damage	enchant.stat_2223678961
+E	71	(6-8)% increased Attack Speed	enchant.stat_210067635
+E	72	+(5-10)% to Critical Damage Bonus	enchant.stat_2694482655
+E	73	Causes (20-30)% increased Stun Buildup	enchant.stat_791928121
+E	74	(10-20)% increased Melee Strike Range with this weapon	enchant.stat_548198834
+E	75	Grants 1 Rage on Hit	enchant.stat_1725749947
+E	76	(20-30)% increased Elemental Damage with Attacks	enchant.stat_387439868
+E	77	Adds (13-20) to (21-31) Fire Damage	enchant.stat_709508406
+E	78	Adds (11-17) to (18-26) Cold Damage	enchant.stat_1037193709
+E	79	Adds (1-3) to (41-61) Lightning Damage	enchant.stat_3336890334
+E	80	Adds (10-16) to (17-25) Chaos damage	enchant.stat_2223678961
+E	81	(40-50)% increased Elemental Damage with Attacks	enchant.stat_387439868
+E	82	(10-15)% chance to Maim on Hit	enchant.stat_2763429652
+E	83	Bow Attacks fire an additional Arrow	
+E	84	Loads an additional bolt	enchant.stat_1967051901
 E	85	Leech 3% of Physical Attack Damage as Life	enchant.stat_2557965901
 E	86	Leech 2% of Physical Attack Damage as Mana	enchant.stat_707457662
 E	87	+1 to Level of all Skills	enchant.stat_4283407333
