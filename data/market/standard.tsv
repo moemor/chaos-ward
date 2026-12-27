@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-27T09:13Z	divine	23.68	9
+H	Standard	2026-12-27T10:11Z	divine	23.68	9
 I	Currency	annul	Orb of Annulment	0.04224	0.02112	-90	0,10,,-50,-71.25,-46.67,-90	
 I	Currency	exalted	Exalted Orb	0.04224	5.67	-77.96	-56.27,-72.06,-76.79,-69.61,-77.25,-78.01,-77.96	
 I	Currency	artificers	Artificer's Orb	0.09422	0.2041	33.85	3,-8.57,-27.33,40,-15.29,16.21,33.85	
@@ -15,10 +15,10 @@ I	Currency	regal	Regal Orb	0.009855	0.09855	-14.44	12.05,21.4,54.81,-45.47,-4.26
 I	Currency	greater-exalted-orb	Greater Exalted Orb	0.1111	0.01852	0	,,,,,,0	
 I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.6335	0.4224	82.93	14.33,-6.21,-54.27,-8.32,1.77,-37.3,82.93	
 I	Currency	whetstone	Blacksmith's Whetstone	0.01536	0.02816	-23.23	-5.67,100.4,-26.07,2.79,82.96,30.61,-23.23	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.1267	0.04224	50	0,0,16.67,-50,-16.67,-25,50	
-I	Abyss	preserved-collarbone	Preserved Collarbone	0.8447	0.1408	100	150,-60,50,,-50,-45,100	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.3168	0.1056	50	55,,-45,0,-7.2,140,50	
-I	Abyss	preserved-rib	Preserved Rib	0.1689	0.05631	-20	,-15,60,-30,-46.67,-22.5,-20	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	3	1	50	0,0,16.67,-50,-16.67,-25,50	
+I	Abyss	preserved-collarbone	Preserved Collarbone	20	3.33	100	150,-60,50,-50,-40,-50,100	
+I	Abyss	preserved-jawbone	Preserved Jawbone	7.33	3.67	-18.52	-17.28,,-69.44,-44.44,-50.46,33.33,-18.52	
+I	Abyss	preserved-rib	Preserved Rib	6.67	3.33	33.33	,-30,35,-30,-50,-22.5,33.33	
 I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	1.27	0.2112	20	,0,,0,-40,,20	
 I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.04224	0.01408	-50	25,0,-25,-45.83,-75,-87.5,-50	
 I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.07391	0.04928	-12.5	0,0,-2.78,-28.75,-43.75,-50,-12.5	
@@ -28,9 +28,9 @@ I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	0.2112	0.0352	150	0,
 I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.04224	0.01408	0	0,0,0,,,-50,0	
 I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	0.1689	0.05631	433.3	,,0,66.67,,33.33,433.3	
 I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.04224	0.08447	-66.67	-33.29,-52.42,-55.9,-77.25,-41.24,-53.17,-66.67	
-I	LineageSupportGems	voranas-siege	Vorana's Siege	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	1	0.1667	0	,,,,,,0	
-I	Essences	lesser-essence-of-haste	Lesser Essence of Haste	0.08447	0.01408	-60	,,,,,0,-60	
+I	LineageSupportGems	voranas-siege	Vorana's Siege	23.78	3.96	0	,,,,,,0	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	23.78	3.96	0	,,,,,,0	
+I	Essences	lesser-essence-of-haste	Lesser Essence of Haste	2	0.3333	-60	,,,,,0,-60	
 I	SoulCores	soul-core-of-citaqualotl	Soul Core of Citaqualotl	1	0.1667	0	,,,,,0,0	
 I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	0.2534	0.2112	-40	,0,-43.33,2.5,73.75,11.25,-40	
 I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.1056	0.0352	-72.22	,0,-77.78,,-77.78,-44.44,-72.22	
