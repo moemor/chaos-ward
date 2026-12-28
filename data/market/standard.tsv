@@ -1,58 +1,61 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-28T17:51Z	divine	27.06	10
-I	Currency	alch	Orb of Alchemy	0.01232	0.01232	-60.87	26.56,58.7,105.4,17.39,54.08,-24.53,-60.87	
-I	Currency	exalted	Exalted Orb	0.03696	9	-16.68	7.78,2.26,12.92,-3.77,-3.84,-8.28,-16.68	
-I	Currency	annul	Orb of Annulment	1	0.3333	0	,,0,0,-25,-22.22,0	
-I	Currency	architects-orb	Architect's Orb	0.7392	0.1232	0	,,,,,,0	
-I	Currency	artificers	Artificer's Orb	0.0241	0.1848	-65.22	-35.75,-27.41,13.72,-17.57,4.82,-51.9,-65.22	
-I	Currency	chaos	Chaos Orb	0.1	0.1667	-60	-20,-55.56,-55.07,-50.95,-66.67,-57.57,-60	
-I	Currency	divine	Divine Orb	1	9	19.94	-6.23,-2.03,-8.74,4.03,3.98,9.01,19.94	
-I	Currency	scrap	Armourer's Scrap	0.02327	0.2094	52.08	248.9,298.1,157.6,325.8,34.81,-4.39,52.08	
-I	Currency	chance	Orb of Chance	0.1613	0.2957	-20.66	-32.97,-10.91,-27.27,-12.93,-20.81,-31.24,-20.66	
-I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	4	2	-60	-50,-70,-60,-50,-57.5,-59.17,-60	
-I	Currency	regal	Regal Orb	0.001573	0.08624	-59.48	366.5,116.7,185.7,119.5,113.3,120.3,-59.48	
-I	Currency	etcher	Arcanist's Etcher	0.02464	0.03696	166.7	,0,11.11,-3.4,,20.56,166.7	
-I	Currency	bauble	Glassblower's Bauble	0.03696	0.01848	0	0,,50,-5.92,100,100,0	
-I	Currency	greater-regal-orb	Greater Regal Orb	0.1109	0.01848	-66.67	,,,0,,61.11,-66.67	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.01848	0.02464	-66.67	-75.46,-81.63,-85.31,-87.7,-90.88,-79.7,-66.67	
-I	Currency	gcp	Gemcutter's Prism	0.1109	0.07392	-62.5	-75.42,-39.52,-48.38,-69.21,-59.81,-53.12,-62.5	
-I	Currency	greater-chaos-orb	Greater Chaos Orb	0.2957	0.04928	-20	0,,-70,,-50,,-20	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.2089	0.8008	-27.96	-33.88,-29.9,-5.26,1.35,4.09,11.46,-27.96	
-I	Currency	vaal	Vaal Orb	0.1	1.17	-35.71	0,221.4,-38.01,-32.65,-46.43,,-35.71	
-I	Currency	whetstone	Blacksmith's Whetstone	0.006824	0.1478	-78.73	-51.17,-64.93,-34.2,-6.75,-23.22,-63.99,-78.73	
+H	Standard	2026-12-28T18:48Z	divine	27.98	10
+I	Currency	alch	Orb of Alchemy	0.00966	0.05957	-68.27	10.3,5.98,105.4,17.39,76.09,17.39,-68.27	
+I	Currency	exalted	Exalted Orb	0.03574	7.67	-18.49	7.65,4.97,12.8,-3.12,-2.88,-7.42,-18.49	
+I	Currency	annul	Orb of Annulment	1	0.3333	0	,,0,0,-25,-35,0	
+I	Currency	architects-orb	Architect's Orb	0.7148	0.1191	0	,,,,,,0	
+I	Currency	artificers	Artificer's Orb	0.02331	0.1787	-67.39	-39.83,-20,4.17,-23.96,-5.98,-48.76,-67.39	
+I	Currency	chaos	Chaos Orb	0.1	0.1667	-60	-37.78,-55.56,-58.46,-49.55,-66.67,-57.06,-60	
+I	Currency	divine	Divine Orb	1	7.67	22.62	-6.48,-4.28,-8.98,3.23,3,7.98,22.62	
+I	Currency	chance	Orb of Chance	0.1921	0.2562	437.5	260,595.8,147.3,411.1,298.7,321.2,437.5	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	4	2	-60	-50,-70,-60,-50,-59.17,-57.67,-60	
+I	Currency	regal	Regal Orb	0.001521	0.0834	-92.23	-28.62,-59.08,-45.22,-58.12,-59.93,-57.32,-92.23	
+I	Currency	etcher	Arcanist's Etcher	0.02383	0.03574	166.7	,0,4.55,-3.4,,101.9,166.7	
+I	Currency	bauble	Glassblower's Bauble	0.03574	0.01787	0	0,,66.67,-5.92,100,100,0	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.01787	0.02383	-40	-58.35,-67.56,-73.01,-77.26,-83.99,-68.1,-40	
+I	Currency	scrap	Armourer's Scrap	0.02599	0.1906	-37.85	25.96,40.85,-5.05,65.55,-54.81,-70.49,-37.85	
+I	Currency	gcp	Gemcutter's Prism	0.1144	0.09531	-60	-75.1,-39.52,-58.91,-61.9,-59.47,-54.17,-60	
+I	Currency	greater-chaos-orb	Greater Chaos Orb	0.2859	0.04766	-20	0,,-70,,-50,,-20	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.2017	0.9412	-40.84	-36.94,-39.72,-17.7,-15.43,-12.87,-26.76,-40.84	
+I	Currency	vaal	Vaal Orb	0.1	1.67	-55.69	0,121.5,-57.27,-59.21,-63.08,,-55.69	
+I	Currency	whetstone	Blacksmith's Whetstone	0.006686	0.1549	-72.24	15.45,-35.89,-11.88,48.4,-0.14,-55.84,-72.24	
 I	Abyss	preserved-jawbone	Preserved Jawbone	3	0.5	200	,,,0,,,200	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.3696	0.0616	400	4.17,-16.67,105.6,25,0,,400	
-I	Abyss	preserved-rib	Preserved Rib	0.1848	0.0616	-9.09	0,9.09,-44.59,-45.45,-20,-19.39,-9.09	
-I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.004107	0.00616	-81.2	-66.15,-81.2,-83.08,69.23,,,-81.2	
-I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	0.07392	0.02464	300	,,0,250,100,,300	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.01232	0.00616	66.67	,4.17,,-28.57,-28.57,,66.67	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.3574	0.05957	400	6.25,-16.67,83.33,50,0,,400	
+I	Abyss	preserved-collarbone	Preserved Collarbone	0.1787	0.02979	25	275,275,25,50,150,75,25	
+I	Abyss	preserved-rib	Preserved Rib	0.1787	0.05957	-18.92	0,-2.7,-51.35,-51.35,-31.08,-29.73,-18.92	
+I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	1	0.1667	0	0,,,0,,,0	
+I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.003971	0.005957	-63.89	-35,-63.89,-67.5,225,,,-63.89	
+I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	0.07148	0.02383	300	,,0,250,100,,300	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.01191	0.005957	66.67	25,117.8,,-36.51,0,,66.67	
 I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.01667	0.01667	0	,,,,,,0	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.03696	0.03696	-50	-3.7,0,-28.57,-46.67,-63.33,-48.15,-50	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.07392	0.02464	0	0,300,-50,28.57,0,0,0	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.03574	0.03574	-50	-5.56,0,-28.57,-47.5,-58.33,-47.78,-50	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.07148	0.03574	0	0,300,-50,39.73,0,-28.89,0	
 I	UncutGems	uncut-skill-gem-20	Uncut Skill Gem (Level 20)	11	1.83	266.7	,0,,,,100,266.7	
-I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	0.03696	0.00616	0	,,,,,,0	
-I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.1109	0.01848	200	0,,,,100,0,200	
-I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	0.03696	0.00616	100	0,100,166.7,,25,296.4,100	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.03696	0.05544	-21.43	26.36,-40.09,-24.13,104.4,-14.53,-12.7,-21.43	
-I	LineageSupportGems	romiras-requital	Romira's Requital	0.5544	0.0924	-40	,0,,,,,-40	
-I	LineageSupportGems	vilentas-propulsion	Vilenta's Propulsion	0.1478	0.02464	33.33	,0,,150,,233.3,33.33	
+I	UncutGems	uncut-spirit-gem-17	Uncut Spirit Gem (Level 17)	1	0.3333	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	0.03574	0.005957	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.1072	0.01787	200	0,,,,100,0,200	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.03574	0.05361	-13.04	42.29,-20.76,-18.75,143.7,-2.61,-1.9,-13.04	
+I	LineageSupportGems	romiras-requital	Romira's Requital	0.5361	0.08936	-40	,0,,,,,-40	
+I	LineageSupportGems	vilentas-propulsion	Vilenta's Propulsion	0.143	0.02383	33.33	,0,,150,,233.3,33.33	
 I	Essences	greater-essence-of-grounding	Greater Essence of Grounding	1	0.1667	0	,,,,,,0	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.3696	0.1848	100	-40,120,-70,-80,-60,160,100	
-I	Essences	greater-essence-of-haste	Greater Essence of Haste	0.2957	0.04928	0	,,,,,0,0	
-I	Essences	lesser-essence-of-abrasion	Lesser Essence of Abrasion	0.03696	0.00616	0	,,0,,,,0	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	0.6283	0.2094	70	,-50,83.33,54.17,36.25,18.23,70	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.3574	0.05957	233.3	0,266.7,-50,-66.67,-33.33,333.3,233.3	
+I	Essences	greater-essence-of-haste	Greater Essence of Haste	0.2859	0.04766	0	,,,,,0,0	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	0.5838	0.2919	63.33	-50,-50,79.17,74.44,29.17,11.11,63.33	
+I	Idols	snake-idol	Snake Idol	0.1787	0.02979	0	,0,0,0,,-80,0	
 I	Runes	rune-of-the-blossom	Rune of the Blossom	1	0.1667	0	,,,,,,0	
 I	Runes	saqawals-rune-of-the-sky	Saqawal's Rune of the Sky	1	0.1667	0	,,0,,,,0	
-I	Runes	resolve-rune	Resolve Rune	0.03696	0.00616	0	0,200,,,,,0	
-I	Runes	greater-iron-rune	Greater Iron Rune	0.1848	0.0308	350	290,260,311,147.5,185,50,350	
-I	Runes	greater-storm-rune	Greater Storm Rune	0.03696	0.00616	-25	6.25,3.12,18.75,-6.25,50,-40,-25	
-I	Runes	lady-hestras-rune-of-winter	Lady Hestra's Rune of Winter	0.3696	0.0616	0	,,,,,,0	
-I	Runes	saqawals-rune-of-memory	Saqawal's Rune of Memory	0.1478	0.02464	0	,,,,,,0	
-I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	3	1	200	,,,200,300,100,200	
+I	Runes	greater-desert-rune	Greater Desert Rune	0.03574	0.005957	-75	6.25,-66.67,-41.67,-75,-50,-66.67,-75	
+I	Runes	resolve-rune	Resolve Rune	0.03574	0.005957	0	0,200,,,,,0	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.1787	0.1191	350	290,245,395,136.2,211.8,35,350	
+I	Runes	greater-storm-rune	Greater Storm Rune	0.03574	0.01191	-33.33	-18.52,3.7,5.56,0,0,-46.67,-33.33	
+I	Runes	lady-hestras-rune-of-winter	Lady Hestra's Rune of Winter	0.3574	0.05957	0	,,,,,,0	
+I	Runes	saqawals-rune-of-memory	Saqawal's Rune of Memory	0.143	0.02383	0	,,,,,,0	
+I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	3	0.5	200	,,,200,300,100,200	
 I	Ritual	omen-of-light	Omen of Light	16	2.67	1500	,0,,,,,1500	
-I	Ritual	omen-of-sinistral-necromancy	Omen of Sinistral Necromancy	0.2957	0.04928	60	,,-40,,200,-80,60	
-I	Ritual	omen-of-dextral-necromancy	Omen of Dextral Necromancy	0.4435	0.07392	20	,,,0,,0,20	
-I	Delirium	diluted-liquid-guilt	Diluted Liquid Guilt	0.07392	0.01232	100	,,,,0,100,100	
+I	Ritual	omen-of-sinistral-necromancy	Omen of Sinistral Necromancy	0.2859	0.04766	60	,,-40,,200,-80,60	
+I	Ritual	omen-of-amelioration	Omen of Amelioration	0.5361	0.08936	0	,,,,0,,0	
+I	Ritual	omen-of-dextral-necromancy	Omen of Dextral Necromancy	0.4289	0.07148	20	,,,0,,0,20	
+I	Delirium	diluted-liquid-guilt	Diluted Liquid Guilt	0.07148	0.01191	100	,,,,0,100,100	
 I	Delirium	liquid-despair	Liquid Despair	1	0.1667	0	,,,,,,0	
-I	Verisium	verisium	Verisium	0.0003696	0.00616	-81.19	0,,-71.84,,,,-81.19	
-I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	0.03696	0.00616	-66.67	,,0,233.3,66.67,0,-66.67	
+I	Verisium	verisium	Verisium	0.0002979	0.01191	-84.19	0,,-71.6,,,,-84.19	
+I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	0.03574	0.005957	-66.67	,,0,233.3,66.67,0,-66.67	
