@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-29T09:38Z	exalted	0	2
+H	Standard	2026-12-29T10:35Z	exalted	0	2.46
 I	Currency	annul	Orb of Annulment	2	0.3333	-84.62	,-61.54,-77.88,-58.97,-43.59,-64.1,-84.62	
 I	Currency	exalted	Exalted Orb	1	154	-33.88	8.7,42.36,6.56,2.99,2.65,-4.27,-33.88	
 I	Currency	artificers	Artificer's Orb	1	0.6667	-17.43	0,92.66,16.58,59.92,30.75,-51.01,-17.43	
@@ -17,39 +17,42 @@ I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	7.29	17	0.99	-42.97,13.2
 I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.1429	0.1667	185.7	0,,,566.7,400,,185.7	
 I	Currency	vaal	Vaal Orb	1.15	10.5	-56.63	52.83,111.8,17.94,-63.29,-40.47,-57.49,-56.63	
 I	Currency	whetstone	Blacksmith's Whetstone	0.4857	2.83	0	-27.9,0.25,78.43,27.38,-0.28,-54.65,0	
-I	Abyss	gnawed-rib	Gnawed Rib	5	0.8333	150	0,-22.22,-25,-50,162.5,50,150	
-I	Abyss	preserved-collarbone	Preserved Collarbone	4.33	2.17	-71.11	0,-66.67,-63.33,-66.67,-10,-66.67,-71.11	
-I	Abyss	preserved-jawbone	Preserved Jawbone	2	1.33	-27.27	0,81.82,68.73,336.4,163.6,198,-27.27	
-I	Abyss	preserved-rib	Preserved Rib	2.5	2.5	-16.67	150,44.44,-11.11,29.17,50,52.78,-16.67	
-I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	36.96	6.16	0	0,,,,,,0	
-I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.1	0.1667	-50	,-47.22,175,,,,-50	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	1	0.1667	-50	-25,100,50,0,,400,-50	
+I	Abyss	gnawed-rib	Gnawed Rib	5	0.8333	150	0,-22.22,-7.14,-50,162.5,50,150	
+I	Abyss	preserved-collarbone	Preserved Collarbone	4.33	2.17	-71.11	0,-66.67,-62.22,-66.67,-10,-66.67,-71.11	
+I	Abyss	preserved-jawbone	Preserved Jawbone	3.5	4.67	27.27	0,81.82,62.12,336.4,120.2,276.8,27.27	
+I	Abyss	preserved-rib	Preserved Rib	11.96	17.94	0	,,,,,,0	
+I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	35.88	5.98	0	0,,,,,,0	
+I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.1	0.1667	-50	0,-47.22,,400,,-44.44,-50	
 I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.6667	0.3333	166.7	0,-50,-42.86,-37.78,,33.33,166.7	
-I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.1429	0.1667	-64.29	16.07,42.86,-44.67,36.11,-6.25,,-64.29	
-I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.1154	0.5	-94.23	-25,-45.83,-75,-87.5,-68.89,,-94.23	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	1	0.1667	-50	-2.78,-25,-41.25,-50,-51.74,-54.17,-50	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	2	1	0	0,66.67,0,20.83,-11.11,0,0	
-I	UncutGems	uncut-skill-gem-20	Uncut Skill Gem (Level 20)	369.6	123.2	233.3	0,,,,0,333.3,233.3	
+I	UncutGems	uncut-skill-gem-15	Uncut Skill Gem (Level 15)	0.1429	0.1667	-64.29	19.05,42.86,-45.83,16.79,-6.25,-37.5,-64.29	
+I	UncutGems	uncut-skill-gem-16	Uncut Skill Gem (Level 16)	0.1429	0.6667	-92.86	-25,-41.67,-70,-87.5,-68.89,,-92.86	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	1	0.1667	-50	-3.12,-25,-42.38,-50,-58.04,-50,-50	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	2	1	0	0,66.67,9.6,0,-16.67,0,0	
+I	UncutGems	uncut-skill-gem-20	Uncut Skill Gem (Level 20)	358.8	119.6	233.3	0,,,,0,333.3,233.3	
 I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	1	0.5	200	,,,0,,,200	
 I	UncutGems	uncut-spirit-gem-8	Uncut Spirit Gem (Level 8)	1	0.1667	0	,,,,,0,0	
 I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.2727	0.5	-72.73	0,,,-25,0,0,-72.73	
 I	UncutGems	uncut-support-gem-3	Uncut Support Gem (Level 3)	0.2	0.1667	-80	,,,100,,100,-80	
-I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	1	0.8333	100	100,150,100,100,324.1,100,100	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1.1	1.83	3.12	10.29,-22.75,81.86,21.08,14.58,23.8,3.12	
-I	LineageSupportGems	dominus-grasp	Dominus' Grasp	36.96	6.16	0	,,,,,,0	
-I	LineageSupportGems	doedres-undoing	Doedre's Undoing	36.96	6.16	0	,,,,,,0	
+I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	1	0.8333	100	100,150,,100,261.1,100,100	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1.11	1.67	5.82	11.97,-20.45,95.57,31.09,-4.76,12.78,5.82	
+I	LineageSupportGems	doedres-undoing	Doedre's Undoing	35.88	5.98	0	,,,,,,0	
 I	LineageSupportGems	uruks-smelting	Uruk's Smelting	10	1.67	0	,,0,,-90,,0	
 I	Essences	essence-of-haste	Essence of Haste	5	0.8333	400	,,,0,,,400	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	7.5	2.5	-50	0,-66.67,-86.67,-90,-13.33,-33.33,-50	
+I	Essences	essence-of-the-abyss	Essence of the Abyss	71.76	23.92	0	,,,,,,0	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	7.5	2.5	-50	0,-53.33,-90,-90,-13.33,-33.33,-50	
 I	Essences	greater-essence-of-electricity	Greater Essence of Electricity	4	0.6667	100	,0,,-50,-33.33,-50,100	
-I	SoulCores	soul-core-of-jiquani	Soul Core of Jiquani	36.96	6.16	0	,,,,,,0	
+I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	8	1.33	-20	,0,,-85,,-20,-20	
+I	SoulCores	soul-core-of-jiquani	Soul Core of Jiquani	35.88	5.98	0	,,,,,,0	
 I	Runes	countess-seskes-rune-of-archery	Countess Seske's Rune of Archery	10	1.67	-16.67	,,0,,,,-16.67	
-I	Runes	greater-iron-rune	Greater Iron Rune	1.33	0.6667	-69.52	-20,42.22,-20.76,-31.97,-58.1,-77.14,-69.52	
+I	Runes	greater-inspiration-rune	Greater Inspiration Rune	2	0.3333	33.33	-33.33,,,,,,33.33	
+I	Runes	greater-iron-rune	Greater Iron Rune	1.33	0.6667	-66.67	-7.29,13.33,-13.33,-6.25,-42.5,-75,-66.67	
 I	Runes	greater-mind-rune	Greater Mind Rune	2	0.3333	0	0,,,0,,,0	
-I	Runes	greater-storm-rune	Greater Storm Rune	1	0.3333	-42.86	-53.57,28.57,-23.81,-14.29,-28.57,-60,-42.86	
+I	Runes	greater-storm-rune	Greater Storm Rune	1	0.3333	-33.33	-45.83,61.11,-16.67,0,-16.67,-53.33,-33.33	
 I	Ritual	omen-of-dextral-necromancy	Omen of Dextral Necromancy	11	1.83	10	,,0,,0,20,10	
 I	Ritual	omen-of-sinistral-erasure	Omen of Sinistral Erasure	110.9	18.48	0	,,,,,,0	
 I	Ritual	omen-of-sinistral-exaltation	Omen of Sinistral Exaltation	5	0.8333	400	,,,,,0,400	
 I	Ritual	omen-of-whittling	Omen of Whittling	794.6	264.9	0	,,,,,,0	
-I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	36.96	6.16	0	,,,0,,,0	
-I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	73.92	12.32	100	,,,200,,,100	
+I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	35.88	5.98	0	,,,0,,,0	
+I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	71.76	11.96	100	,,,200,,,100	
 I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	8	1.33	166.7	,0,233.3,66.67,0,-33.33,166.7	
