@@ -1,70 +1,63 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-29T19:57Z	divine	34.78	8.67
-I	Currency	alch	Orb of Alchemy	0.009354	0.1294	-49.95	38.89,169.2,92.31,,-1.1,-44.96,-49.95	
-I	Currency	exalted	Exalted Orb	0.02875	4.5	-34.58	16.11,2.27,-2.55,-3.63,-7.37,-18.38,-34.58	
-I	Currency	annul	Orb of Annulment	0.05751	0.01917	-59.32	,0,-79.66,159,-79.66,357.6,-59.32	
-I	Currency	artificers	Artificer's Orb	0.02875	0.04313	3.12	46.78,86.91,59.85,111.4,-5.5,7.24,3.12	
-I	Currency	chaos	Chaos Orb	0.1154	0.5	73.08	66.67,65.18,89.2,25,61.01,53.95,73.08	
-I	Currency	chance	Orb of Chance	0.2173	0.3259	202.2	101.7,-26.98,100.9,91.33,47.23,72.37,202.2	
-I	Currency	divine	Divine Orb	1	4.5	52.58	-12.32,-2.39,2.55,3.71,7.89,22.78,52.58	
-I	Currency	perfect-chaos-orb	Perfect Chaos Orb	2	0.3333	-33.33	,,,,0,,-33.33	
-I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	2	1.33	-63.64	-36.36,,-9.09,-18.18,-34.87,-21.21,-63.64	
-I	Currency	aug	Orb of Augmentation	0.0002875	0.01438	-67.48	-34.97,,-42.2,-38.65,-41.59,,-67.48	
-I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.005751	0.009585	-8	25.97,2.86,0.56,-39.52,18.86,59.72,-8	
-I	Currency	regal	Regal Orb	0.005313	0.08147	-51.8	-33.66,-31.52,-29.88,-42.78,-51.25,-86.29,-51.8	
-I	Currency	scrap	Armourer's Scrap	0.02875	0.3019	-19.43	25.31,20.86,-2.24,-58.87,-69.12,-58.4,-19.43	
-I	Currency	gcp	Gemcutter's Prism	0.3333	0.1667	-33.33	,,,0,,,-33.33	
-I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	0.1855	0.6182	48.85	29.23,81.51,55.39,131.7,62.39,56.29,48.85	
-I	Currency	greater-orb-of-augmentation	Greater Orb of Augmentation	0.004108	0.01917	185.7	,,,566.7,400,,185.7	
-I	Currency	transmute	Orb of Transmutation	0.0003834	0.01438	-33.33	0,43.75,68.87,66.67,96.15,,-33.33	
-I	Currency	vaal	Vaal Orb	0.03063	0.4696	-73.37	15.54,37.84,-55.62,-78.78,-50.7,-65.07,-73.37	
-I	Currency	whetstone	Blacksmith's Whetstone	0.007842	0.1006	-5.65	73.42,12.79,194.5,166.7,14.89,-17.52,-5.65	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	0.02875	0.004792	-50	25,-37.5,0,-50,50,,-50	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	0.1438	0.04792	122.2	0,33.33,11.11,-11.11,,344.4,122.2	
-I	Abyss	preserved-collarbone	Preserved Collarbone	0.1438	0.02396	-66.67	0,-66.67,-60,-33.33,-53.33,-66.67,-66.67	
-I	Abyss	preserved-jawbone	Preserved Jawbone	0.1438	0.02396	400	350,316.7,433.3,1100,523.8,933.3,400	
-I	Abyss	preserved-rib	Preserved Rib	0.05751	0.009585	-80	-40,-70,-70,-60,-59.58,-50,-80	
-I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	0.115	0.01917	-84	0,-40,,-6.67,-20,-26,-84	
-I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.01917	0.009585	186.6	0,,-34.95,,43.28,91.04,186.6	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.007188	0.009585	-85	11.43,-8.57,-40,-50,-39.14,-34.38,-85	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	0.02875	0.01438	-50	300,-50,41.25,0,-26.67,0,-50	
-I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	0.05751	0.01917	100	0,,,0,,,100	
-I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	0.09345	0.0623	420	0,,,540,700,220,420	
-I	UncutGems	uncut-spirit-gem-17	Uncut Spirit Gem (Level 17)	0.02875	0.01917	-50	0,,,50,650,,-50	
-I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	0.05751	0.009585	-75.76	,,,0,-39.39,,-75.76	
-I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.01438	0.004792	-50	0,,,-16.67,0,,-50	
-I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	0.02875	0.004792	-25	0,-25,-25,-81.25,77.78,-25,-25	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.01176	0.04313	-77.27	-59.75,-34.39,20.37,-27.78,-33.09,-20.63,-77.27	
-I	LineageSupportGems	daressos-passion	Daresso's Passion	0.2588	0.04313	800	0,,1250,,,900,800	
-I	LineageSupportGems	dominus-grasp	Dominus' Grasp	1	0.1667	0	,,,,,0,0	
-I	LineageSupportGems	innocences-ambition	Innocence's Ambition	1	0.1667	0	,,,,,,0	
-I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	0.1438	0.02396	0	,,,,,,0	
-I	Essences	essence-of-abrasion	Essence of Abrasion	0.08626	0.01438	200	,,0,833.3,,700,200	
-I	Essences	essence-of-enhancement	Essence of Enhancement	0.08626	0.01438	200	,0,,,,0,200	
-I	Essences	greater-essence-of-opulence	Greater Essence of Opulence	0.08626	0.02875	50	0,,,,-50,-50,50	
-I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	0.05751	0.01917	-80	,-90,,-90,-96.67,-96,-80	
-I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.1869	0.0623	-56.67	-35.56,-90,-93.33,-86.67,-13.33,-33.33,-56.67	
-I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	0.23	0.03834	-20	0,,,-85,,-20,-20	
-I	Essences	greater-essence-of-the-body	Greater Essence of the Body	0.2013	0.03355	133.3	,,,0,133.3,,133.3	
-I	Essences	perfect-essence-of-enhancement	Perfect Essence of Enhancement	0.05751	0.01917	0	,,0,0,,,0	
-I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	0.1154	0.01923	0	0,,,,,,0	
-I	SoulCores	soul-core-of-azcapa	Soul Core of Azcapa	1	0.1667	0	,,,,,,0	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	1	0.3333	0	,0,,0,0,-50,0	
-I	Idols	bear-idol	Bear Idol	0.02875	0.004792	0	,,,,,,0	
-I	Idols	hawk-idol	Hawk Idol	0.05751	0.009585	100	,0,,,,,100	
-I	Runes	craiceanns-rune-of-warding	Craiceann's Rune of Warding	1	0.1667	0	,,,,,,0	
-I	Runes	masterwork-rune	Masterwork Rune	10	1.67	233.3	0,,8.33,16.67,,,233.3	
-I	Runes	fenumus-rune-of-agony	Fenumus' Rune of Agony	0.02875	0.004792	-93.33	0,,,,,,-93.33	
-I	Runes	greater-desert-rune	Greater Desert Rune	0.02875	0.004792	-76.92	-61.54,-46.15,-76.92,-53.85,-69.23,-76.92,-76.92	
-I	Runes	rune-of-the-blossom	Rune of the Blossom	0.345	0.05751	1100	,,,,0,,1100	
-I	Runes	greater-iron-rune	Greater Iron Rune	0.02157	0.01438	-76.32	22.81,73.68,-17.11,7.02,-44.74,8.77,-76.32	
-I	Runes	greater-storm-rune	Greater Storm Rune	0.02875	0.004792	50	110,181.2,75,200,20,50,50	
-I	Ritual	omen-of-amelioration	Omen of Amelioration	0.4313	0.07188	0	,,,0,0,0,0	
-I	Ritual	omen-of-resurgence	Omen of Resurgence	0.1898	0.1581	120	,,,0,0,0,120	
-I	Ritual	omen-of-sinistral-exaltation	Omen of Sinistral Exaltation	0.02875	0.004792	0	,,,,0,400,0	
-I	Ritual	omen-of-the-ancients	Omen of the Ancients	1	0.1667	0	,,,,,,0	
-I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	1	0.1667	0	,,,0,,0,0	
-I	Delirium	liquid-paranoia	Liquid Paranoia	0.1725	0.05751	0	,,,,,,0	
-I	Verisium	verisium	Verisium	0.0003081	0.01438	-81.36	,-73.95,,,,-84.05,-81.36	
-I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	0.05751	0.06709	-60	0,-6.67,-30,-35,-26,,-60	
-I	Verisium	uhtreds-crest-of-the-chalice	Uhtred's Crest of the Chalice	0.1438	0.02396	25	,,,,0,-25,25	
+H	Standard	2026-12-29T20:53Z	exalted	0	0.2703
+I	Currency	alch	Orb of Alchemy	0.1667	0.3333	-66.67	87.04,250,150,,28.57,-21.43,-66.67	
+I	Currency	exalted	Exalted Orb	1	181	-38.63	10.09,-3.54,-8.47,-8.19,-12.71,-20.82,-38.63	
+I	Currency	annul	Orb of Annulment	2	0.6667	-58.62	,0,-79.31,163.4,-79.31,34.48,-58.62	
+I	Currency	artificers	Artificer's Orb	1	1.5	-16.12	34.56,52.04,32.37,74.21,-33.48,-5.09,-16.12	
+I	Currency	chaos	Chaos Orb	3.7	6.17	113.8	122.8,137.1,106.6,42.47,-49.11,21.24,113.8	
+I	Currency	chance	Orb of Chance	7.9	13.17	351.4	184,70.95,101.9,159.5,109.4,188,351.4	
+I	Currency	divine	Divine Orb	35.03	181	62.84	-6.63,3.62,9.44,8.92,14.64,26.4,62.84	
+I	Currency	perfect-chaos-orb	Perfect Chaos Orb	70.06	11.68	-33.33	,,,,0,,-33.33	
+I	Currency	perfect-jewellers-orb	Perfect Jeweller's Orb	70.06	46.71	-52	0,,20,4,-10.92,-5.2,-52	
+I	Currency	aug	Orb of Augmentation	0.01	0.5	-72	-31.56,,-48.67,-50.25,-49.7,,-72	
+I	Currency	lesser-jewellers-orb	Lesser Jeweller's Orb	0.25	0.3333	5.66	15.74,-9.51,-4.04,-43.49,21.63,30.87,5.66	
+I	Currency	perfect-regal-orb	Perfect Regal Orb	1	0.1667	-95	,,0,,0,,-95	
+I	Currency	regal	Regal Orb	0.136	2.83	-72.8	-49.14,-41.11,-55.09,-56.13,-62.48,-92.27,-72.8	
+I	Currency	scrap	Armourer's Scrap	0.6207	12	-26.57	99.43,31.46,47.32,-34.22,-44.84,-22.25,-26.57	
+I	Currency	gcp	Gemcutter's Prism	4	2	100	117.5,47.32,75.71,54.81,107.2,86.88,100	
+I	Currency	greater-jewellers-orb	Greater Jeweller's Orb	6.73	12.33	124.2	98.61,144.8,155,152.8,154.6,154.1,124.2	
+I	Currency	transmute	Orb of Transmutation	0.01333	0.3333	-33.33	0,43.75,60.71,75.93,96.15,,-33.33	
+I	Currency	vaal	Vaal Orb	1.11	8.17	-72.16	5.78,45.17,-55.21,-68.83,-73.08,-64.25,-72.16	
+I	Currency	whetstone	Blacksmith's Whetstone	0.1951	1.33	-29.56	68.56,48.01,258.2,145.7,11.69,-15.63,-29.56	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	1	0.1667	-50	25,-33.33,0,-50,50,,-50	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	5	1.67	87.5	0,37.5,-6.25,-37.5,,275,87.5	
+I	Abyss	preserved-collarbone	Preserved Collarbone	5	0.8333	-66.67	0,-66.67,-60,-33.33,-53.33,-66.67,-66.67	
+I	Abyss	preserved-jawbone	Preserved Jawbone	5	3.33	400	350,352.4,450,875,547.9,1011,400	
+I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	4	0.6667	-84	0,-40,,-6.67,-20,-26,-84	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.6667	0.3333	186.6	0,,-34.95,,43.28,91.04,186.6	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.25	0.3333	-85	6.8,-15.43,-36,-53.33,-37.75,-36,-85	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	1	0.5	-50	300,-50,41.25,0,-16.67,0,-50	
+I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	2	0.6667	100	0,,,0,,,100	
+I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	3.25	2.17	420	0,,,540,700,220,420	
+I	UncutGems	uncut-spirit-gem-17	Uncut Spirit Gem (Level 17)	1	0.6667	-50	0,,,50,650,,-50	
+I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	2	0.3333	-75.76	,,,0,-39.39,,-75.76	
+I	UncutGems	uncut-support-gem-2	Uncut Support Gem (Level 2)	0.5	0.1667	-50	0,,,-16.67,0,,-50	
+I	UncutGems	uncut-support-gem-4	Uncut Support Gem (Level 4)	1	0.1667	-40	0,-40,-40,-85,42.22,-49.23,-40	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.4091	1.5	-77.97	-48.18,-58.33,12.69,-27.39,-39.13,-33.65,-77.97	
+I	LineageSupportGems	daressos-passion	Daresso's Passion	9	1.5	800	0,,1250,,,900,800	
+I	LineageSupportGems	dominus-grasp	Dominus' Grasp	35.03	5.84	0	,,,,,0,0	
+I	LineageSupportGems	bhatairs-vengeance	Bhatair's Vengeance	5	0.8333	0	,,,,,,0	
+I	Essences	greater-essence-of-opulence	Greater Essence of Opulence	3	0.5	50	0,,,,-50,-50,50	
+I	Essences	greater-essence-of-sorcery	Greater Essence of Sorcery	2	0.6667	-80	,-90,,-90,-96.67,-96,-80	
+I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	6.5	2.17	-56.67	-35.56,-90,-93.33,-86.67,-13.33,-33.33,-56.67	
+I	Essences	greater-essence-of-enhancement	Greater Essence of Enhancement	8	1.33	-20	0,,,-85,,-20,-20	
+I	Essences	greater-essence-of-the-body	Greater Essence of the Body	7	1.17	133.3	,,,0,133.3,,133.3	
+I	Essences	perfect-essence-of-enhancement	Perfect Essence of Enhancement	2	0.6667	0	,,0,0,,,0	
+I	SoulCores	soul-core-of-opiloti	Soul Core of Opiloti	3.7	0.6167	0	0,,,,,,0	
+I	SoulCores	soul-core-of-azcapa	Soul Core of Azcapa	35.03	5.84	0	,,,,,,0	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	35.03	11.68	0	,0,,0,0,-50,0	
+I	Runes	craiceanns-rune-of-warding	Craiceann's Rune of Warding	35.03	5.84	0	,,,,,,0	
+I	Runes	masterwork-rune	Masterwork Rune	350.3	58.39	233.3	0,,8.33,16.67,,,233.3	
+I	Runes	fenumus-rune-of-agony	Fenumus' Rune of Agony	1	0.1667	-93.33	0,,,,,,-93.33	
+I	Runes	greater-desert-rune	Greater Desert Rune	1	0.1667	-77.78	-62.96,-48.15,-77.78,-55.56,-70.37,-77.78,-77.78	
+I	Runes	rune-of-the-blossom	Rune of the Blossom	12	2	1100	,,,,0,,1100	
+I	Runes	greater-iron-rune	Greater Iron Rune	0.75	0.5	-75	11.11,92.59,2.78,-8.2,-50,12.5,-75	
+I	Runes	greater-storm-rune	Greater Storm Rune	1	0.1667	-27.27	0,36.36,-15.15,45.45,-49.09,-27.27,-27.27	
+I	Ritual	omen-of-amelioration	Omen of Amelioration	15	2.5	0	,,,0,0,0,0	
+I	Ritual	omen-of-resurgence	Omen of Resurgence	7	1.17	133.3	,,,0,0,0,133.3	
+I	Ritual	omen-of-sinistral-exaltation	Omen of Sinistral Exaltation	1	0.1667	0	,,,,0,,0	
+I	Ritual	omen-of-the-ancients	Omen of the Ancients	2	0.3333	-80	,0,,-80,,-40,-80	
+I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	35.03	5.84	0	,,,0,,0,0	
+I	Delirium	liquid-paranoia	Liquid Paranoia	6	3	0	,,,,,,0	
+I	Verisium	verisium	Verisium	0.03875	5.17	-32.57	,-73.95,,,,-84.05,-32.57	
+I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	2	2.33	-60	0,-6.67,-30,-33.33,-26,,-60	
