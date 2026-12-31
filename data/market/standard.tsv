@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-31T00:16Z	exalted	0	0.3211
+H	Standard	2026-12-31T01:14Z	exalted	0	0.3929
 I	Currency	alch	Orb of Alchemy	0.1	0.1667	-94.29	0,-28.57,,-63.27,-80.38,-75.04,-94.29	
 I	Currency	exalted	Exalted Orb	1	160.2	-71.89	-36.61,-39.82,-39.82,-43.08,-51.24,-62.46,-71.89	
 I	Currency	annul	Orb of Annulment	4	1.33	-2.04	0,-75.51,168,-75.51,200,169.4,-2.04	
@@ -23,25 +23,27 @@ I	Abyss	ancient-collarbone	Ancient Collarbone	151.7	25.29	200	,0,,,,,200
 I	Abyss	gnawed-collarbone	Gnawed Collarbone	30	5	2900	50,66.67,200,,0,0,2900	
 I	Abyss	gnawed-rib	Gnawed Rib	3	0.5	50	-10.42,,81.25,,116.7,,50	
 I	Abyss	preserved-collarbone	Preserved Collarbone	5	0.8333	0	0,20,100,40,0,-27.14,0	
-I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	92.33	30.78	100	,0,0,,,,100	
+I	UncutGems	uncut-skill-gem-19	Uncut Skill Gem (Level 19)	101.2	33.72	100	,0,0,,,,100	
 I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.1	0.1667	-10	-10,800,,,-5,,-10	
 I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	1	0.1667	100	0,250,100,,200,,100	
 I	UncutGems	uncut-skill-gem-12	Uncut Skill Gem (Level 12)	1	0.1667	100	,,0,0,,16.67,100	
-I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.1667	0.5	-89.86	-14.78,-39.13,-51.3,-43.64,-33.42,-84.78,-89.86	
-I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	1.2	1	-85	-87.5,-67.86,-75,-75,-75,-80.26,-85	
+I	UncutGems	uncut-skill-gem-13	Uncut Skill Gem (Level 13)	0.9333	2.33	646.7	14.29,24.44,,166.7,255.6,353.3,646.7	
+I	UncutGems	uncut-skill-gem-17	Uncut Skill Gem (Level 17)	0.1667	0.5	-87.04	1.11,-22.22,-26.37,-27.98,-14.93,-80.56,-87.04	
+I	UncutGems	uncut-skill-gem-18	Uncut Skill Gem (Level 18)	1	0.6667	0	0,179.5,66.67,63.33,100,0,0	
 I	UncutGems	uncut-spirit-gem-12	Uncut Spirit Gem (Level 12)	0.5	0.1667	50	,0,,,1400,200,50	
-I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	0.5	0.3333	25	,,650,1150,400,712.5,25	
+I	UncutGems	uncut-spirit-gem-14	Uncut Spirit Gem (Level 14)	0.5	0.3333	25	,,900,1150,400,712.5,25	
 I	UncutGems	uncut-spirit-gem-18	Uncut Spirit Gem (Level 18)	1	0.1667	-87.88	,,0,-39.39,,-75.76,-87.88	
-I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1	0.6667	0	-3.43,120.1,10.98,25,27.14,-16.63,0	
+I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	1	0.6667	-16.17	15.45,79.03,-6.11,10.3,6.23,-34.66,-16.17	
 I	LineageSupportGems	arjuns-medal	Arjun's Medal	10	1.67	0	,,,,,,0	
 I	LineageSupportGems	dominus-grasp	Dominus' Grasp	200	33.33	566.7	-83.33,,,,,,566.7	
 I	LineageSupportGems	rathas-assault	Ratha's Assault	4	0.6667	0	,,,,,0,0	
 I	LineageSupportGems	tecrods-revenge	Tecrod's Revenge	60	10	0	,,,,,,0	
+I	Essences	essence-of-abrasion	Essence of Abrasion	3	0.5	200	,0,1250,,700,200,200	
 I	Essences	essence-of-electricity	Essence of Electricity	1	0.1667	0	,,0,,600,-50,0	
 I	Essences	greater-essence-of-ice	Greater Essence of Ice	1	0.3333	-85.71	,,,,0,,-85.71	
 I	Essences	greater-essence-of-grounding	Greater Essence of Grounding	1	0.1667	-20	0,,,,,,-20	
-I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	10	1.67	-44.19	0,-8.37,-30.23,-34.01,-17.67,-34.88,-44.19	
-I	SoulCores	soul-core-of-puhuarte	Soul Core of Puhuarte	46.17	7.69	0	0,,,,,,0	
+I	SoulCores	soul-core-of-tacati	Soul Core of Tacati	10	1.67	-44.19	0,-2.64,-27.91,-37.98,-21.24,-34.88,-44.19	
+I	SoulCores	soul-core-of-puhuarte	Soul Core of Puhuarte	50.58	8.43	0	0,,,,,,0	
 I	Runes	rune-of-the-blossom	Rune of the Blossom	7.64	1.27	0	,,,,,,0	
 I	Runes	greater-adept-rune	Greater Adept Rune	1	0.1667	0	,,400,,,,0	
 I	Runes	greater-desert-rune	Greater Desert Rune	1.33	0.6667	-33.33	0,-50,0,-50,-50,-50,-33.33	
@@ -61,6 +63,5 @@ I	Delirium	diluted-liquid-ire	Diluted Liquid Ire	1	1.5	-90	0,-90,,-90,-90,-90,-9
 I	Delirium	liquid-despair	Liquid Despair	55	9.17	450	0,450,,,,,450	
 I	Delirium	liquid-disgust	Liquid Disgust	35	5.83	133.3	,,0,-53.33,,66.67,133.3	
 I	Breach	eshs-catalyst	Esh's Catalyst	5	0.8333	400	,,,,,,400	
-I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	46.17	15.39	-66.67	,0,,,,-33.33,-66.67	
-I	Verisium	verisium	Verisium	0.005769	0.5	-61.46	0,,,,-38.77,39.67,-61.46	
-I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	92.33	15.39	-33.33	,,,,0,-66.67,-33.33	
+I	Verisium	verisium	Verisium	0.005769	0.5	-61.46	0,,,,-38.77,29.36,-61.46	
+I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	101.2	16.86	-33.33	,,,,0,,-33.33	
