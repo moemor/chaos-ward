@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Early Access	2026-12-30T23:20Z	divine	1326	4.69
+H	Early Access	2026-12-31T00:16Z	divine	1326	4.69
 I	Currency	annul	Orb of Annulment	0.3152	56	25	4.16,20.18,23.73,19.51,23.03,20.38,25	
 I	Currency	exalted	Exalted Orb	0.000754	3	-12.33	-19.4,-20.11,-35.32,-25.37,-15.33,0.17,-12.33	
 I	Currency	architects-orb	Architect's Orb	5.56	25	12.04	-4.41,-8.06,-17.13,-20.82,-7.92,-16.21,12.04	
@@ -148,27 +148,23 @@ I	Ritual	uhtreds-saga	Uhtred's Saga	1	0.1667	-80	73.71,17.78,465,0,216.7,260,-80
 I	Expedition	expedition-logbook	Expedition Logbook	10	15	299.1	73.39,92.4,51.72,-2.88,32.13,2.27,299.1	
 I	Expedition	thaumaturgic-flux-20	Thaumaturgic Flux (Level 20)	5.34	0.8893	0	,,,,,,0	
 I	Expedition	perfect-flux	Perfect Flux	1900	316.7	58.33	-11.03,-14.78,-3.36,12.53,39.2,39.21,58.33	
-I	Delirium	ancient-concentrated-liquid-fear	Ancient Concentrated Liquid Fear	6	1	100	,0,0,,100,,100	
-I	Delirium	concentrated-liquid-isolation	Concentrated Liquid Isolation	6.5	4.33	-10.34	8.28,-3.12,10.34,-7.57,7.47,2.07,-10.34	
-I	Delirium	liquid-despair	Liquid Despair	4	0.6667	-45.45	-30.97,-52.27,-86.36,-45.45,-55.68,-47.73,-45.45	
-I	Delirium	potent-liquid-ferocity	Potent Liquid Ferocity	84	28	22.63	-21.06,11.92,12.78,-16.42,-10.48,-15.21,22.63	
-I	Delirium	potent-liquid-contempt	Potent Liquid Contempt	6	1	20	40,50,44.44,-3.33,14.81,20,20	
-I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	2	0.3333	-86.67	8.33,26.67,-15.56,-52.28,-90.12,-86.67,-86.67	
-I	Delirium	concentrated-liquid-suffering	Concentrated Liquid Suffering	1.17	2.33	-41.67	0,-18.75,-4.17,0,-8.33,-8.33,-41.67	
-I	Delirium	liquid-disgust	Liquid Disgust	0.003016	0.0005027	0	,,,,,,0	
-I	Delirium	potent-liquid-melancholy	Potent Liquid Melancholy	3	0.5	-25	0,0,0,0,-12.5,-75,-25	
+I	Delirium	concentrated-liquid-fear	Concentrated Liquid Fear	19.02	3.17	0	0,,,,0,,0	
+I	Delirium	concentrated-liquid-isolation	Concentrated Liquid Isolation	8	2.67	3.23	1.29,-11.2,-10.68,-3.23,-5.06,3.23,3.23	
+I	Delirium	concentrated-liquid-suffering	Concentrated Liquid Suffering	2	0.3333	0	-4.17,-17.56,0,0,-12.5,0,0	
+I	Delirium	potent-liquid-ferocity	Potent Liquid Ferocity	60	20	-15.49	-2.7,16.83,-5.55,-17.73,-8.84,4.07,-15.49	
+I	Delirium	potent-liquid-contempt	Potent Liquid Contempt	7	2.33	10.53	13.68,14.04,-0.66,23.68,-14.18,-18.42,10.53	
 I	Breach	breachstone	Breachstone	5	0.8333	25	0,18.75,25,-38.98,25,15,25	
-I	Breach	flesh-catalyst	Flesh Catalyst	0.02134	0.249	900	,0,0,0,300,,900	
 I	Breach	adaptive-catalyst	Adaptive Catalyst	0.1429	0.3333	11.69	-5.92,5.03,4.24,0.98,4.78,-26.85,11.69	
-I	Breach	reaver-catalyst	Reaver Catalyst	0.5	0.3333	-79.41	-13.99,-38.86,-48.11,-33.87,6.14,-86.27,-79.41	
-I	Breach	refined-chayulas-catalyst	Refined Chayula's Catalyst	10	66.67	116.7	,0,408.7,,-13.33,-28.98,116.7	
 I	Breach	refined-necrotic-catalyst	Refined Necrotic Catalyst	7	4.67	-16.92	0,84.95,74.26,-28.79,-12.97,174.4,-16.92	
 I	Breach	sibilant-catalyst	Sibilant Catalyst	0.4018	7.5	-37.5	-74.07,-19.81,55.5,95.83,588.6,230.4,-37.5	
 I	Breach	xophs-catalyst	Xoph's Catalyst	4.49	26.17	2143	66.67,66.67,66.67,35.2,66.67,214.8,2143	
 I	Breach	carapace-catalyst	Carapace Catalyst	0.0002513	0.0006283	-20	0,,-20,-20,,,-20	
-I	Breach	refined-eshs-catalyst	Refined Esh's Catalyst	20.4	136	-59.2	0,-61.67,124,-87.69,,-51,-59.2	
 I	Breach	refined-reaver-catalyst	Refined Reaver Catalyst	55	18.33	22.22	94.76,30.79,146,,51.85,121.2,22.22	
 I	Breach	refined-sibilant-catalyst	Refined Sibilant Catalyst	72	24	2.92	0,16.15,37.27,56.53,32.27,22.18,2.92	
+I	Breach	flesh-catalyst	Flesh Catalyst	0.02134	0.249	900	,0,0,0,300,,900	
+I	Breach	reaver-catalyst	Reaver Catalyst	0.5	0.3333	-79.41	-13.99,-38.86,-48.11,-33.87,6.14,-86.27,-79.41	
+I	Breach	refined-chayulas-catalyst	Refined Chayula's Catalyst	10	66.67	116.7	,0,408.7,,-13.33,-28.98,116.7	
+I	Breach	refined-eshs-catalyst	Refined Esh's Catalyst	20.4	136	-59.2	0,-61.67,124,-87.69,,-51,-59.2	
 I	Breach	refined-xophs-catalyst	Refined Xoph's Catalyst	8	6.67	-3.03	0,-55.56,,,-62.04,-51.52,-3.03	
 I	Verisium	sovereign-alloy	Sovereign Alloy	3.25	2.17	-59.38	0,100,,25,112.5,-50,-59.38	
 I	Verisium	swift-alloy	Swift Alloy	8.96	74.67	796	,,0,0,,0,796	
