@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2026-12-31T05:34Z	exalted	0	1.34
+H	Standard	2026-12-31T06:31Z	exalted	0	1.83
 I	Currency	alch	Orb of Alchemy	0.1538	0.6667	-91.21	0,-30.95,,-65.99,-82.19,-71.86,-91.21	
 I	Currency	exalted	Exalted Orb	1	210.5	-77.21	-39.53,-42.44,-41.97,-45.73,-55.24,-65.12,-77.21	
 I	Currency	annul	Orb of Annulment	4	6	42.86	0,90.48,161.9,66.67,406,47.32,42.86	
@@ -20,11 +20,12 @@ I	Currency	transmute	Orb of Transmutation	0.01667	0.6667	-16.67	87.5,68.87,83.33
 I	Currency	vaal	Vaal Orb	1	10.33	-84.51	-48.91,-87.74,-70.71,-84.51,-81.46,-78.98,-84.51	
 I	Currency	whetstone	Blacksmith's Whetstone	0.4478	5	-77.61	-68.88,-72.02,-65.25,-87.05,-82.97,-78.4,-77.61	
 I	Currency	wisdom	Scroll of Wisdom	0.0125	0.1667	0	,,,,,,0	
-I	Abyss	gnawed-collarbone	Gnawed Collarbone	10.67	5.33	966.7	75,50,200,,,0,966.7	
-I	Abyss	gnawed-jawbone	Gnawed Jawbone	2	2.33	-51.35	,-51.35,-27.03,143.2,-27.03,21.62,-51.35	
-I	Abyss	preserved-collarbone	Preserved Collarbone	60.14	10.02	0	,,,,,,0	
-I	Abyss	preserved-jawbone	Preserved Jawbone	5	4.17	0	-7.78,,59.33,82.22,40.67,-12.5,0	
-I	Abyss	preserved-rib	Preserved Rib	20.05	10.02	0	,,,,0,,0	
+I	Abyss	ancient-rib	Ancient Rib	120.8	20.14	0	,,,,0,0,0	
+I	Abyss	gnawed-collarbone	Gnawed Collarbone	1	0.3333	0	75,50,200,,0,0,0	
+I	Abyss	gnawed-jawbone	Gnawed Jawbone	2.12	2.83	-29.17	0,-50,0,233.3,0,66.67,-29.17	
+I	Abyss	preserved-collarbone	Preserved Collarbone	60.42	30.21	0	,,,,,,0	
+I	Abyss	preserved-jawbone	Preserved Jawbone	5	4.17	0	-4.09,,51.25,70.87,6.25,-15.56,0	
+I	Abyss	preserved-rib	Preserved Rib	20.14	10.07	0	,,,,0,,0	
 I	UncutGems	uncut-spirit-gem-15	Uncut Spirit Gem (Level 15)	300.7	50.12	0	,,,,,,0	
 I	UncutGems	uncut-skill-gem-14	Uncut Skill Gem (Level 14)	0.1	0.1667	0	0,900,,,5.56,,0	
 I	UncutGems	uncut-spirit-gem-19	Uncut Spirit Gem (Level 19)	14	2.33	-44	,0,0,-10,,-20,-44	
@@ -58,15 +59,16 @@ I	Runes	greater-iron-rune	Greater Iron Rune	1.17	1.17	-61.11	44.44,11.11,5.56,-4
 I	Runes	greater-mind-rune	Greater Mind Rune	1	0.1667	0	,0,200,,100,,0	
 I	Runes	greater-storm-rune	Greater Storm Rune	0.5	0.3333	-73.33	-33.33,-20,-46.67,-78.67,-46.67,,-73.33	
 I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	9	1.5	-10	,,0,,,,-10	
+I	Ritual	omen-of-light	Omen of Light	302.1	50.35	-52.38	,,,,0,,-52.38	
 I	Ritual	omen-of-amelioration	Omen of Amelioration	15	2.5	0	,0,0,,0,,0	
 I	Ritual	omen-of-dextral-exaltation	Omen of Dextral Exaltation	3	0.5	200	,,,0,,100,200	
-I	Ritual	omen-of-the-ancients	Omen of the Ancients	2	0.3333	-80	0,,-80,,-40,-70,-80	
+I	Ritual	omen-of-the-ancients	Omen of the Ancients	2	0.3333	-80	0,,-80,,-60,-70,-80	
 I	Ritual	omen-of-the-blackblooded	Omen of the Blackblooded	8.25	5.5	-17.5	0,,,,,,-17.5	
 I	Delirium	diluted-liquid-ire	Diluted Liquid Ire	1	1.5	-90	0,-90,,-90,-90,-90,-90	
-I	Breach	eshs-catalyst	Esh's Catalyst	5	0.8333	0	,,,,,,0	
+I	Breach	breach-splinter	Breach Splinter	0.2	4	-52	-20,,,,,-52,-52	
 I	Breach	xophs-catalyst	Xoph's Catalyst	3	1	-25	,0,-12.5,,-25,,-25	
-I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	60.14	10.02	-66.67	,0,,,-33.33,-66.67,-66.67	
-I	Verisium	olroths-crest-of-the-sun	Olroth's Crest of the Sun	120.3	20.05	0	,,,,,,0	
-I	Verisium	uhtreds-crest-of-the-chalice	Uhtred's Crest of the Chalice	60.14	60.14	0	,,,,,,0	
-I	Verisium	verisium	Verisium	0.006211	0.3333	-58.51	0,,,,-38.77,15.19,-58.51	
+I	Verisium	medveds-crest-of-the-circle	Medved's Crest of the Circle	60.42	10.07	-66.67	,0,,,-33.33,-66.67,-66.67	
+I	Verisium	olroths-crest-of-the-sun	Olroth's Crest of the Sun	120.8	20.14	0	,,,,,,0	
+I	Verisium	uhtreds-crest-of-the-chalice	Uhtred's Crest of the Chalice	60.42	60.42	0	,,,,,,0	
+I	Verisium	verisium	Verisium	0.006211	0.3333	-58.51	0,,,-33.2,-48.18,24.29,-58.51	
 I	Verisium	voranas-crest-of-the-scythe	Vorana's Crest of the Scythe	1	0.1667	-66.67	233.3,,66.67,-16.67,83.33,-33.33,-66.67	
