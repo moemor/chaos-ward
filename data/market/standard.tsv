@@ -1,5 +1,5 @@
 # Chaos Ward Markt: Preise von poe.ninja (Economy-API, Currency Exchange), Preise in Divine Orbs
-H	Standard	2027-01-01T09:19Z	divine	55	14.5
+H	Standard	2027-01-01T10:15Z	divine	56.31	15
 I	Currency	alch	Orb of Alchemy	0.01193	0.06364	-34.38	50,,-48.21,-67.96,-48.61,-73.66,-34.38	
 I	Currency	exalted	Exalted Orb	0.01818	2.83	-56.77	-0.54,0.96,-8.16,-27.41,-41.39,-62.57,-56.77	
 I	Currency	annul	Orb of Annulment	0.07273	0.01212	300	433.3,633.3,366.7,1925,555.2,313.3,300	
@@ -33,13 +33,16 @@ I	UncutGems	uncut-spirit-gem-13	Uncut Spirit Gem (Level 13)	0.01818	0.006061	0	0
 I	UncutGems	uncut-support-gem-5	Uncut Support Gem (Level 5)	0.01818	0.04848	-67.39	-51.7,-67.39,-59.03,-74.21,-69.18,-77.89,-67.39	
 I	Essences	essence-of-battle	Essence of Battle	0.09091	0.01515	0	,,,,,,0	
 I	Essences	greater-essence-of-abrasion	Greater Essence of Abrasion	0.07273	0.02424	166.7	0,766.7,566.7,344.4,411.1,1293,166.7	
+I	Runes	body-rune	Body Rune	0.01776	0.00296	0	,,,,,,0	
 I	Runes	courtesan-mannans-rune-of-cruelty	Courtesan Mannan's Rune of Cruelty	1	0.1667	0	,,,,,,0	
-I	Runes	greater-robust-rune	Greater Robust Rune	0.05455	0.009091	50	0,0,50,,-50,-50,50	
+I	Runes	greater-body-rune	Greater Body Rune	0.05327	0.008879	50	0,-50,-50,,-50,-50,50	
 I	Runes	greater-iron-rune	Greater Iron Rune	0.5	0.1667	0	,,,,0,0,0	
-I	Runes	lesser-glacial-rune	Lesser Glacial Rune	0.01818	0.00303	-66.67	,0,,,,-66.67,-66.67	
-I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	1.5	1	-25	100,33.33,50,100,75,50,-25	
+I	Runes	lesser-glacial-rune	Lesser Glacial Rune	0.01776	0.00296	-66.67	,0,,,,-66.67,-66.67	
+I	Runes	saqawals-rune-of-the-sky	Saqawal's Rune of the Sky	0.8879	0.148	0	,,,,0,,0	
+I	Ritual	omen-of-abyssal-echoes	Omen of Abyssal Echoes	1.33	1.33	-33.33	100,0,50,100,62.5,50,-33.33	
 I	Ritual	omen-of-dextral-crystallisation	Omen of Dextral Crystallisation	5	0.8333	150	,0,,,,,150	
 I	Ritual	omen-of-putrefaction	Omen of Putrefaction	1	0.1667	0	,,,,,,0	
-I	Ritual	voranas-saga	Vorana's Saga	0.3909	0.1303	0	,,,,,,0	
-I	Delirium	diluted-liquid-greed	Diluted Liquid Greed	0.2727	0.04545	650	,0,400,,50,,650	
-I	Verisium	verisium	Verisium	8.542e-05	0.04242	-48.75	,,0,-30.96,44.74,-32.12,-48.75	
+I	Ritual	omen-of-whittling	Omen of Whittling	5	0.8333	-76.74	,,,0,,-86.05,-76.74	
+I	Ritual	voranas-saga	Vorana's Saga	0.3818	0.1273	0	,,,,,,0	
+I	Delirium	diluted-liquid-greed	Diluted Liquid Greed	0.2664	0.0444	650	,0,400,,50,,650	
+I	Verisium	verisium	Verisium	8.343e-05	0.04144	-48.75	,,0,-33.88,63.74,-32.12,-48.75	
